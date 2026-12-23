@@ -1,0 +1,161 @@
+# English	Chinese (Simplified)
+Cancel	取消
+Retry	重试
+Close	关闭
+Delete	删除
+New thread	新建线程
+Confirm	确认
+Threads	线程
+Files	文件
+Draft	草稿
+Failed	失败
+Approve	批准
+Decline	拒绝
+Skills	技能
+New side thread	新建侧边线程
+Devices	设备
+Medium	中
+Switch	切换
+MCP servers	MCP 服务器
+Upload attachment	上传附件
+Name	名称
+Email	邮箱
+Copy link	复制链接
+Models	模型
+Organization	组织
+Review	审查
+Back	返回
+Decode	解码
+Open thread	打开线程
+Repositories	仓库
+Open diffs	打开差异
+Instructions	指令
+None	无
+Search	搜索
+Members	成员
+Clear search	清除搜索
+Sign out	退出登录
+New tab	新建标签页
+Two-step verification	两步验证
+Activity	活动
+Password	密码
+Memory	记忆
+Last used	最近使用
+Unpack	解包
+The initialize and refresh scripts for this repository.	此仓库的初始化与刷新脚本。
+Something went wrong	出错了
+History	历史记录
+Environment variables	环境变量
+Integrations	集成
+Import	导入
+Docks	Dock
+Billing	账单
+Usage	用量
+Forward	前进
+Copy URL	复制 URL
+This device	此设备
+Reviewed	已审查
+Mark as unread	标记为未读
+Change status	更改状态
+Change labels	更改标签
+Mode	模式
+Profile	个人资料
+Reload Capy	重新加载 Capy
+Export logs	导出日志
+Close tab	关闭标签页
+Close other tabs	关闭其他标签页
+Close tabs to the left	关闭左侧标签页
+Close tabs to the right	关闭右侧标签页
+Update	更新
+Email me a code instead	改为通过邮箱发送验证码
+Recovery code	恢复代码
+Stop run	停止运行
+Open settings	打开设置
+New terminal	新建终端
+Next match	下一个匹配项
+Open in editor	在编辑器中打开
+Thread actions	线程操作
+Reopen closed tab	重新打开已关闭的标签页
+Pin tab	固定标签页
+Next tab	下一个标签页
+Previous tab	上一个标签页
+Change priority	更改优先级
+Change assignees	更改负责人
+Large	大
+Select	选择
+Combobox	组合框
+Explore	探索
+General	通用
+Appearance	外观
+Invitations	邀请
+Cloud credentials	云凭据
+Generic OIDC	通用 OIDC
+Title instructions	标题指令
+Delete organization	删除组织
+Balance	余额
+Settings	设置
+Service	服务
+Config	配置
+This device is not paired here	此设备未在此处配对
+Guide	指南
+Search files	搜索文件
+Open in GitHub	在 GitHub 中打开
+Sidebar pages	侧边栏页面
+Delete account	删除账号
+Referrals	推荐
+Invite by email	通过邮箱邀请
+Credits added	额度已添加
+Shortcuts	快捷键
+Projects & setup	项目与设置
+MCP & plugins	MCP 与插件
+Service users	服务用户
+API keys	API 密钥
+Default model	默认模型
+Guides	指南
+Identity & access	身份与访问
+Something went wrong!	出错了！
+Not Found	未找到
+Duplicate tab	复制标签页
+Move to new window	移到新窗口
+Importing threads	正在导入线程
+This Linux desktop has no keyring, so Capy stores your session with weaker protection. Install GNOME Keyring or KWallet for full protection.	此 Linux 桌面没有密钥环，因此 Capy 会以较弱的保护存储你的会话。安装 GNOME Keyring 或 KWallet 以获得完整保护。
+Download the desktop app	下载桌面应用
+Open command menu	打开命令菜单
+Toggle sidebar	切换侧边栏
+Switch Captains and Threads	切换 Captain 与线程
+Toggle pane full screen	切换窗格全屏
+Focus next pane	聚焦下一个窗格
+Focus previous pane	聚焦上一个窗格
+Open model picker	打开模型选择器
+Open browser	打开浏览器
+Focus composer	聚焦输入框
+Comment on selected text	对选中文本评论
+Allow request	允许请求
+Submit request	提交请求
+Focus terminal	聚焦终端
+Find in terminal	在终端中查找
+Find in chat	在聊天中查找
+Find in diff	在差异中查找
+Copy preview image	复制预览图片
+Download preview image	下载预览图片
+Annotate preview	标注预览
+Send media comments	发送媒体评论
+Save file	保存文件
+Previous thread tab	上一个线程标签页
+Next thread tab	下一个线程标签页
+Back to opening tab	返回打开时的标签页
+Previous sidebar thread	上一个侧边栏线程
+Next sidebar thread	下一个侧边栏线程
+Next unread Captain or thread	下一个未读 Captain 或线程
+Next item in list	列表中的下一项
+Previous item in list	列表中的上一项
+Select item in list	选择列表中的项
+Archive or unarchive	归档或取消归档
+Settle or un-settle	结算或取消结算
+Copy tab URL	复制标签页 URL
+Copy pull request link	复制拉取请求链接
+Show pull request overview	显示拉取请求概览
+Show pull request guide	显示拉取请求指南
+Show pull request diff	显示拉取请求差异
+Next issue that needs you	下一个需要你处理的问题
+This page stopped rendering. Reload to continue, other tabs are unaffected.	此页面已停止渲染。重新加载以继续，其他标签页不受影响。

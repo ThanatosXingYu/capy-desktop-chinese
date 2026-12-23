@@ -1,0 +1,20 @@
+[
+  ["^Tab (\\d)$", "标签页 $1"],
+  ["^Grant (.+)$", "授予 $1"],
+  ["^Stop · (.+)$", "停止 · $1"],
+  ["^Keeping awake · (\\d+) workspaces? running$", "保持唤醒 · $1 个工作区运行中"],
+  ["^Version (.+) installs when the app restarts$", "版本 $1 将在应用重启时安装"],
+  ["^Current version: (.+)$", "当前版本：$1"],
+  ["^Remove this pairing from this (PC|Mac|computer)\\?$", "从这台$1移除配对？"],
+  ["^This (PC|Mac|computer) holds a pairing for (.+), which isn't in your organization list\\. Removing it forgets the pairing on this (PC|Mac|computer) only\\.$", "这台$1持有 $2 的配对，但该组织不在你的组织列表中。移除后只会忘记这台$1上的配对。"],
+  ["^A new version of (.+) is ready to install$", "$1 新版本已准备好安装"],
+  ["^A new version of (.+) is downloading$", "正在下载 $1 新版本"],
+  ["^You're using the latest version of (.+)$", "你正在使用最新版本的 $1"],
+  ["^Move (.+) to Applications\\?$", "将 $1 移到“应用程序”文件夹？"],
+  ["^(.+) works best from your Applications folder\\. Move it there and (.+) will reopen\\.$", "$1 在“应用程序”文件夹中运行效果最佳。将它移到那里后，$2 会重新打开。"],
+  ["^(.+) keeps running in the tray$", "$1 将继续在托盘中运行"],
+  ["^Threads can still use this (PC|Mac|computer)\\. Quit from the tray menu\\.$", "线程仍可使用这台$1。请从托盘菜单退出。"],
+  ["^Quit (.+)$", "退出 $1"],
+  ["^About (.+)$", "关于 $1"],
+  ["^Hide (.+)$", "隐藏 $1"]
+]

@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "supportedAppVersions": [
+    "0.13.2"
+  ],
+  "dictCount": 1163,
+  "ruleCount": 148,
+  "mainCount": 148,
+  "mainRuleCount": 18,
+  "sources": [
+    "source.tsv",
+    "batch-02.tsv",
+    "batch-03.tsv",
+    "batch-04.tsv",
+    "batch-05.tsv",
+    "batch-06.tsv"
+  ]
+}

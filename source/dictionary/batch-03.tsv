@@ -1,0 +1,268 @@
+Git & pull requests	Git 与拉取请求
+Commit author	提交作者
+Commit email	提交邮箱
+Signed commits	签名提交
+Branch prefix	分支前缀
+Open pull requests as	拉取请求创建身份
+Open in Capy button	在 Capy 中打开按钮
+Review bot feedback	审查机器人反馈
+Bot list	机器人列表
+Conflict response	冲突响应
+CI results	CI 结果
+Merge-conflict max thread age	合并冲突线程最长保留时间
+Review repositories	审查仓库
+Repository settings	仓库设置
+Review agent config	审查代理配置
+Logo	标志
+Organization ID	组织 ID
+Issue prefix	问题前缀
+My default for new threads and Captains	我新建线程和 Captain 时的默认值
+New work starts as	新工作以何种方式开始
+Domains	域名
+Require two-step verification	要求两步验证
+Machine memory	机器内存
+Auto-reload	自动充值
+Payment method	付款方式
+Email receipts	邮件收据
+Credit sources	额度来源
+Agent	代理
+Agent settings	代理设置
+Review settings	审查设置
+Organization settings	组织设置
+Launches and what's new in Capy	Capy 的新功能与发布
+Stop getting product news?	停止接收产品新闻？
+Your week in Capy	你在 Capy 的一周
+Stop getting the weekly recap?	停止接收每周回顾？
+Getting started in your first weeks	最初几周的上手指南
+Stop getting onboarding tips?	停止接收新手指引？
+A note after time away	离开一段时间后的提醒
+Stop getting check-ins?	停止接收回访提醒？
+When a computer is added to your account	当有电脑添加到你的账号时
+Turn off new sign-in alerts?	关闭新登录提醒？
+You won't hear about a computer you didn't add	你不会收到未添加的电脑的通知
+When someone invites you to an organization	当有人邀请你加入组织时
+When partner credits are waiting to be claimed	当合作伙伴额度待领取时
+When someone joins your organization	当有人加入你的组织时
+Each time credits reload	每次额度充值
+When an auto-reload card is declined	当自动充值银行卡被拒绝时
+Turn off failed payment alerts?	关闭付款失败提醒？
+Credits can run out and threads stop without warning	额度可能用完，线程会在没有警告的情况下停止
+When partner or promo credits land	当合作伙伴或促销额度到账时
+Save	保存
+Done	完成
+Remove	移除
+Project	项目
+Continue	继续
+Undo	撤销
+Access	访问权限
+Connected	已连接
+Off	关
+Not now	暂不
+Cloud	云端
+Custom	自定义
+Key	键
+Value	值
+Switch account	切换账号
+Filter	筛选
+Rename	重命名
+Turn on	开启
+Add	添加
+Issues	问题
+Machine	机器
+Model	模型
+Default	默认
+Optional	可选
+No results	无结果
+Pin	固定
+Pull requests	拉取请求
+Available to	可用对象
+Reconnect needed	需要重新连接
+Archive	归档
+Needs you	需要你处理
+Shared	已共享
+Capy credits	Capy 额度
+Find member	查找成员
+Turn off	关闭
+Added	已添加
+Archived	已归档
+Folder	文件夹
+Recommended	推荐
+Unlink	取消关联
+Skip	跳过
+Code	代码
+Search repositories	搜索仓库
+Automations	自动化
+Delete thread	删除线程
+All	全部
+Subagents	子代理
+Projects	项目
+People	成员
+Sign in with GitHub	使用 GitHub 登录
+Connecting	正在连接
+Resets	重置
+In use	使用中
+Hand over	移交
+Loading	加载中
+Paused	已暂停
+Ready	就绪
+Pending	待处理
+Merged	已合并
+Tags	标签
+Captains	Captain
+Got it	知道了
+Subscriptions	订阅
+Switch to a free model	切换到免费模型
+Private	私有
+Replace	替换
+Retry loading	重试加载
+Grant access	授予访问权限
+Search projects	搜索项目
+Approved	已批准
+Find project	查找项目
+Fable left	Fable 剩余
+Annual	年付
+Machine minutes	机器分钟
+Current	当前
+Payment secured via Stripe	付款由 Stripe 保障安全
+Origin	来源
+Back to Capy	返回 Capy
+Workspace	工作区
+Apply	应用
+Unsubscribed	已取消订阅
+New Captain	新建 Captain
+View	查看
+No folders yet	还没有文件夹
+Open System Settings	打开系统设置
+Everyone	所有人
+Loading file	正在加载文件
+Review credits	审查额度
+Keep	保留
+New folder	新建文件夹
+Selected	已选择
+Add balance	添加余额
+Pull request	拉取请求
+Inbox	收件箱
+Automation	自动化
+Reasoning	推理
+Subscribe	订阅
+Settled	已结算
+Closed	已关闭
+Loading threads	正在加载线程
+Filters	筛选器
+Loading diff	正在加载差异
+No models found	未找到模型
+Open Models	打开模型
+Save 20%	节省 20%
+Ask an organization admin to add credits or pick a plan	请组织管理员添加额度或选择计划
+Get the desktop app	获取桌面应用
+View invoice	查看发票
+Switch to the new plan	切换到新计划
+Choose to switch at renewal or now	选择在续订时切换或立即切换
+Cancel plan	取消计划
+Purchase status unknown, retry this plan or check invoices	购买状态未知，请重试此计划或查看发票
+Complete your subscription	完成订阅
+No project	无项目
+Clone	克隆
+No folders	无文件夹
+Blocked by infrastructure policy	被基础设施策略阻止
+No repositories found	未找到仓库
+Emojis	表情符号
+Options	选项
+No tags match	没有匹配的标签
+Create	创建
+No folders match	没有匹配的文件夹
+More actions	更多操作
+No people match	没有匹配的成员
+No tags yet	还没有标签
+High	高
+Switch now	立即切换
+Machine size	机器规格
+Unsubscribe	取消订阅
+Background	后台
+Search tags	搜索标签
+Update card	更新银行卡
+New project	新建项目
+No projects found	未找到项目
+Crew	团队
+Could not load devices	无法加载设备
+Uploading	正在上传
+Can't open this thread	无法打开此线程
+Rename thread	重命名线程
+Service user	服务用户
+Search models	搜索模型
+Low	低
+Choose a plan	选择计划
+Flag	标记
+Upload	上传
+Warning	警告
+Participants	参与者
+Search folders	搜索文件夹
+Archive thread	归档线程
+Deleted project	已删除项目
+Plugins	插件
+This thread	此线程
+Free version isn't available in your region	你所在的地区无法使用免费版
+Pick another model	选择其他模型
+Older models	旧模型
+Logged by Morph for safety, not ZDR	由 Morph 记录以确保安全，非零数据保留
+Off with Pro	Pro 版关闭
+Fast mode	快速模式
+Update favorite	更新收藏
+Remove from favorites	从收藏中移除
+Could not load models	无法加载模型
+Use this model	使用此模型
+Use	使用
+Choose what happens when included usage runs out	选择包含的用量用完时的处理方式
+Plans	计划
+Or pay as you go	或按量付费
+Download desktop app	下载桌面应用
+Per minute	每分钟
+Per review	每次审查
+How usage counts	用量如何计算
+About	关于
+a month less at your recent usage	按你最近的用量，每月少花
+You'd have saved last month	你上个月本可节省
+machine minutes	机器分钟
+Changed your mind?	改变主意了？
+Every month, on us	每月由我们承担
+See your plan	查看你的计划
+Nice	不错
+Payment failed	付款失败
+Open invoice	打开发票
+Open Stripe page	打开 Stripe 页面
+Use a different card	使用其他银行卡
+Your plan	你的计划
+Usage credits	用量额度
+Balance after	充值后余额
+Total due	应付总额
+Edit when Capy refills your balance	编辑 Capy 为余额充值的时间
+When balance goes below	当余额低于
+Reload to	充值至
+Cap monthly reloads	限制每月自动充值次数
+Limit automatic charges each month	限制每月自动扣款金额
+Monthly cap	每月上限
+Receipt email	收据邮箱
+Payment receipts and invoices go to this address	付款收据和发票将发送到此地址
+Cancel plan?	取消计划？
+Add single sign-on?	添加单点登录？
+Due today	今日应付
+Then	之后
+Needs	需要
+Your projects	你的项目
+Other projects	其他项目
+Line count by file category	按文件类别统计行数
+Git details	Git 详情
+Use anyway	仍然使用
+Could not list this folder	无法列出此文件夹
+Clone to	克隆到
+Use this folder	使用此文件夹
+Initialize git	初始化 Git
+Capy will start in an empty folder on the device	Capy 将在此设备上的空文件夹中启动
+New worktree	新建工作树
+Current checkout	当前检出
+Add environment variables	添加环境变量
+For this thread only	仅用于此线程
+or paste a .env anywhere	或在任意位置粘贴 .env
+Variable name	变量名
+Store for this thread	仅存储在此线程
+Paste as is	原样粘贴

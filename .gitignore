@@ -1,0 +1,4 @@
+backup/
+*.tmp
+*.zh-cn-tmp
+node_modules/

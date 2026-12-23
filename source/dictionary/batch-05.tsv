@@ -1,0 +1,290 @@
+Disabled	已禁用
+Refresh	刷新
+Previous	上一个
+Dismiss	忽略
+Display	显示
+Revoke	撤销
+See plans	查看计划
+Command	命令
+Link	链接
+Details	详情
+All files	所有文件
+Restore	恢复
+Manage	管理
+Connection	连接
+Sign up	注册
+No matches	无匹配项
+Close panel	关闭面板
+You	你
+Device	设备
+Use a different model	使用其他模型
+Created	已创建
+Start building	开始构建
+Check now	立即检查
+Today	今天
+Desktop	桌面端
+Chat	聊天
+Starting	正在启动
+Owner	所有者
+Output	输出
+Open in new tab	在新标签页中打开
+Download	下载
+Single sign-on	单点登录
+Copy to Drive	复制到 Drive
+New issue	新建问题
+Verified	已验证
+Send	发送
+Deny	拒绝
+No agent time in selected period	所选时间段内没有代理时间
+Open Capy	打开 Capy
+Move to cloud	移到云端
+Accept	接受
+Version	版本
+Tokens	令牌
+Comment	评论
+Preview	预览
+Copy	复制
+Label	标签
+Clear	清除
+Project deleted	项目已删除
+Disable	禁用
+Disconnecting	正在断开连接
+Read-only	只读
+Add plugin	添加插件
+Expires after 15 minutes, refreshed by Capy	15 分钟后过期，由 Capy 自动刷新
+Diff	差异
+Used up	已用完
+Expired	已过期
+Total	总计
+Platform	平台
+Me	我
+API key	API 密钥
+Branch	分支
+Move to	移动到
+Machines	机器
+Agent hours	代理小时
+Opening preview	正在打开预览
+Scope	范围
+Grouping	分组
+More	更多
+Tools	工具
+Theme	主题
+Capy Review	Capy 审查
+Organization default	组织默认
+Open plugin	打开插件
+Coming soon	即将推出
+On	开
+New automation	新建自动化
+Sign in with single sign-on	使用单点登录
+Trust Capy	信任 Capy
+Terminal	终端
+Inactive	未激活
+Invited	已邀请
+Error	错误
+Running low	即将用完
+Prune dead stacking tokens	清理失效的堆叠令牌
+Labels	标签
+Budget	预算
+Limits	限制
+Title	标题
+Changes	更改
+Always allow	始终允许
+Running	运行中
+Reconnect required	需要重新连接
+Updated	已更新
+Allow	允许
+MCP server	MCP 服务器
+Device access	设备访问
+New	新建
+Reset to default	重置为默认值
+Captain only	仅 Captain
+Image	图片
+Close pull request	关闭拉取请求
+Open pull request	打开拉取请求
+Check again	再次检查
+Advanced	高级
+Remove condition	移除条件
+Matching	匹配
+Assignee	负责人
+Searching	正在搜索
+Ordering	排序
+Invite	邀请
+Load anyway	仍然加载
+No matching repositories	没有匹配的仓库
+Domain	域名
+Changed	已更改
+Expires	过期时间
+Subject	主题
+No usage this period	此时间段内无用量
+Only you	仅你
+No results found	未找到结果
+Reconnecting	正在重新连接
+Unpin	取消固定
+Amount	金额
+Start a thread	开始线程
+Admin	管理员
+Setup guide	设置指南
+Link account	关联账号
+Not reached	未达到
+Automate	自动化
+Steer	引导
+Interrupt	中断
+Queue	排队
+Back to sign in	返回登录
+Overview	概览
+Folders	文件夹
+PRs merged	已合并 PR
+In review	审查中
+Monday	星期一
+Icons	图标
+Failure	失败
+Your account	你的账号
+Checks	检查
+Offline	离线
+Estimate	预估
+Take over	接管
+Zoom out	缩小
+Zoom in	放大
+Waking machine	正在唤醒机器
+Compact at	压缩阈值
+Account	账号
+Input	输入
+Squash and merge	压缩并合并
+Headers	请求头
+Reason	原因
+Trigger	触发器
+Filtered	已筛选
+No assignee	无负责人
+Loading drives	正在加载 Drive
+File	文件
+Personal	个人
+Never	从不
+System	系统
+Type	类型
+Via	通过
+Removed	已移除
+State	状态
+Create organization	创建组织
+Choose a project	选择项目
+No builds yet	还没有构建
+No repositories	无仓库
+Snapshot	快照
+Client ID	客户端 ID
+Enable	启用
+Port	端口
+Empty	空
+Credential	凭据
+Test sign-in	测试登录
+Outline	大纲
+Entry	条目
+Cached	已缓存
+Unreachable	无法访问
+Thread options	线程选项
+Replay	重放
+Joined	已加入
+Change profile picture	更改头像
+Adjust profile picture	调整头像
+Search threads	搜索线程
+Add a description	添加描述
+Edit comment	编辑评论
+Markdown	Markdown
+Usage balance	用量余额
+Feedback loops	反馈循环
+Open in Capy	在 Capy 中打开
+Private to Capy	仅 Capy 可见
+Preview unavailable	预览不可用
+Signing you in to the preview	正在为你登录预览
+Checking your session	正在检查会话
+Run Setup again	重新运行设置
+Wake machine	唤醒机器
+This goal is no longer tracked	此目标不再跟踪
+Cancelling	正在取消
+Results	结果
+That drive doesn't exist or you don't have access to it	该 Drive 不存在或你无权访问
+Withdraw	撤回
+Send now	立即发送
+Unarchive	取消归档
+Taking over moves this thread and its billing to you	接管会将此线程及其计费转移给你
+Required	必填
+OAuth client secret	OAuth 客户端密钥
+Open in Diff	在差异中打开
+Open terminal	打开终端
+Answered	已回答
+Icon	图标
+Comments	评论
+Context	上下文
+Crew usage unavailable	团队用量不可用
+Reviewing the latest changes	正在审查最新更改
+No checks yet	还没有检查
+Blocked on GitHub	被 GitHub 阻止
+Select method	选择方式
+Chat with Capy	与 Capy 聊天
+Loading issues	正在加载问题
+Edit message	编辑消息
+Interrupted	已中断
+Test connection	测试连接
+Loading connections	正在加载连接
+AI triage	AI 分诊
+Clear the legacy filter before changing AI triage	更改 AI 分诊前请先清除旧筛选器
+Event	事件
+Started	已开始
+Show more	显示更多
+Create automation	创建自动化
+Priority	优先级
+Text	文本
+Some thread titles not searched	部分线程标题未搜索
+No matching files	没有匹配的文件
+Purge name	清除名称
+Commands	命令
+view on GitHub	在 GitHub 上查看
+Use another email	使用其他邮箱
+Send a new code	发送新验证码
+Workspace name	工作区名称
+Home	首页
+Connect GitHub	连接 GitHub
+Live	实时
+Access changed	访问权限已更改
+Rule	规则
+Applies to	适用于
+All repositories	所有仓库
+Loading repositories	正在加载仓库
+Needs every member's GitHub account	需要每个成员的 GitHub 账号
+No pull requests merged in selected period	所选时间段内没有合并的拉取请求
+Set up	设置
+Not working	不工作
+Verification	验证
+Outdated	已过时
+Resolved	已解决
+Dismiss review	忽略审查
+Capy changed this file since you started editing	自你开始编辑以来 Capy 已更改此文件
+Open last version	打开上一个版本
+Linear issue	Linear 问题
+Linear read access expired	Linear 读取权限已过期
+Connect Linear	连接 Linear
+Plugin	插件
+Use a code	使用验证码
+Start again	重新开始
+Removal not confirmed	移除未确认
+Confirm a browser	确认浏览器
+Slack shortcuts	Slack 快捷方式
+Clear filters	清除筛选器
+Only organization admins and owners can view the audit log	只有组织管理员和所有者可以查看审计日志
+When	时间
+Actor	操作者
+Not visible to you	对你不可见
+By cost	按成本
+Usage analytics is temporarily unavailable	用量分析暂时不可用
+Item	项目
+Stop	停止
+New pull request	新建拉取请求
+Organization name	组织名称
+Refuse new threads	拒绝新线程
+Seen	已读
+Pool	池
+Send feedback	发送反馈
+Baked	已烘焙
+Let Capy write the setup	让 Capy 编写设置
+GitHub repository	GitHub 仓库
+Clear all	全部清除
+Enabled	已启用
+Add bot	添加机器人

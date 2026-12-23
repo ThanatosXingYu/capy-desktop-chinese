@@ -1,0 +1,289 @@
+Local	本地
+No emoji match	没有匹配的表情符号
+Rotate left	向左旋转
+Rotate right	向右旋转
+Making this private makes you its owner	设为私有后你将拥有它
+Adding	正在添加
+You stay on it	你仍保留在其中
+It leaves your sidebar and stops notifying you	它会从侧边栏移除并停止通知你
+View people	查看成员
+No branches found	未找到分支
+Hex	十六进制
+Any image, cropped to fill the tile	任意图片，裁剪以填满图块
+Only this Captain wears it	仅此 Captain 使用
+Remove from library	从库中移除
+Transparent PNG or WebP, up to 5 MB	透明 PNG 或 WebP，最大 5 MB
+Every Captain in the organization can wear it	组织中的每个 Captain 都可以使用
+Everyone on this thread stays a member	此线程中的所有人仍是成员
+A Captain invites at most 200 people	一个 Captain 最多邀请 200 人
+Stays out of the crew	不加入团队
+Close filter	关闭筛选
+No open threads	没有打开的线程
+No matching threads	没有匹配的线程
+Runs a crew of threads for you	为你运行一组线程
+Ask Capy to build or fix something	让 Capy 构建或修复某些东西
+No messages yet	还没有消息
+Create tag	创建标签
+No Captains yet	还没有 Captain
+Reload page	重新加载页面
+Capy lists your repositories and opens pull requests as you	Capy 会列出你的仓库并以你的身份打开拉取请求
+Could not load the repositories you can access	无法加载你有权访问的仓库
+Want a second pair of eyes on these?	想让别人帮忙看看这些吗？
+Needs GitHub App access	需要 GitHub App 访问权限
+When the URL stops accepting the upload.	当 URL 停止接受上传时。
+Flex	弹性
+Collapsible	可折叠
+Scheduled	已计划
+Stopped	已停止
+Alert	提醒
+Question	问题
+Loading preview	正在加载预览
+Cloning	正在克隆
+Enter a value	输入值
+Google API key	Google API 密钥
+Slack token	Slack 令牌
+xAI API key	xAI API 密钥
+JSON Web Token	JSON Web 令牌
+Make owner	设为所有者
+Access updated	访问权限已更新
+Add people	添加成员
+Web	网页
+Find channel	查找频道
+Created by	创建者
+PR status	PR 状态
+Rename folder	重命名文件夹
+Folder name	文件夹名称
+Settle	结算
+Un-settle	取消结算
+Reference another thread	引用另一个线程
+Skills available to the agent	代理可用的技能
+Encrypted and never shown in the conversation	已加密，绝不会显示在对话中
+Key rejected	密钥被拒绝
+Out of usage	用量已用完
+The file name shown on the attachment.	附件上显示的文件名。
+Usage limit	用量限制
+Claude plan	Claude 计划
+Your organization is out of credits	你的组织额度已用完
+Cloud machines need credits or a plan	云机器需要额度或计划
+Added when you finish setup	完成设置时添加
+Both start when you finish setup	完成设置时两者都会启动
+No automatic reviews	不自动审查
+Once	一次
+First review only, when a pull request opens	仅在拉取请求打开时进行首次审查
+Every push	每次推送
+Each opening and every later push	每次打开及之后的每次推送
+Lowest cost, flags only high-confidence issues	成本最低，仅标记高置信度问题
+Balanced cost and intelligence	成本与智能均衡
+Highest intelligence, most thorough coverage	智能最高，覆盖最全面
+Capy auto routes review for you	Capy 会自动为你安排审查
+machine minutes a month	每月机器分钟
+review credits a month	每月审查额度
+of model usage a month	每月模型用量
+The new Max	新的 Max
+Machine minutes that would have been included	原本包含的机器分钟
+Reviews that would have been included	原本包含的审查
+Fewer monthly model credits	更少的每月模型额度
+, at today's rates	按当前费率
+Switch at renewal	续订时切换
+When to switch	切换时机
+Swarms and goals for Captains, and a redesigned Capy	面向 Captain 的集群与目标，以及重新设计的 Capy
+Captains v2 and a smoother, faster Capy	Captain v2 以及更流畅、更快的 Capy
+Token efficiency and one Needs you card	令牌效率与统一的“需要你处理”卡片
+Issues board, Drive editing, and a faster Capy	问题看板、Drive 编辑以及更快的 Capy
+Thread previews by project, and two-step sign-in on desktop	按项目预览线程，以及桌面端两步登录
+Captains and threads in one sidebar	Captain 与线程合并在一个侧边栏
+A Captains-first sidebar and a model picker with favorites	以 Captain 为先的侧边栏，以及带收藏的模型选择器
+Dock CLI on macOS, Linux, and Windows	macOS、Linux 和 Windows 上的 Dock CLI
+The Dock CLI now installs on macOS, Linux, and Windows	Dock CLI 现可在 macOS、Linux 和 Windows 上安装
+Captains and Issues are GA	Captain 和问题功能正式发布
+Explore, Themes, and Drive files	探索、主题和 Drive 文件
+Claude plan usage and OIDC cloud access	Claude 计划用量与 OIDC 云访问
+Spreadsheets, 3D files, and projects from any machine	电子表格、3D 文件以及来自任意机器的项目
+Private threads and projects	私有线程与项目
+Plugins and guided review	插件与引导式审查
+Subagents and the full GPT-6 context on Codex	子代理以及 Codex 上的完整 GPT-6 上下文
+Push notifications, free models on This Mac, and fixes	推送通知、此 Mac 上的免费模型以及修复
+Fixes and shortcuts	修复与快捷键
+Model connections and pull request reviews	模型连接与拉取请求审查
+Desktop notifications	桌面通知
+Linux fixes	Linux 修复
+Linux window, sign-in, and update fixes	Linux 窗口、登录和更新修复
+Sign-in without a keyring, and a relaunch after an update	无需密钥环的登录，以及更新后重新启动
+Capy for Desktop	Capy 桌面版
+Threads on cloud machines	云机器上的线程
+Capy Desktop	Capy 桌面版
+Past this, reviews are paid from your credits	超出部分，审查将从你的额度中扣除
+of model usage	模型用量
+Past this, model usage is pay as you go	超出部分，模型用量按量付费
+concurrent RAM	并发内存
+Machines up to	机器规格最高
+drive storage	Drive 存储
+Ask an organization admin to choose a plan or add balance	请组织管理员选择计划或添加余额
+Ask an organization admin to add balance	请组织管理员添加余额
+Reload threshold in dollars	充值阈值（美元）
+Reload target in dollars	充值目标（美元）
+Monthly reload cap in dollars	每月充值上限（美元）
+What made you cancel	取消的原因
+Tests	测试
+Database	数据库
+Generated	已生成
+Dashed circle	虚线圆
+Empty circle	空心圆
+Half circle	半圆
+Ring with progress	带进度的圆环
+Check circle	对勾圆
+X circle	叉号圆
+Clock	时钟
+Hourglass	沙漏
+Snoozed	已延后
+Blocked	已阻止
+Waiting on customer	等待客户
+Needs answer	需要回答
+Waiting on external	等待外部
+Dormant	休眠
+Eye	眼睛
+Test tube	试管
+Magnifying glass	放大镜
+Shield check	盾牌对勾
+Clipboard	剪贴板
+Rocket	火箭
+Box	盒子
+Package	包裹
+Shipping	运输
+Truck	卡车
+Parachute	降落伞
+Bug	漏洞
+Fire	火焰
+Siren	警报
+Idea	想法
+Circle check	圆形对勾
+Checkmark	对勾
+Inbox done	收件箱完成
+Trophy	奖杯
+Minus circle	减号圆
+Won't do	不做
+Duplicate	复制
+Gray	灰色
+Blue	蓝色
+Purple	紫色
+Pink	粉色
+Red	红色
+Orange	橙色
+Yellow	黄色
+Lime	青柠色
+Green	绿色
+Linking	正在关联
+Locate	定位
+Scanning worktrees	正在扫描工作树
+Other devices	其他设备
+Existing worktree	现有工作树
+Opening folder	正在打开文件夹
+The quotes around this value are part of it	此值两侧的引号也是值的一部分
+Paste value	粘贴值
+When should Capy use this	Capy 应在何时使用此值
+embedded URL credentials	嵌入的 URL 凭据
+Database URL	数据库 URL
+API secret token	API 密钥令牌
+OpenRouter API key	OpenRouter API 密钥
+Anthropic API key	Anthropic API 密钥
+OpenAI API key	OpenAI API 密钥
+GitHub access token	GitHub 访问令牌
+GitHub token	GitHub 令牌
+GitHub personal access token	GitHub 个人访问令牌
+AWS access key	AWS 访问密钥
+AWS access key ID	AWS 访问密钥 ID
+Google OAuth token	Google OAuth 令牌
+Stripe restricted or webhook key	Stripe 受限密钥或 Webhook 密钥
+Stripe live key	Stripe 正式密钥
+Stripe webhook secret	Stripe Webhook 密钥
+Slack app token	Slack 应用令牌
+Linear API key	Linear API 密钥
+PlanetScale token	PlanetScale 令牌
+Resend API key	Resend API 密钥
+Modal token ID	Modal 令牌 ID
+Modal token secret	Modal 令牌密钥
+Groq API key	Groq API 密钥
+GitLab access token	GitLab 访问令牌
+private key block	私钥块
+Private key	私钥
+Authorization credential header	Authorization 凭据头
+hardcoded secret assignment	硬编码密钥赋值
+Environment variable	环境变量
+No reasoning levels	无推理级别
+Fast	快速
+Ultrafast	极速
+Plan mode	计划模式
+Worktree base	工作树基础分支
+Prompt variant	提示词变体
+404 Page not found	404 页面未找到
+Frequently used	常用
+Free	免费
+Original	原始
+Window	窗口
+Change undone	更改已撤销
+Loading branches	正在加载分支
+Search branches	搜索分支
+Remove for everyone?	为所有人移除？
+Adjust Captain picture	调整 Captain 图片
+Follows project or organization default	跟随项目或组织默认值
+Use default	使用默认值
+Turn them on to hear back when a thread needs you or fails	开启后，当线程需要你或失败时会通知你
+Push reaches your phone only from the installed app	推送仅从已安装的应用发送到你的手机
+Show me	带我看看
+Thread list	线程列表
+Any	任意
+Not settled	未结算
+No PR	无 PR
+Filter threads	筛选线程
+Slack channel	Slack 频道
+Density	密度
+Sort by	排序方式
+Group by	分组方式
+Hidden folders	隐藏的文件夹
+Add to Captain	添加到 Captain
+Delete folder	删除文件夹
+Tag name	标签名称
+Search people	搜索成员
+No machine sizes	无机器规格
+Offline, signed out	离线，已退出登录
+Organization access lost	组织访问权限丢失
+Paired to another account	已配对到其他账号
+Tag someone in the org	在组织中提及某人
+Hand work to a Captain and its crew	将工作交给 Captain 及其团队
+Paired computers Capy can use	Capy 可使用的已配对电脑
+Agents this thread spawns	此线程生成的代理
+Plugins available to the agent	代理可用的插件
+Slack channels	Slack 频道
+Channels Capy can read and post in	Capy 可读取和发帖的频道
+Open and recent pull requests	打开和最近的拉取请求
+Reach this thread's machines when it starts	线程启动时可访问其机器
+Saved to the project for every thread when this one starts	此线程启动时保存到项目供所有线程使用
+Loading example	正在加载示例
+Add people or service users	添加成员或服务用户
+Status	状态
+Try again	重试
+Verify	验证
+Connect	连接
+Disconnect	断开连接
+Sign in	登录
+Role	角色
+Description	描述
+Next	下一个
+Source	来源
+Repository	仓库
+Reconnect	重新连接
+Active	活跃
+Change	更改
+Edit	编辑
+Share	分享
+Open	打开
+Use another method	使用其他方式
+Discard	放弃
+Member	成员
+Audience	受众
+Reply	回复
+Reload	重新加载
+Org	组织
+Unavailable	不可用
+Not connected	未连接
+Thread	线程

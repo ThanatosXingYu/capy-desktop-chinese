@@ -1,0 +1,152 @@
+New members	新成员
+Auto-reload receipts	自动充值收据
+Failed payments	失败的付款
+Shared by teammates	队友共享
+Paired devices	已配对设备
+Default project	默认项目
+Human feedback	人工反馈
+Your pull requests	你的拉取请求
+Agent config	代理配置
+Review tiers	审查层级
+PR filters	PR 筛选器
+Ignore paths	忽略路径
+Custom instructions	自定义指令
+Private work	私有工作
+Issue states	问题状态
+Plan	计划
+Sponsored allowance	赞助额度
+Workspace type	工作区类型
+Billing activity	账单活动
+Audit log	审计日志
+Invalid input	无效输入
+Unable to clear storage	无法清除存储
+Unable to get size	无法获取大小
+Unable to get keys	无法获取密钥
+non 2xx status code	非 2xx 状态码
+Capy can't confirm your sign-in	Capy 无法确认你的登录
+Confirm it's you to make this change	确认是你本人以进行此更改
+Verification did not go through, sign out and back in	验证未通过，请退出登录后重新登录
+Drive not syncing on this machine	此机器上的 Drive 未同步
+Sapphire Blue	蓝宝石蓝
+Galaxy Purple	银河紫
+Blushing Pink	腮红粉
+Capy Brown	Capy 棕
+Godmode Red	上帝模式红
+Pelican Orange	鹈鹕橙
+Yuzu Yellow	柚子黄
+Olive Hay	橄榄干草
+Grass Green	草绿
+Envious Emerald	羡慕翡翠
+Browser key is not readable	浏览器密钥不可读
+Revoke storage is unavailable	撤销存储不可用
+Revoke storage is unreadable	撤销存储不可读
+Revoke storage is full or unavailable	撤销存储已满或不可用
+The device read failed	设备读取失败
+Check for Updates	检查更新
+New Window	新建窗口
+Zoom In	放大
+Zoom Out	缩小
+Actual Size	实际大小
+Show Capy	显示 Capy
+Quit Capy	退出 Capy
+All Threads	所有线程
+New Thread	新建线程
+Computer Permissions	电脑权限
+Stop agent input	停止代理输入
+Copy Link	复制链接
+Open Link in Browser	在浏览器中打开链接
+File link	文件链接
+Toggle right pane	切换右侧窗格
+Hold to talk	按住说话
+Toggle pane	切换窗格
+Voice input	语音输入
+The app stopped rendering. Reload to continue.	应用已停止渲染。重新加载以继续。
+in progress	进行中
+Ultra	超大
+Hyper	超强
+Waiting on checks	等待检查
+Recently merged	最近合并
+Recently closed	最近关闭
+Installing update	正在安装更新
+Import did not finish	导入未完成
+Confirm organization action	确认组织操作
+You are in superadmin mode and this isn't your organization	你处于超级管理员模式，且这不是你的组织
+Confirm it's you	确认是你本人
+Continue in browser	在浏览器中继续
+Copy the link and open it in your browser	复制链接并在浏览器中打开
+Sidebar layout	侧边栏布局
+Pages at top	页面置顶
+Open links in desktop app	在桌面应用中打开链接
+Open PR links in	拉取请求链接打开方式
+Switch to existing tab	切换到现有标签页
+Open preview links in	预览链接打开方式
+Open external links in	外部链接打开方式
+Open files in	文件打开方式
+Search engine	搜索引擎
+Start at login	登录时启动
+At login	登录时
+Show in menu bar	在菜单栏中显示
+Menu bar organization	菜单栏组织
+Menu bar item	菜单栏项目
+Enter behavior	回车行为
+Microphone	麦克风
+Dashboard background	仪表盘背景
+Code font size	代码字体大小
+Diff view	差异视图
+Markdown view	Markdown 视图
+Hidden in pull requests	在拉取请求中隐藏
+Profile picture	头像
+User ID	用户 ID
+Sign-in methods	登录方式
+Authenticator app	身份验证器应用
+Recovery codes	恢复代码
+Referral link	推荐链接
+System notifications	系统通知
+Completion sound	完成提示音
+Sound volume	音量
+Custom sound	自定义提示音
+Test notification	测试通知
+Subscribe when you write	你写入时订阅
+Slack direct messages	Slack 私信
+PR merged	PR 已合并
+Review finished	审查完成
+All marketing email	所有营销邮件
+Voice input shortcut	语音输入快捷键
+Use Option as Meta key	将 Option 用作 Meta 键
+Zero data retention models only	仅零数据保留模型
+Default models	默认模型
+Slack default model	Slack 默认模型
+Linear default model	Linear 默认模型
+Organization default model and effort	组织默认模型与推理强度
+Your connections	你的连接
+Organization connections	组织连接
+When a subscription or key runs out	当订阅或密钥用完时
+When included usage runs out	当包含的用量用完时
+Setup & snapshot	设置与快照
+Set up with Capy	使用 Capy 设置
+Explore the marketplace	探索市场
+Add your own	添加你自己的
+Plugins and MCP servers on for everyone	对所有人启用的插件和 MCP 服务器
+Plugins and MCP servers you connect yourself	你自己连接的插件和 MCP 服务器
+Plugins and MCP servers you added	你添加的插件和 MCP 服务器
+Cloud checkpoints	云端检查点
+Let Capy move threads between this device and the cloud	允许 Capy 在此设备与云端之间移动线程
+Computer use	电脑操作
+Keep awake while agents are running	代理运行时保持唤醒
+Clone new projects into	克隆新项目到
+Worktree folder	工作树文件夹
+Import history	导入历史
+Channel projects	频道项目
+Offer to save a default project	提示保存默认项目
+Mute new threads by default	默认静音新线程
+Post confirmations	发布确认
+Link to the Capy thread	链接到 Capy 线程
+Aside prefix	旁注前缀
+Pull request links	拉取请求链接
+Quiet automation posts	静默自动化帖子
+Loaded before the first message	在第一条消息之前加载
+Skills in Drive	Drive 中的技能
+Regenerate the title when	重新生成标题的时机
+Archive idle threads	归档空闲线程
+Concurrent subagents	并发子代理
+Nested subagent depth	嵌套子代理深度
