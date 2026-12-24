@@ -1,6 +1,5 @@
 [
   ["^Tab (\\d)$", "标签页 $1"],
-  ["^Grant (.+)$", "授予 $1"],
   ["^Stop · (.+)$", "停止 · $1"],
   ["^Keeping awake · (\\d+) workspaces? running$", "保持唤醒 · $1 个工作区运行中"],
   ["^Version (.+) installs when the app restarts$", "版本 $1 将在应用重启时安装"],
@@ -14,9 +13,6 @@
   ["^(.+) works best from your Applications folder\\. Move it there and (.+) will reopen\\.$", "$1 在“应用程序”文件夹中运行效果最佳。将它移到那里后，$2 会重新打开。"],
   ["^(.+) keeps running in the tray$", "$1 将继续在托盘中运行"],
   ["^Threads can still use this (PC|Mac|computer)\\. Quit from the tray menu\\.$", "线程仍可使用这台$1。请从托盘菜单退出。"],
-  ["^Quit (.+)$", "退出 $1"],
-  ["^About (.+)$", "关于 $1"],
-  ["^Hide (.+)$", "隐藏 $1"],
   ["^Not enough disk space to update \\(needs (\\d+) MB\\)$", "磁盘空间不足，无法更新（需要 $1 MB）"],
   ["^The pairing was (.+): start it again$", "配对状态为 $1：请重新开始"],
   ["^Unknown editor: (.+)$", "未知编辑器：$1"],

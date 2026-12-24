@@ -1,0 +1,41 @@
+# English	Chinese (Simplified)
+5-hour left	5 小时剩余
+Capy sees each name and description, and opens a skill when a task matches	Capy 会查看每个名称和描述，并在任务匹配时打开技能
+Capy shows these only once, and each one signs you in once if you lose your passkeys	Capy 仅显示这些一次，如果你丢失通行密钥，每个代码可登录一次
+Capy signed out your other sessions and shows these codes only once, and your API keys keep working while a passkey is required	Capy 已退出你的其他会话，并且仅显示这些代码一次；在要求通行密钥期间，你的 API 密钥仍可继续使用
+Connect Google Workspace OAuth	连接 Google Workspace OAuth
+Connect Slack or Linear	连接 Slack 或 Linear
+Connected accounts, workspaces, and tools	已连接账号、工作区和工具
+Control whether your personal values, GitHub identity, Drive, memory, and personal MCP servers reach your organization's docks	控制你的个人值、GitHub 身份、Drive、记忆和个人 MCP 服务器是否可以到达组织的 Dock
+Domains, single sign-on, and MFA	域名、单点登录和 MFA
+Every member's threads can run on it after their own subscriptions and keys, and it moves from your list to the end of the organization's	每个成员的线程都可以在其自己的订阅和密钥之后使用它，它会从你的列表移到组织的末尾
+Find label	查找标签
+Find model	查找模型
+Find tag	查找标签
+GitHub, Linear, Slack, and the MCP servers your org connected	GitHub、Linear、Slack 以及你的组织连接的 MCP 服务器
+Header names use letters, digits, and dashes	请求头名称使用字母、数字和短横线
+Its avatar and alias are removed, and Slack stops resolving its name	其头像和别名会被移除，Slack 将停止解析其名称
+Machine connected	机器已连接
+Manage projects, setup, snapshots, and environment variables, or create new projects from repositories	管理项目、设置、快照和环境变量，或从仓库创建新项目
+Marketing, account, and billing email	营销、账号和账单邮件
+Never connected	从未连接
+No identity provider connected	未连接身份提供商
+Open in authenticator app	在身份验证器应用中打开
+Plugins, skills, and templates, listed by Capy	由 Capy 列出的插件、技能和模板
+Recently added	最近添加
+Repositories, pull requests, and your account	仓库、拉取请求和你的账号
+Sends IDs, dates, repos, and folders to suggest projects, but no titles or messages	发送 ID、日期、仓库和文件夹以推荐项目，但不发送标题或消息
+Set up a shared workspace for your team	为你的团队设置共享工作区
+Set up environment	设置环境
+Shown on threads, invitations, and integrations	显示在线程、邀请和集成中
+Text size in conversations, their code blocks, and the message box	对话、代码块和消息框中的文字大小
+Text size in diffs, files, the terminal, and chat code at the default chat text size	差异、文件、终端和聊天代码中的文字大小，默认使用聊天文字大小
+Waiting for DNS	正在等待 DNS
+Waiting for a test sign-in	正在等待测试登录
+Waiting for approval	正在等待批准
+Waiting for the machine to connect	正在等待机器连接
+Weekly left	每周剩余
+What's left	剩余内容
+Who can message it on a device, and the access Capy asked for	谁可以在设备上向它发送消息，以及 Capy 请求的访问权限
+Who can message, run, and control apps on this device, and every grant you can revoke	谁可以在此设备上发送消息、运行和控制应用，以及你可以撤销的每一项授权
+Your account and credentials will be deleted, and you'll lose access to every organization. Shared work and authored history remain	你的账号和凭据将被删除，你将失去对所有组织的访问权限。共享工作和创作历史会保留

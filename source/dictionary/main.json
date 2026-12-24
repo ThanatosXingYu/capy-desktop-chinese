@@ -197,5 +197,9 @@
   "Bad request": "错误请求",
   "Not found": "未找到",
   "The response exceeded the byte response limit": "响应超过字节限制",
-  "The diff exceeds the byte limit": "差异超过字节限制"
+  "The diff exceeds the byte limit": "差异超过字节限制",
+  "Grant Screen & System Audio Recording…": "授予屏幕与系统音频录制权限…",
+  "Grant System & App Protection Override…": "授予系统与应用保护覆盖权限…",
+  "Grant Device Control and Data Access…": "授予设备控制与数据访问权限…",
+  "Grant Accessibility…": "授予辅助功能权限…"
 }

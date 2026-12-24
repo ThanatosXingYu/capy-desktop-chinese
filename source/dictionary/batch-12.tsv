@@ -1,0 +1,69 @@
+# English	Chinese (Simplified)
+Authentication	身份验证
+Everyone in organization	组织中的所有人
+Everyone in the org	组织中的所有人
+Issue not found	未找到问题
+It was moved, or you don't have access to its project	它已被移动，或你无权访问其项目
+Manage projects	管理项目
+Mentioned you	提到了你
+Mobile builds and devices	移动构建和设备
+Move to a device	移动到设备
+Not checked	未检查
+Not ready	未就绪
+Only these GitHub bots can leave feedback Capy acts on	只有这些 GitHub 机器人可以留下 Capy 会处理的反馈
+Pages	页面
+Presence	在线状态
+Previews	预览
+Previous repositories	之前的仓库
+Promote to Captain	提升为 Captain
+Promotion unavailable	优惠不可用
+Randomize	随机化
+Reason for dismissing	忽略原因
+Remove dock	移除 Dock
+Remove for everyone	对所有人移除
+Remove pool	移除池
+Rename view	重命名视图
+Restarting machine	正在重启机器
+Returns	返回
+Review actions	审查操作
+Review and add	审查并添加
+Rotate key	轮换密钥
+Rules and files Capy follows on every review	Capy 每次审查时遵循的规则和文件
+Run threads on infrastructure your organization controls	在组织控制的基础设施上运行线程
+Running Setup again	正在重新运行设置
+Runs	运行
+Runs at	运行于
+Runs on	运行于
+Save keys	保存密钥
+Scroll to end	滚动到底部
+Search icons	搜索图标
+Search servers	搜索服务器
+Search shared plugins	搜索共享插件
+Search variables	搜索变量
+Sending…	正在发送…
+Setup step database for picnic failed, Capy keeps working, commands that need database may fail until it passes	picnic 的设置步骤数据库失败，Capy 会继续工作，需要数据库的命令在通过前可能会失败
+Share with people	与人们共享
+Side chat	侧边聊天
+Sign in to add	登录以添加
+Sign in with the email this offer was sent to	使用此优惠发送到的邮箱登录
+Skip for now	暂时跳过
+Status check	状态检查
+Stop watching	停止监视
+Sync	同步
+That project no longer exists	该项目已不存在
+The JWT auth role machines log in with, one per project so another project's setup never replaces it	机器登录使用的 JWT 认证角色，每个项目一个，以免其他项目的设置覆盖它
+The dependency reader app is not configured for this organization	此组织未配置依赖读取应用
+This offer has already been used	此优惠已被使用
+This update needs a newer version of Capy	此更新需要更新版本的 Capy
+Thread code	线程代码
+Transfer private work	转移私有工作
+Two-step verification required	需要两步验证
+UI digest	UI 摘要
+Update connection	更新连接
+View MCP & plugins	查看 MCP 与插件
+View name	视图名称
+When Capy should use this skill	Capy 何时应使用此技能
+Where the JWT auth method is enabled, use a mount only Capy uses, its config trusts Capy's issuer alone	在启用 JWT 认证方法的位置，使用仅 Capy 使用的挂载点，其配置仅信任 Capy 的颁发者
+Withdrawn	已撤回
+a message	一条消息
+issuer URL	颁发者 URL
