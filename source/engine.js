@@ -42,11 +42,11 @@
 
   var ATTRS = ["placeholder", "aria-label", "title", "alt", "data-tooltip", "data-placeholder", "data-title"];
 
-  function blocked(el) {
+  function blocked(el, allowFormControl) {
     var start = el;
     var n = 0;
     while (el && el.nodeType === 1 && n++ < 60) {
-      if (SKIP_TAGS[el.tagName]) return true;
+      if (SKIP_TAGS[el.tagName] && !(allowFormControl && (el.tagName === "INPUT" || el.tagName === "TEXTAREA"))) return true;
       if (el.hasAttribute && (el.hasAttribute("contenteditable") || el.hasAttribute("data-zhcn-skip"))) return true;
       el = el.parentElement;
     }
@@ -119,7 +119,7 @@
   }
 
   function doAttrs(el) {
-    if (!el || el.nodeType !== 1 || blocked(el)) return;
+    if (!el || el.nodeType !== 1 || blocked(el, true)) return;
     for (var i = 0; i < ATTRS.length; i++) {
       var a = ATTRS[i];
       if (!el.hasAttribute || !el.hasAttribute(a)) continue;

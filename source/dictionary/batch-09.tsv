@@ -1,0 +1,496 @@
+# English	Chinese (Simplified)
+, / for commands, @ for context	，/ 用于命令，@ 用于上下文
+, done	，完成
+5 to 10 word present-continuous summary, like `Waiting for tests to finish`.	5 到 10 个词的现在进行时摘要，例如 `Waiting for tests to finish`。
+@max-[40rem]/files:flex-1 @max-[40rem]/files:shrink	@max-[40rem]/files:flex-1 @max-[40rem]/files:shrink
+@max-[60rem]/list:flex-1 @max-[60rem]/list:shrink	@max-[60rem]/list:flex-1 @max-[60rem]/list:shrink
+A coding agent that takes a task from the web app, Slack, Linear, or the API and opens the pull request	一个从 Web 应用、Slack、Linear 或 API 接收任务并打开拉取请求的编程代理
+A free model such as MiMo-V2.6 Pro runs on This Mac for an organization with no plan, without opening the paywall	对于没有套餐的组织，MiMo-V2.6 Pro 等免费模型可在此 Mac 上运行，不会弹出付费墙
+A new thread each run	每次运行新建一个线程
+A notification when a thread finishes or needs you, with sounds and filters on the **Notifications** page	线程完成或需要你处理时发出通知，可在 **通知** 页面设置声音和筛选
+A thread runs in a linked folder on your Mac or Windows PC, with your own git credentials	线程在你 Mac 或 Windows PC 上关联的文件夹中运行，使用你自己的 Git 凭据
+A thread that moved to the cloud can move back with **Return to** your device in the machine menu	已移到云端的线程可以通过机器菜单中的 **返回到** 你的设备移回
+Abliterated	Abliterated
+Add a schedule, an event or a webhook to start runs	添加计划、事件或 Webhook 来启动运行
+Add credits from $5	从 $5 起添加额度
+Add description	添加描述
+Add it to a Captain's crew to have another Captain own the work	将其添加到 Captain 的团队，让另一个 Captain 负责这项工作
+Add labels	添加标签
+Add review summary	添加审查摘要
+Add reviewers	添加审阅者
+Alerts	警报
+All automations	所有自动化
+All commits	所有提交
+All filters	所有筛选
+All threads	所有线程
+Alphabetical	按字母顺序
+Alt	Alt
+An asynchronous Effect was executed with Effect.runSync	异步 Effect 被 Effect.runSync 执行
+An existing thread	现有线程
+An opt-in switch on the **This Mac** device page that keeps a Mac on power awake, lid closed included, while a thread runs	**此 Mac** 设备页面上的可选开关，在线程运行期间让 Mac 保持供电唤醒，包括合上盖子时
+Any filter	任意筛选
+Approve or request changes	批准或请求更改
+Ask an organization admin to upgrade	请组织管理员升级
+Assigned	已分配
+Attach files	附加文件
+Attach image	附加图片
+Attachments aren't available here	此处不支持附件
+Automation started	自动化已启动
+Automations start when a Linear issue is created, changes status, or a cycle ends, filtered by team and label	当 Linear 问题创建、状态更改或周期结束时启动自动化，可按团队和标签筛选
+Base	基础
+Before / after	之前 / 之后
+Bot messages	机器人消息
+Branch to check out for this repository.	要为此仓库检出的分支。
+Bring your local sessions into Capy and pick up where you left off	将本地会话导入 Capy，并从上次中断处继续
+Browse	浏览
+Browse files	浏览文件
+Browse in Finder	在访达中浏览
+Canary	金丝雀
+Captain code (SCO-6142), jam id, name, alias, or "this". Defaults to "this".	Captain 代码（SCO-6142）、jam id、名称、别名或 "this"。默认为 "this"。
+Capy Drive	Capy Drive
+Capy cloud machine	Capy 云机器
+Capy comments on every pull request the way a careful teammate would, like this:	Capy 会像细心的队友一样对每个拉取请求发表评论，例如：
+Capy is an OIDC issuer: a project's machines get short-lived, federated credentials for Google Cloud, AWS, Azure, Vault, or any OIDC relying party	Capy 是一个 OIDC 颁发者：项目的机器可以获得用于 Google Cloud、AWS、Azure、Vault 或任何 OIDC 依赖方的短期联合凭据
+Capy reads and edits your Paper files, with the canvas open beside the thread	Capy 可以读取和编辑你的 Paper 文件，画布会在​​线程旁打开
+Category	类别
+Caution	注意
+Change model	更改模型
+Changed since this guide	自本指南以来已更改
+Changes look good	更改看起来不错
+Changes needed before merge	合并前需要更改
+Changes requested	请求了更改
+Choose a folder	选择文件夹
+Choose another microphone in Settings → General	在“设置 → 通用”中选择其他麦克风
+Choose how to create your automation	选择如何创建自动化
+Choose when a thread compacts from its context meter, up to the model's full window	根据上下文用量表选择线程何时压缩，最高可使用模型的完整窗口
+Classify and triage arbitrary external events through a secure webhook	通过安全的 Webhook 对任意外部事件进行分类和分诊
+Classify technical Slack questions and draft answers grounded in repository context	对技术性 Slack 问题进行分类，并基于仓库上下文起草回答
+Clear selection	清除选择
+Collecting accepts events; queued has one automation run; cancelled retains scrubbed history without a run.	收集状态接收事件；排队状态有一个自动化运行；取消状态保留已清理的历史记录但没有运行。
+Column options	列选项
+Combine all commits	合并所有提交
+Comment before closing	关闭前评论
+Comments and reviews	评论和审查
+Comments on unchanged files	对未更改文件的评论
+Compute for each run's machine, project default when unset	每次运行所用机器的计算资源，未设置时使用项目默认值
+Confirm event-triggered dock access	确认事件触发的 Dock 访问权限
+Confirmation required	需要确认
+Contact Capy support for more storage	联系 Capy 支持以获取更多存储
+Copies between any two machines run beside the thread instead of blocking it	任意两台机器之间的复制会在线程旁运行，而不会阻塞线程
+Could not confirm save or check Linear	无法确认保存或检查 Linear
+Could not confirm save, Linear already shows this priority	无法确认保存，Linear 已显示此优先级
+Could not confirm save, Linear shows a different priority	无法确认保存，Linear 显示了不同的优先级
+Could not confirm save, Linear still shows the previous priority	无法确认保存，Linear 仍显示之前的优先级
+Could not link the GitHub installation	无法关联 GitHub 安装
+Could not load events	无法加载事件
+Could not read the audio	无法读取音频
+Could not refresh events, showing the last available update	无法刷新事件，显示最近一次可用更新
+Could not save reviewed state	无法保存已审查状态
+Create a project from a folder on any of your paired machines, in the web app or the desktop app	在 Web 应用或桌面应用中，从任意已配对机器上的文件夹创建项目
+Create an automation for	创建自动化用于
+Create issue	创建问题
+Create pull request	创建拉取请求
+Create with Capy	使用 Capy 创建
+Custom schedule	自定义计划
+Custom webhook triage	自定义 Webhook 分诊
+Cycles	周期
+Data size	数据大小
+Day	日
+Decode only schema	仅解码模式
+Describe the changes	描述更改
+Describe what you want and Capy builds it in a thread	描述你想要的内容，Capy 会在线程中构建
+Direction	方向
+Disable auto-merge	禁用自动合并
+Dock	Dock
+Draft opened	打开了草稿
+Drag a tab or the chat to the edge of a pane to put a file, an issue, or a pull request beside it	将标签页或聊天拖到面板边缘，即可在旁边放置文件、问题或拉取请求
+Drive is full	Drive 已满
+Drop files to attach	拖放文件以附加
+Drop to move to	拖放到此处以移动到
+Dry-run	试运行
+Duplicate to	复制到
+Durable files available to every run	每次运行都可用的持久文件
+Each file Capy works on opens as a tab beside the conversation, where you can edit it yourself	Capy 处理的每个文件都会在对话旁以标签页打开，你可以自行编辑
+Each system has a one-line installer that checks the download before it installs	每个系统都有一行安装命令，会在安装前校验下载内容
+Each thread works on its own cloud machine with your repositories cloned and opens the pull request	每个线程都在自己的云机器上工作，克隆你的仓库并打开拉取请求
+Each trigger and its run shows here	每个触发器及其运行会显示在这里
+Earlier messages are in Slack	更早的消息在 Slack 中
+Edit the existing one instead	改为编辑现有的
+Editing cancels any run waiting for device access	编辑会取消任何等待设备访问的运行
+Emoji	表情符号
+Empty project	空项目
+Encode only schema	仅编码模式
+Esc	Esc
+Events	事件
+Every reviewed pull request gets a guide that opens on an overview with before and after views	每个被审查的拉取请求都会获得一份指南，打开后显示包含前后对比视图的概览
+Expand	展开
+Expected a Stream payload	期望 Stream 负载
+Expected a Uint8Array	期望 Uint8Array
+Expected a record	期望记录
+Expected a string	期望字符串
+Feedback without approving	提供反馈但不批准
+File each run's thread into these folders	将每次运行的线程归档到这些文件夹
+File mapping diagnostics	文件映射诊断
+Files open beside the conversation, with every earlier version a click away and **Compare** to see what changed	文件在对话旁打开，每个早期版本都只需点击一下，使用 **比较** 查看更改
+Finish saving your changes before enabling	启用前请先保存更改
+First received	首次接收
+Fit	适应
+Folder on a machine	机器上的文件夹
+Found a '=' character, but it is not at the end	发现 '=' 字符，但它不在末尾
+Frequency	频率
+Future ISO-8601 instant within 7 days, for a wake named as a time. Not with duration_seconds.	未来 7 天内的 ISO-8601 时间点，用于按时间命名的唤醒。不能与 duration_seconds 同时使用。
+Git URL	Git URL
+GitHub refused the review	GitHub 拒绝了审查
+Go to Drive	前往 Drive
+Go to Explore	前往探索
+Go to Memory	前往记忆
+Go to automations	前往自动化
+Go to issues	前往问题
+Go to projects	前往项目
+Go to pull requests	前往拉取请求
+Go to shared links	前往共享链接
+Go to threads	前往线程
+Google and SSO sign-in on the desktop app now continues to your second factor, whether that's an authenticator code, a passkey, or a recovery code	桌面应用上的 Google 和 SSO 登录现在会继续进入第二重验证，无论是身份验证器代码、通行密钥还是恢复代码
+Gravity ad card, December 2026	Gravity 广告卡片，2026 年 12 月
+Group your threads by project or by folder, or keep them in one list, in the sidebar and on the Threads page	在侧边栏和线程页面中，按项目或文件夹对线程分组，或保留在一个列表中
+Grouped values	分组值
+Grouping window	分组窗口
+Hand a thread to a cloud machine and it keeps going after you close your laptop	将线程交给云机器，即使你合上笔记本电脑它也会继续运行
+Has pull request	有拉取请求
+Has related issues	有相关问题
+Has relations	有关系
+Has sub-issues	有子问题
+Healthcheck	健康检查
+Hidden files	隐藏文件
+Hide closed sub-issues	隐藏已关闭的子问题
+Hide comments	隐藏评论
+Image unavailable	图片不可用
+Important	重要
+Includes each Captain's crew threads	包含每个 Captain 的团队线程
+Incoming events	传入事件
+Install capy dock on a Windows machine with one PowerShell command, as well as on macOS and Linux	使用一行 PowerShell 命令在 Windows 机器上安装 capy dock，macOS 和 Linux 同样支持
+Install on another GitHub account	安装到另一个 GitHub 账号
+Investigate new or regressed Sentry issues and prepare verified fixes	调查新的或回归的 Sentry 问题并准备经验证的修复
+Is a sub-issue	是子问题
+Is blocked	被阻塞
+Is blocking	阻塞中
+It may have been deleted	它可能已被删除
+It may have been deleted, head back to automations	它可能已被删除，请返回自动化
+Large workspace, showing the first part of the tree	大型工作区，仅显示目录树的第一部分
+Last received	最近接收
+Levels	电平
+Linear is temporarily unavailable	Linear 暂时不可用
+Linear issue to PR	Linear 问题转 PR
+Linear needs read access	Linear 需要读取权限
+Linear priority edit access is no longer valid	Linear 优先级编辑权限已失效
+Load latest	加载最新
+Load more files	加载更多文件
+Loading Slack details…	正在加载 Slack 详情…
+Loading activity	正在加载活动
+Loading model	正在加载模型
+Loading reviewed files	正在加载已审查文件
+Loading…	正在加载…
+Long threads on GPT-6 models run faster and keep going more reliably after compaction	GPT-6 模型上的长线程运行更快，压缩后也能更可靠地继续
+Main CI	主 CI
+Make this thread a Captain	将此线程设为 Captain
+Manage files	管理文件
+Manage in Skills	在技能中管理
+Manual invoke	手动调用
+Match case	区分大小写
+Matching pattern	匹配模式
+Members on your verified domains sign in with their work Google account, renewing monthly with your plan until you cancel it in Billing	已验证域名下的成员使用工作 Google 账号登录，随你的套餐按月续订，直到你在账单中取消
+Mentions	提及
+Merge the latest base into this branch	将最新基础分支合并到此分支
+Message posted	发布了消息
+Messages	消息
+Minute, hour, day of month, month, day of week, press Enter to apply	分钟、小时、日、月、星期，按 Enter 应用
+My automations	我的自动化
+My threads	我的线程
+Neutral	中性
+Next bill $	下次账单 $
+Next tick	下次触发
+No events in this view	此视图中没有事件
+No events yet	还没有事件
+No issues	没有问题
+No issues in	没有问题在
+No matching checks	没有匹配的检查
+No open pull requests	没有未关闭的拉取请求
+No priority	无优先级
+No pull request	没有拉取请求
+No pull requests	没有拉取请求
+No reaction	无表情回应
+No repository yet	还没有仓库
+No tags	没有标签
+No team mapped	未映射团队
+No thread started, no credits spent	未启动线程，未消耗额度
+No thread was started	未启动线程
+No threads in this project	此项目中没有线程
+No triggers	没有触发器
+No triggers yet	还没有触发器
+Not delivered	未送达
+Not opened by Capy	不是由 Capy 打开的
+Not reviewed yet	尚未审查
+Note	备注
+Nothing to preview	没有可预览的内容
+Off-schedule	计划外
+On an organization MCP server, each member can connect their own account instead of sharing one login	在组织 MCP 服务器上，每个成员都可以连接自己的账号，而不是共享一个登录
+On the desktop app, start a thread on This Mac with no project, for general work on your computer	在桌面应用中，可以在此 Mac 上启动没有项目的线程，用于电脑上的通用工作
+Open a pull request from a repository branch	从仓库分支打开拉取请求
+Open project	打开项目
+Open table	打开表格
+Opened	已打开
+Other emoji	其他表情
+Over the 2 GiB total limit	超过 2 GiB 总大小限制
+POST to	POST 到
+Paper	Paper
+Past the included amount, work is paid from your usage balance	超出包含额度的工作将从你的用量余额中支付
+Paste JSON payload or message text	粘贴 JSON 负载或消息文本
+Payload must be a FormData	负载必须是 FormData
+People you add see this folder but need access to each thread	你添加的人可以看到此文件夹，但需要获得每个线程的访问权限
+Pick	选择
+Pick a Claude Code model to run Claude on your own Claude Pro or Max subscription, through the Claude Agent SDK	选择 Claude Code 模型，通过 Claude Agent SDK 在你自己的 Claude Pro 或 Max 订阅上运行 Claude
+Picks a GitHub repository instead	改为选择 GitHub 仓库
+Pixel grid	像素网格
+Point Capy at a local folder and it works on your files directly, with your own git and credentials	让 Capy 指向本地文件夹，它就会直接处理你的文件，使用你自己的 Git 和凭据
+Posted	已发布
+Prepare small, safe dependency updates on a weekly cadence	每周准备小型、安全的依赖更新
+Preserve commit history	保留提交历史
+Press Enter to add	按 Enter 添加
+Previous match	上一个匹配
+Pricing menu, November 2026	定价菜单，2026 年 11 月
+Priority edits are unavailable for this issue	此问题无法编辑优先级
+Project or org default	项目或组织默认值
+Pushed	已推送
+Reactions	表情回应
+Read and notifications	读取和通知
+Reading table	正在读取表格
+Reading workbook	正在读取工作簿
+Reading your projects folder	正在读取你的项目文件夹
+Reapply all commits	重新应用所有提交
+Rebase and merge	变基并合并
+Received	已接收
+Recent	最近
+Refresh repositories	刷新仓库
+Regular expression	正则表达式
+Relations	关系
+Remove filters and save	移除筛选并保存
+Remove one first	请先移除一个
+Remove webhook trigger	移除 Webhook 触发器
+Reopened or regressed	重新打开或回归
+Replace All	全部替换
+Replace triggers	替换触发器
+Repository in owner/repo format.	owner/repo 格式的仓库。
+Request changes	请求更改
+Reset zoom	重置缩放
+Resume when any watched item finishes (default) or only when all do.	当任意监视项完成时恢复（默认），或仅当全部完成时恢复。
+Review comment created	创建了审查评论
+Review submitted	提交了审查
+Review thread changed	审查线程已更改
+Reviewers	审阅者
+Rotate URL…	轮换 URL…
+Rotate webhook URL	轮换 Webhook URL
+Run	运行
+Run a model Capy's catalog doesn't list yet on your own Anthropic, OpenAI, Google, or xAI key	使用你自己的 Anthropic、OpenAI、Google 或 xAI 密钥运行 Capy 目录中尚未列出的模型
+Run grouped events together once the wait time or event limit is reached	达到等待时间或事件上限后，将分组事件一起运行
+Run limit	运行上限
+Run limit, pin, folders, tags and Slack	运行上限、固定、文件夹、标签和 Slack
+Runs and spend per day	每日运行次数和支出
+Runs live and starts a thread	实时运行并启动线程
+Runs start their thread in this project	运行在此项目中启动线程
+Runs when any of these conditions are met	满足以下任一条件时运行
+Save automation	保存自动化
+Saving trigger changes removes all legacy filters	保存触发器更改会移除所有旧版筛选
+Saving trigger changes removes all legacy filters, which you can’t add back	保存触发器更改会移除所有旧版筛选，且无法再加回
+Search automations	搜索自动化
+Search didn't load	搜索未加载
+Search files or threads	搜索文件或线程
+Search issues	搜索问题
+Search labels	搜索标签
+Search members and service users	搜索成员和服务用户
+Search pull requests	搜索拉取请求
+Search reviewers	搜索审阅者
+Security check did not pass, try again	安全检查未通过，请重试
+Select a repository	选择仓库
+Sentry issue investigation	Sentry 问题调查
+Sentry project	Sentry 项目
+Show empty sections	显示空分区
+Shown once when the trigger was created	仅在创建触发器时显示一次
+Skills available to the automation	自动化可用的技能
+Slack customer bug triage	Slack 客户缺陷分诊
+Slack support question triage	Slack 支持问题分诊
+Some files could not be listed	部分文件无法列出
+Sorting	正在排序
+Speed	速度
+Spend	支出
+Stale	已过期
+Start	开始
+Start from scratch	从头开始
+Start now	立即开始
+Status changed	状态已更改
+Stop and keep text	停止并保留文本
+Stop automatic merging	停止自动合并
+Stop comparing	停止比较
+Streaming request bodies are not supported in this runtime	此运行时不支持流式请求体
+Submit review	提交审查
+Subscribers	订阅者
+Switching organizations while a thread is open now keeps the organization you picked instead of switching back	在线程打开时切换组织，现在会保留你选择的组织，而不会切回
+Test against sample event	使用示例事件测试
+The **Billing** page shows the memory your running cloud machines use against your plan's budget	**账单** 页面会显示运行中的云机器内存使用量相对于套餐预算的情况
+The **Shared** view in Capy Drive lists every file with a share link and who can open it	Capy Drive 中的 **共享** 视图会列出每个带共享链接的文件以及谁可以打开它
+The URL stops working for good and events still being grouped are discarded	该 URL 将永久失效，仍在分组中的事件会被丢弃
+The boundary that closed or cancelled a webhook batch.	关闭或取消 Webhook 批次的边界。
+The current URL stops working immediately, the new one is shown once	当前 URL 会立即失效，新 URL 只显示一次
+The desktop app opens its window before its background services finish loading	桌面应用会在后台服务加载完成前打开窗口
+The file's exact size in bytes. The PUT must send it as `Content-Length`.	文件的精确字节大小。PUT 必须将其作为 `Content-Length` 发送。
+The file's media type, such as `image/png` or `video/mp4`, 1-255 printable ASCII characters. The PUT must send it as `Content-Type`.	文件的媒体类型，例如 `image/png` 或 `video/mp4`，1-255 个可打印 ASCII 字符。PUT 必须将其作为 `Content-Type` 发送。
+The old URL stopped working	旧 URL 已停止工作
+The sidebar lists your Captains first and your threads under them, so you scroll instead of switching	侧边栏会先列出你的 Captain，再列出其下的线程，这样你只需滚动而无需切换
+The upload's id. Attach it to a message by passing it in the send's `files`.	上传的 ID。在发送时通过 `files` 传入即可附加到消息。
+This URL won't be shown again	此 URL 不会再次显示
+This draft runs without legacy filters	此草稿运行时不会使用旧版筛选
+This page doesn't exist, or you don't have access to it. If someone sent you this link, ask them to share it with you.	此页面不存在，或你无权访问。如果有人发给你这个链接，请让对方与你共享。
+Thread rows say when a pull request's checks are pending or failing, or when it's ready	线程行会显示拉取请求的检查是待定、失败还是已就绪
+Thread's current model	线程的当前模型
+Threads start from the web app, a Slack mention, a Linear issue, or the public API	线程可以从 Web 应用、Slack 提及、Linear 问题或公共 API 启动
+Timezone	时区
+Tip	提示
+Top level	顶层
+Top-level	顶层
+Triggered	已触发
+Turn implementation-ready Linear issues into scoped pull requests	将可实施的 Linear 问题转化为范围明确的拉取请求
+Turn it on in Settings → Review	在“设置 → 审查”中开启
+Type a project name	输入项目名称
+Type to search PR authors	输入以搜索 PR 作者
+Ungrouped changes	未分组的更改
+Unhandled error in atom finalizer	原子终结器中有未处理的错误
+Unsaved draft	未保存的草稿
+Up to 250 MB per file	每个文件最大 250 MB
+Update branch	更新分支
+Updated in Linear, refresh to retry	已在 Linear 中更新，刷新以重试
+Updating guide	正在更新指南
+Video	视频
+Video unavailable, open in a new tab	视频不可用，请在新标签页中打开
+View latest	查看最新
+View thread	查看线程
+View threads	查看线程
+Voice input is using the system default microphone	语音输入正在使用系统默认麦克风
+Voice input isn't available here	此处不支持语音输入
+Wait up to	最多等待
+Weekly dependency updates	每周依赖更新
+What Capy does when the automation triggers, trigger context is added automatically	自动化触发时 Capy 执行的操作，触发器上下文会自动添加
+When to run	何时运行
+When your threads are grouped by project, each row shows the thread's latest message instead of repeating the project's name	当线程按项目分组时，每一行会显示线程的最新消息，而不是重复项目名称
+Which machine has the folder?	哪台机器有这个文件夹？
+Which repository is this folder?	这个文件夹是哪个仓库？
+Windows Large	Windows 大型
+Windows Medium	Windows 中型
+Windows Ultra	Windows 超大型
+With Drive's new engine, files appear on a new machine in under a second and older versions open right away	借助 Drive 的新引擎，文件会在不到一秒内出现在新机器上，旧版本也能立即打开
+Without new events	没有新事件
+Workflow run completed	工作流运行完成
+Would fail	会失败
+Your bank wants you to confirm this payment on the Stripe page	你的银行要求你在 Stripe 页面确认此付款
+Your browser or Home Screen app gets a notification when a thread mentions you or fails, even with Capy closed	即使 Capy 已关闭，当线程提及你或失败时，你的浏览器或主屏幕应用也会收到通知
+Your last saved settings will stay in effect	你上次保存的设置将继续生效
+Your own sent messages open for editing, with a switcher between their versions	你自己发送的消息可以打开编辑，并可在版本之间切换
+Zoom	缩放
+any reaction	任意表情回应
+arrow-left-right, sort 2, switch horizonatl	arrow-left-right, sort 2, switch horizonatl
+arrow-rotate-clockwise, rotate-right	arrow-rotate-clockwise, rotate-right
+arrow-rotate-counter-clockwise, rotate-left	arrow-rotate-counter-clockwise, rotate-left
+arrow-undo-up, back, top	arrow-undo-up, back, top
+billing@company.com	billing@company.com
+bookmark, banner, flag, tag	bookmark, banner, flag, tag
+bots included	包含机器人
+brain, thinking, human, clever	brain, thinking, human, clever
+bubble-check, comment, feedback	bubble-check, comment, feedback
+bubble-dots, comment, feedback	bubble-dots, comment, feedback
+bubble-question, comment, feedback	bubble-question, comment, feedback
+bubble-sparkle, message, like, heart	bubble-sparkle, message, like, heart
+bubble-wide, message, chat	bubble-wide, message, chat
+bug, issue	bug, issue
+can not create stream from empty body	无法从空请求体创建流
+chart-1, statistics, flipchart, presentation, graph 2	chart-1, statistics, flipchart, presentation, graph 2
+check-circle-2, done, confirm, save, success	check-circle-2, done, confirm, save, success
+circle-ban-sign, circle, block, ads	circle-ban-sign, circle, block, ads
+circle-check, check radio, circle, checkbox, check, checkmark, confirm	circle-check, check radio, circle, checkbox, check, checkmark, confirm
+circle-info, info circle, tooltip, information	circle-info, info circle, tooltip, information
+circle-minus, remove	circle-minus, remove
+circle-questionmark, faq, help, questionaire	circle-questionmark, faq, help, questionaire
+circle-x, close, checkbox, remove, failed, cancel	circle-x, close, checkbox, remove, failed, cancel
+client.error	client.error
+clipboard, copy, list	clipboard, copy, list
+clock-snooze, timer, snooze, zz	clock-snooze, timer, snooze, zz
+code-analyze, vibe-coding	code-analyze, vibe-coding
+coins, money, transfer	coins, money, transfer
+console, terminal	console, terminal
+crown, vip	crown, vip
+currency-dollar, money	currency-dollar, money
+diamond, pro, premium	diamond, pro, premium
+door, login, logout	door, login, logout
+dot-grid-1x3-horizontal, menu, drag, grab	dot-grid-1x3-horizontal, menu, drag, grab
+dot-grid-2x3, menu, drag, grab	dot-grid-2x3, menu, drag, grab
+email-2-check, valid	email-2-check, valid
+exclamation-circle, info, warning	exclamation-circle, info, warning
+exclamation-triangle, error, warning, alert	exclamation-triangle, error, warning, alert
+eye-open, show, see, reveal, look, visible	eye-open, show, see, reveal, look, visible
+eye-slash, hide, eye off, see, look, not visible	eye-slash, hide, eye off, see, look, not visible
+fetch cannot hand over the connection of an HTTP upgrade	fetch 无法移交 HTTP 升级的连接
+fetch cannot send an HTTP upgrade request	fetch 无法发送 HTTP 升级请求
+files, documents	files, documents
+filter-1, sort	filter-1, sort
+fire-1, flame, hot, heat	fire-1, flame, hot, heat
+flag-1, priority	flag-1, priority
+gift-1, present	gift-1, present
+globe, network, translate	globe, network, translate
+hand-5-finger, select	hand-5-finger, select
+hashtag, #	hashtag, #
+home, house	home, house
+humans only	仅人类
+inbox-checked, saved	inbox-checked, saved
+includes all of	包含全部
+includes any of	包含任意
+includes none of	不包含任何
+issue author	问题作者
+key-1, password	key-1, password
+key-2, password	key-2, password
+layers-three, stack	layers-three, stack
+lightbulb-glow, idea, reasoning, think	lightbulb-glow, idea, reasoning, think
+lock, private	lock, private
+macbook, laptop, computer	macbook, laptop, computer
+machineArtifact	machineArtifact
+moon, dark-mode, night	moon, dark-mode, night
+no reaction	无表情回应
+package, delivery	package, delivery
+paperclip-1, attachment	paperclip-1, attachment
+parachute, airdrop	parachute, airdrop
+phone, iphone, mobile	phone, iphone, mobile
+plan, process, connect, path	plan, process, connect, path
+plus-large, add large	plus-large, add large
+processor, chip	processor, chip
+progress-75, ideas, open, status, tas	progress-75, ideas, open, status, tas
+px-1.5	px-1.5
+px-2 pt-1	px-2 pt-1
+rocket, startup, launch	rocket, startup, launch
+rotate, rotation, x-axis	rotate, rotation, x-axis
+server-2, storage, data, coins, money	server-2, storage, data, coins, money
+shield-check, security, protection	shield-check, security, protection
+shipping, truck, delivery	shipping, truck, delivery
+siren, alarm	siren, alarm
+sleep, snooze, zzz	sleep, snooze, zzz
+sparkle-2, star, magic, ai	sparkle-2, star, magic, ai
+speed-high, limit, speedometer, level	speed-high, limit, speedometer, level
+star, favorite, award	star, favorite, award
+storedContent	storedContent
+studio-display, thunderbolt	studio-display, thunderbolt
+support@capy.ai	support@capy.ai
+tag, sale	tag, sale
+tasks, lists, todos	tasks, lists, todos
+trash-can, delete, remove, garbage, waste	trash-can, delete, remove, garbage, waste
+trophy, win, champion	trophy, win, champion
+truck, delivery	truck, delivery
+undeclared status code	未声明的状态码
+user-add, people, person, member	user-add, people, person, member
+user-edit, people, person, member	user-edit, people, person, member
+user-group, team, club, member, friends, community	user-group, team, club, member, friends, community
+webhook URL	Webhook URL

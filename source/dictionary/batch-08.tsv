@@ -1,0 +1,505 @@
+# English	Chinese (Simplified)
+-----BEGIN CERTIFICATE-----	-----BEGIN CERTIFICATE-----
+A finished thread rings like this, click to open settings	线程完成时会这样响铃，点击打开设置
+A name you'll recognize when you sign in or remove it	一个你在登录或移除时能认出的名称
+A second factor on top of every other sign-in	在所有其他登录方式之上增加的第二重验证
+API key help	API 密钥帮助
+Accept an invitation or join with your work email	接受邀请或使用工作邮箱加入
+Account suspended	账号已暂停
+Account wallpapers	账号壁纸
+Accounts	账号
+Acme	Acme
+Active goals	活跃目标
+Acts as	代表身份
+Add Capy to your Home Screen	将 Capy 添加到主屏幕
+Add Capy to your Home Screen first, then turn on push here	先将 Capy 添加到主屏幕，然后在此开启推送
+Add Capy to your workspace	将 Capy 添加到你的工作区
+Add from GitHub	从 GitHub 添加
+Add single sign-on	添加单点登录
+Add to Home Screen	添加到主屏幕
+Advanced colors	高级颜色
+All categories	所有类别
+Allow access	允许访问
+Allow every model	允许所有模型
+Amazon Bedrock	Amazon Bedrock
+Anthropic messages	Anthropic 消息
+Any automation	任何自动化
+App Federation Metadata Url	应用联合元数据 URL
+Approve a machine asking to join Capy	批准请求加入 Capy 的机器
+Archive instead keeps the history and the crew	归档则会保留历史和团队
+Ask an admin to invite you or allow your work email domain	请管理员邀请你或允许你的工作邮箱域名
+Ask anything	随便问
+Ask for a small change and Capy opens the pull request	提出一个小改动，Capy 会打开拉取请求
+Assigned to you	分配给你
+Auth0	Auth0
+Automatic review defaults for this organization	此组织的自动审查默认值
+Available to you	对你可用
+BCDF-GHJK	BCDF-GHJK
+Base URL and headers	基础 URL 和请求头
+Base64	Base64
+Baseten	Baseten
+Basic Information › Primary email	基本信息 › 主邮箱
+Behavior	行为
+Big Guy machines	Big Guy 机器
+Blue/orange	蓝/橙
+Blue/orange is the accessible alternative for red-green color blindness	蓝/橙是红绿色盲用户的无障碍替代方案
+Blur	模糊
+Bottom fade	底部渐隐
+Brightness	亮度
+Bring sessions from other coding agents into Capy	将其他编程代理的会话导入 Capy
+Bring your team in so everyone can see and share threads	邀请你的团队，让每个人都能查看和共享线程
+Budget limit in dollars	预算上限（美元）
+By Capy	由 Capy 提供
+CI automation	CI 自动化
+Can find and message it	可以找到并向其发送消息
+Captain	Captain
+Captain goals	Captain 目标
+Captain sidebar from replicas	来自副本的 Captain 侧边栏
+Captain talk	Captain 对话
+Capy copies the plugin and keeps its own copy until you sync it	Capy 会复制该插件并保留自己的副本，直到你同步
+Capy credits at $0, auto-reload is on	Capy 额度为 $0，自动充值已开启
+Capy has not asked for extra access from this thread	Capy 尚未从此线程请求额外访问权限
+Capy links like pull requests stay in the app; outside a thread, the system browser opens	拉取请求等 Capy 链接会留在应用内；在线程外则使用系统浏览器打开
+Capy model	Capy 模型
+Capy project	Capy 项目
+Capy reads the sign-in URL, entity ID and certificate from it	Capy 会从中读取登录 URL、实体 ID 和证书
+Capy remembers what you teach it across threads: your preferences and lessons about your projects.	Capy 会跨线程记住你教给它的内容：你的偏好以及关于项目的经验。
+Capy stores the selected sessions in these projects and a model provider summarizes them	Capy 会将选中的会话存储在这些项目中，并由模型提供商进行摘要
+Capy writes your setup scripts so new threads start ready to run	Capy 会编写设置脚本，让新线程启动后即可运行
+Capy's review checks the endpoints and services a pull request touches against live telemetry and notes whether production degrades when it merges.	Capy 的审查会将拉取请求涉及的端点和服务与实时遥测进行比对，并记录合并后生产环境是否出现退化。
+CapySandbox machines	CapySandbox 机器
+CapySandbox prod cluster	CapySandbox 生产集群
+Change organization image	更改组织图片
+Chart is temporarily unavailable	图表暂时不可用
+Chat completions	聊天补全
+Choose a Capy model	选择 Capy 模型
+Choose an invitation or organization available through your email	选择通过你的邮箱可用的邀请或组织
+Choose file	选择文件
+Choose how to set up your next workspace	选择如何设置你的下一个工作区
+Choose organization image	选择组织图片
+Choose the repos Capy works in	选择 Capy 工作的仓库
+Choose which pages show in the sidebar	选择侧边栏中显示哪些页面
+Claude	Claude
+Claude Code	Claude Code
+Claude seat fork summary	Claude 席位分叉摘要
+Claude seat keep-warm	Claude 席位保活
+Close Captain settings and open them again	关闭 Captain 设置并重新打开
+Cloudflare AI Gateway	Cloudflare AI Gateway
+Codex	Codex
+Coding plans	编程套餐
+Community themes	社区主题
+Connected accounts	已连接账号
+Connected accounts and workspaces	已连接账号和工作区
+Could not load API keys	无法加载 API 密钥
+Could not load Slack access	无法加载 Slack 访问权限
+Could not load invitations	无法加载邀请
+Could not load organizations available through your email	无法加载通过你的邮箱可用的组织
+Could not load organizations to join	无法加载可加入的组织
+Could not load service users	无法加载服务用户
+Could not load threads	无法加载线程
+Could not load your invitations	无法加载你的邀请
+Couldn’t check single sign-on	无法检查单点登录
+Counted	已计入
+Counts toward	计入
+Create a new organization	创建新组织
+Creates a non-human identity for organization-owned work	为组织拥有的工作创建非人类身份
+Current password	当前密码
+Custom image or gif for home dashboard	用于主页仪表板的自定义图片或 GIF
+Custom keys	自定义密钥
+Custom limit	自定义上限
+Custom views	自定义视图
+Cyber Opus	Cyber Opus
+DNS record	DNS 记录
+Daybreak access	Daybreak 访问权限
+DeepInfra	DeepInfra
+Delete permanently	永久删除
+Delete skill	删除技能
+Delete theme	删除主题
+Delete threads	删除线程
+Deleted organizations	已删除组织
+Deny cancels this approval until the machine connects	拒绝会取消此批准，直到机器连接
+Deploy workflow	部署工作流
+Deprecated: always false. Favorites are the viewer's own `preferences.favoriteModels`; Featured derives from free Capy credit routes.	已弃用：始终为 false。收藏是查看者自己的 `preferences.favoriteModels`；精选来自免费的 Capy 额度路由。
+Describe a small change	描述一个小改动
+Device denied	设备已拒绝
+Devices paired by other members	其他成员配对的设备
+Directives like captain= and model= you can write in Slack	你可以在 Slack 中写入的指令，例如 captain= 和 model=
+Disconnect Google Workspace OAuth?	断开 Google Workspace OAuth？
+Drive	Drive
+Drive history storage	Drive 历史记录存储
+Drive mode on cloud machines	云机器上的 Drive 模式
+Drive publishing	Drive 发布
+Each code works once if you can't use your passkey or authenticator app	如果你无法使用通行密钥或身份验证器应用，每个代码只能使用一次
+Each one is off until you turn it on	每个实验在开启前都处于关闭状态
+Email changed	邮箱已更改
+Email code	邮箱验证码
+Email preferences	邮箱偏好
+EmailAddress	邮箱地址
+Enter a key instead	改为输入密钥
+Every command returns to its default keybinding	每个命令都会恢复为默认快捷键
+Every source	所有来源
+Experiments	实验
+Expiration	过期时间
+Expires on	过期于
+Explore admin edits	探索管理员编辑
+External tool servers agents can call	代理可以调用的外部工具服务器
+Failed, retrying	失败，正在重试
+Fetched from a signed link, smaller requests that cache across turns	从签名链接获取，请求更小，可跨轮次缓存
+Finish signing in from the main Capy window	请在 Capy 主窗口完成登录
+Fireworks	Fireworks
+Focus the existing tab of a thread, issue, or pull request when you open it again	再次打开线程、问题或拉取请求时，聚焦到已有的标签页
+For	适用于
+For every member	对所有成员
+For threads started from	对于从以下来源启动的线程
+For threads you own	对于你拥有的线程
+Free models	免费模型
+Free models with ads	带广告的免费模型
+GLM Coding Plan	GLM Coding Plan
+GPU machines	GPU 机器
+Git fetch edge	Git fetch 边缘
+GitHub	GitHub
+GitHub Copilot	GitHub Copilot
+Goals did not load	目标加载失败
+Google	Google
+Google Workspace	Google Workspace
+Google Workspace OAuth	Google Workspace OAuth
+GoogleIDPMetadata.xml from Download metadata	从“下载元数据”获取的 GoogleIDPMetadata.xml
+Gravity ad card experiment	Gravity 广告卡片实验
+Hostname	主机名
+How a device thread's workspace moves between this device and the cloud	设备线程的工作区如何在此设备和云端之间移动
+How code changes render in threads	代码更改在线程中的渲染方式
+How markdown files open in pull requests and thread diffs	Markdown 文件在拉取请求和线程差异中的打开方式
+How threads use these	线程如何使用这些
+How you confirm it's you when you sign in	登录时如何确认是你本人
+Hybrid	混合
+Hybrid shows Captains above threads, Split shows one at a time	混合模式将 Captain 显示在线程上方，分栏模式一次只显示一个
+I added it	我已添加
+IdP metadata URL	IdP 元数据 URL
+Identity Provider Metadata	身份提供商元数据
+Idle compaction	空闲压缩
+Image delivery	图像传输
+Image opacity	图像不透明度
+Imported before, with new activity since	之前已导入，此后有新活动
+Importing runs in the Capy desktop app	导入在 Capy 桌面应用中进行
+Input / output	输入 / 输出
+Input opacity	输入框不透明度
+Install the Capy app on the repos you want Capy to work in	在你希望 Capy 工作的仓库上安装 Capy 应用
+Instructions Capy uses when a task matches	任务匹配时 Capy 使用的指令
+Interface	界面
+Invite your team by email	通过邮箱邀请你的团队
+Issue list from replicas	来自副本的问题列表
+Its pairing was revoked or your organization access changed	其配对已被撤销，或你的组织访问权限已更改
+Join an existing organization	加入现有组织
+JumpCloud	JumpCloud
+Keeps going on credits	使用额度继续运行
+Keeps up as new models ship	随新模型发布保持更新
+Key error	密钥错误
+Keybinding	快捷键
+Keycloak	Keycloak
+Kimi Code	Kimi Code
+Largest machine size	最大机器规格
+Last push	最近推送
+Last seen	最近出现
+Left	左
+Linear	Linear
+Linear issue sync	Linear 问题同步
+Link to Slack	链接到 Slack
+Link your GitHub account so the pull requests Capy opens for you are yours	关联你的 GitHub 账号，让 Capy 为你打开的拉取请求归属于你
+Link your account so the threads you start there are yours	关联你的账号，让你在那里启动的线程归属于你
+Linked to this repository	已关联到此仓库
+List pages like Issues and Pull requests above Captains and threads	将问题和拉取请求等页面列在 Captain 和线程上方
+List-price limit	标价上限
+List-price limit in dollars	标价上限（美元）
+Loading Explore	正在加载探索
+Loading account	正在加载账号
+Loading goals	正在加载目标
+Loading marketplace	正在加载市场
+Loading organization	正在加载组织
+Local folders	本地文件夹
+Mac machines	Mac 机器
+Made and shared by people using Capy	由使用 Capy 的人制作和分享
+Max output	最大输出
+Members on your domains sign in through your company's identity provider	你域名下的成员通过公司的身份提供商登录
+Message it from Slack	从 Slack 向它发送消息
+Meta Model API	Meta Model API
+Microsoft Entra ID	Microsoft Entra ID
+Mirrored to Slack	镜像到 Slack
+Mobile devices	移动设备
+Model limits	模型限制
+Model providers won't keep your prompts or outputs, Capy still stores your threads	模型提供商不会保留你的提示词或输出，Capy 仍会存储你的线程
+Models view	模型视图
+Morph Privileged Access	Morph Privileged Access
+Morph Ultra	Morph Ultra
+Move to organization	移动到组织
+Moving threads	正在移动线程
+Name the header	命名请求头
+Name, optional	名称（可选）
+Neon AI Gateway	Neon AI Gateway
+Never approve a code someone sent you	永远不要批准别人发给你的代码
+Never members' connections or Capy credits	绝不使用成员的连接或 Capy 额度
+Never use Capy credits	绝不使用 Capy 额度
+New email	新邮箱
+New recovery codes	新的恢复代码
+Newly listed plugins will appear here	新上架的插件会显示在这里
+No API keys match	没有匹配的 API 密钥
+No ZDR route	没有零数据保留路由
+No active goals	没有活跃目标
+No credit limit on this organization	此组织没有额度上限
+No description, so Capy never picks it	没有描述，因此 Capy 不会选择它
+No devices match	没有匹配的设备
+No domains yet	还没有域名
+No invitations	没有邀请
+No model matches	没有匹配的模型
+No open issues	没有未解决的问题
+No organizations available	没有可用的组织
+No passkeys	没有通行密钥
+No plugins or MCP servers	没有插件或 MCP 服务器
+No service users	没有服务用户
+No service users match	没有匹配的服务用户
+No settings found	没有找到设置
+No shortcuts match	没有匹配的快捷键
+No threads in selected period	所选时间段内没有线程
+Not allowed	不允许
+Not known	未知
+Not loaded	未加载
+Not receiving push	未接收推送
+Not this model	不是此模型
+Not used	未使用
+Not used yet	尚未使用
+Notify me when a thread	当线程……时通知我
+Okta	Okta
+Ollama Cloud	Ollama Cloud
+On plans and API keys	使用套餐和 API 密钥
+On the SSO tab	在 SSO 标签页中
+On the add-on's Usage tab	在附加组件的“用量”标签页中
+On the app's Sign On tab, under SAML Signing Certificates	在应用的“登录”标签页中，位于 SAML 签名证书下
+On turns an experiment on for every member by default	开启后，实验默认对所有成员启用
+Once the domain is verified with DNS, people with a verified email on it can join this organization	域名通过 DNS 验证后，拥有该域名已验证邮箱的人可以加入此组织
+One connection per turn instead of a request per step; only for endpoints that accept the upgrade	每轮一次连接，而不是每步一次请求；仅适用于接受升级的端点
+One per Captain for now	目前每个 Captain 一个
+OneLogin	OneLogin
+Only models with zero data retention at the model provider. Model providers don't keep your prompts or outputs. Capy still stores your threads.	仅使用模型提供商处零数据保留的模型。模型提供商不会保留你的提示词或输出。Capy 仍会存储你的线程。
+Only organization admins can create admin service users	只有组织管理员可以创建管理员服务用户
+Only organization admins can see domains	只有组织管理员可以查看域名
+Only the seats you connected, pooled per provider, not billed by Capy	仅限你连接的席位，按提供商汇总，不由 Capy 计费
+Open Capy from the Home Screen and turn on push here	从主屏幕打开 Capy 并在此开启推送
+Open Capy links in the installed desktop app	在已安装的桌面应用中打开 Capy 链接
+Open any pull request	打开任意拉取请求
+Open its working folder on this Mac	在此 Mac 上打开其工作文件夹
+OpenCode Go	OpenCode Go
+OpenRouter	OpenRouter
+Organization action	组织操作
+Organization docks	组织 Dock
+Organization image	组织图片
+Organization unavailable	组织不可用
+Organizations available through invitations or your verified email domain	通过邀请或已验证邮箱域名可用的组织
+Other SAML provider	其他 SAML 提供商
+Overlay opacity	覆盖层不透明度
+PR state order	PR 状态顺序
+Paid from your Capy credits	从你的 Capy 额度支付
+Pairing didn't finish	配对未完成
+Pairing help	配对帮助
+Panes	面板
+Passkeys	通行密钥
+Past goals	历史目标
+Pending reports from the crew are dropped with it	团队中待处理的报告也会随之丢弃
+People with this email domain will no longer be able to join	使用此邮箱域名的人将无法再加入
+Permanently delete this organization and revoke all member access	永久删除此组织并撤销所有成员访问权限
+Permanently revoke your access to Capy	永久撤销你对 Capy 的访问权限
+Preselected when you start a thread or Captain	启动线程或 Captain 时预选
+Pricing menu experiment	定价菜单实验
+Priority support	优先支持
+Pro	Pro
+Prompt variants	提示词变体
+Pull list from replicas	来自副本的拉取列表
+Pull requests and issues	拉取请求和问题
+Push is not configured on this deployment	此部署未配置推送
+Push reaches these browsers and installed apps even when Capy is closed	即使 Capy 已关闭，推送也会到达这些浏览器和已安装的应用
+Ramp Router	Ramp Router
+Ran on your own plans and keys, not billed	使用你自己的套餐和密钥运行，不计费
+Ready for review: Test notification	可供审查：测试通知
+Receives	接收
+Recommended for your stack	推荐给你的技术栈
+Recovery codes copied	恢复代码已复制
+Red/green	红/绿
+Refills	自动充值
+Refresh usage	刷新用量
+Regenerate	重新生成
+Reload to see the latest, your edits are not saved	重新加载以查看最新内容，你的编辑尚未保存
+Remove it	移除
+Remove pairing	移除配对
+Rename passkey	重命名通行密钥
+Rename project	重命名项目
+Reported by the requesting machine, not verified	由请求机器报告，未经验证
+Repository URL	仓库 URL
+Repository or folder	仓库或文件夹
+Require single sign-on	要求单点登录
+Require zero data retention	要求零数据保留
+Reset all shortcuts?	重置所有快捷键？
+Reset custom views	重置自定义视图
+Reset to defaults	恢复默认值
+Resource name	资源名称
+Responses	响应
+Retry loading threads	重试加载线程
+Return to organizations	返回组织
+Review API keys	审查 API 密钥
+Review machine 24h retention	审查机器 24 小时保留
+Review machine memory	审查机器内存
+Review repository conditions	审查仓库条件
+Review telemetry	审查遥测
+Ring this device the way a finished thread would	像线程完成时那样让此设备响铃
+Run Capy on your own machine	在你自己的机器上运行 Capy
+Running machine memory	运行中机器内存
+Running memory	运行内存
+Runs checks and deployment workflows	运行检查和部署工作流
+SAML 2.0 Identity Provider Metadata	SAML 2.0 身份提供商元数据
+Save your API key	保存你的 API 密钥
+Saved for you only, secrets stay encrypted and hidden from the plugin	仅为你保存，密钥保持加密并对插件隐藏
+Scan the code with your authenticator app	使用身份验证器应用扫描二维码
+Search API keys	搜索 API 密钥
+Search devices	搜索设备
+Search providers	搜索提供商
+Search service users	搜索服务用户
+Search settings	搜索设置
+Search shortcuts	搜索快捷键
+Second e2b cluster (SLC)	第二个 e2b 集群（SLC）
+Security	安全
+Select only models served by Capy credits	仅选择由 Capy 额度提供的模型
+Send code	发送验证码
+Send it to start setup	发送以开始设置
+Send test notification	发送测试通知
+Sends a reasoning effort with each request	每次请求都会发送推理强度
+Sends images to the model instead of a text description	向模型发送图像而不是文本描述
+Sent inside each request, larger but works through any gateway	在每个请求中发送，体积更大但适用于任何网关
+Served as soon as Capy adds them	Capy 添加后即可使用
+Served by	由……提供
+Service user memory	服务用户内存
+Service users and keys for programmatic access	用于程序化访问的服务用户和密钥
+Set a goal:	设置目标：
+Set it up in Settings → Security	在“设置 → 安全”中进行设置
+Set owner	设置所有者
+Share your feedback	分享你的反馈
+Ship your first PR	提交你的第一个 PR
+Short name	简称
+Shown across your account	在你的整个账号中显示
+Shown in the model picker	在模型选择器中显示
+Shown on this connection in your list and model picker	在列表和模型选择器中的此连接上显示
+Shown to teammates	对队友可见
+Shown to teammates and used to sign in	对队友可见并用于登录
+Sidebar and lists	侧边栏和列表
+Sign in with a passkey first	先使用通行密钥登录
+Sign out, then sign in with SSO to reconnect	退出登录，然后使用 SSO 重新登录以重新连接
+Signed grant	已签名授权
+Signed out, it reconnects when you sign back in	已退出登录，重新登录后会重新连接
+Skip this step	跳过此步骤
+Slack	Slack
+Snapshot encryption	快照加密
+Spend and tokens	支出和令牌
+Spent	已花费
+Spread usage across my subscriptions	在我的订阅之间分摊用量
+Staff models	员工模型
+Start Capy when you sign in	登录时启动 Capy
+Start a workspace for your team and projects	为你的团队和项目启动工作区
+Start threads from Slack messages or Linear issues	从 Slack 消息或 Linear 问题启动线程
+Start your first review here	从这里开始你的第一次审查
+Stop requiring	停止要求
+Stop requiring a passkey?	停止要求通行密钥？
+Submit your themes to Explore and follow their review	将你的主题提交到探索并跟进审查
+Subscribed threads and Captains stay in your sidebar and notify you	订阅的线程和 Captain 会留在侧边栏并通知你
+Suggested from recent activity	根据最近活动推荐
+SuperGrok	SuperGrok
+Support	支持
+Support and enablement	支持与启用
+Synced	已同步
+Teach Capy to work with the services your team uses	教 Capy 使用你团队使用的服务
+Team devices	团队设备
+The approval still stands, deny again to cancel it	批准仍然有效，再次拒绝即可取消
+The eight characters shown on the machine you are pairing	正在配对的机器上显示的八个字符
+The engine the browser omnibox searches with	浏览器地址栏搜索使用的引擎
+The key acts with its principal's live access	该密钥以其主体的实时访问权限行事
+The machine stops asking, pairing it later needs a fresh code	机器将停止请求，之后配对需要新的代码
+The new owner can share, transfer, or delete it	新所有者可以共享、转移或删除它
+The provider rejected this key	提供商拒绝了这个密钥
+This change was not saved	此更改未保存
+This code is on a machine I am setting up right now	此代码位于我正在设置的机器上
+This device only	仅此设备
+This skill was deleted	此技能已被删除
+Thread list from replicas	来自副本的线程列表
+Thread page from replicas	来自副本的线程页面
+Thread pane	线程面板
+Threads and members	线程和成员
+Threads move between subscriptions that serve the same model, keeping each thread on one while its cache is warm	线程会在提供同一模型的订阅之间移动，同时在线程缓存预热期间保持在同一订阅上
+Together AI	Together AI
+Token counts show for new usage	新用量会显示令牌计数
+Token fee, charged until Sep 10, 2026	令牌费用，收取至 2026 年 9 月 10 日
+Token type	令牌类型
+Trust a passkey first	先信任一个通行密钥
+Trusted-passkey deadline	受信任通行密钥截止时间
+Try features before they ship	在功能正式发布前试用
+Turn off two-step verification?	关闭两步验证？
+Turn on two-step verification	开启两步验证
+Turn on zero data retention models only?	仅开启零数据保留模型？
+UI plugins	UI 插件
+Unassign	取消分配
+Unassigned	未分配
+Unavailable organization	组织不可用
+Under Realm settings › Endpoints	在 Realm 设置 › 端点中
+Under SAML Certificates	在 SAML 证书中
+Unlimited credits	无限额度
+Unsupported	不支持
+Unsupported connection, update Capy to manage it	不支持的连接，请更新 Capy 以管理它
+Unverified	未验证
+Update needed	需要更新
+Upload progress	上传进度
+Uploads only the sessions you pick	仅上传你选择的会话
+Usage cap	用量上限
+Use derived name	使用派生名称
+Use it with your email to sign in	与你的邮箱一起用于登录
+Use recommended models	使用推荐模型
+Vercel AI Gateway	Vercel AI Gateway
+WebSocket transport	WebSocket 传输
+What Capy reads and sends to find sessions	Capy 为查找会话而读取和发送的内容
+What can we do to improve Capy?	我们能做些什么来改进 Capy？
+What it covers	覆盖范围
+What pressing Enter does mid-run; Newline keeps ⌘/Ctrl+Enter and ⌥/Alt+Enter sends	运行中按 Enter 的行为；换行会保留 ⌘/Ctrl+Enter，⌥/Alt+Enter 发送
+What pressing ⌘/Ctrl+Enter does mid-run	运行中按 ⌘/Ctrl+Enter 的行为
+What pressing ⌥/Alt+Enter does mid-run	运行中按 ⌥/Alt+Enter 的行为
+What the menu bar item shows; counts are off by default	菜单栏项目显示的内容；计数默认关闭
+When Capy finishes reviewing a pull request you authored	当 Capy 完成对你撰写的拉取请求的审查时
+When a connection hits its limit, it switches to credits without asking	当连接达到上限时，会自动切换到额度而不询问
+When you write in a thread or Captain you are not subscribed to	当你在未订阅的线程或 Captain 中发言时
+Where a preview link opens on a plain click; modifier clicks always use the system browser	普通点击时预览链接在哪里打开；按住修饰键点击始终使用系统浏览器
+Where it runs	运行位置
+Where new crew threads run. Changing this does not move the Captain.	新团队线程的运行位置。更改此项不会移动 Captain。
+Where pull request references in chats and issues open	聊天和问题中的拉取请求引用在哪里打开
+Windows machines	Windows 机器
+With their messages, for Capy to store and a model provider to summarize	连同消息一起，供 Capy 存储并由模型提供商进行摘要
+Withdraw consent	撤回同意
+Withdraw dock consent?	撤回 Dock 同意？
+Work laptop	工作笔记本电脑
+Write it yourself	自己编写
+You can change this anytime under Settings → Profile	你可以随时在“设置 → 个人资料”中更改
+You won't be able to view this key again	你将无法再次查看此密钥
+Your API keys	你的 API 密钥
+Your default for threads you own	你拥有的线程的默认设置
+Your next connection takes over when any limit is down to it	当任何限制达到阈值时，你的下一个连接会接管
+Your offer is waiting	你的优惠正在等待
+Your old codes stop working, save these now	你的旧代码将停止使用，请立即保存这些新代码
+Your own base URL	你自己的基础 URL
+Your plans	你的套餐
+Your subscriptions	你的订阅
+email, firstName, lastName	email, firstName, lastName
+email-1, envelope	email-1, envelope
+example.com	example.com
+iOS and Android cloud devices for the agent	用于代理的 iOS 和 Android 云设备
+iPhone and iPad deliver push only to apps on the Home Screen	iPhone 和 iPad 只会向主屏幕上的应用推送通知
+id the endpoint expects	端点期望的 ID
+in Security	在“安全”中
+model ID	模型 ID
+organization ID	组织 ID
+password, lock, protection	password, lock, protection
+served as	服务为
+setup key	设置密钥
+user ID	用户 ID
+user-settings, people, person, member, cog	user-settings, people, person, member, cog
+you@company.com	you@company.com
