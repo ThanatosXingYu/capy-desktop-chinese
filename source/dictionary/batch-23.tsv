@@ -1,0 +1,264 @@
+# English	Chinese (Simplified)
+a thread.pane tab	线程面板标签页
+Color intent. Defaults to neutral.	颜色意图。默认 neutral。
+An icon name from the icon list.	图标列表中的图标名称。
+Lays children out in a column, or in a row with direction="row".	将子元素按列布局，或使用 direction="row" 按行布局。
+Defaults to column.	默认 column。
+Space between children in pixels, 0 to 48. Defaults to 8.	子元素间距（像素），0 到 48。默认 8。
+Wrap a row onto several lines.	将行换行到多行。
+Inner padding in pixels, 0 to 48.	内边距（像素），0 到 48。
+Lays children out in equal columns.	将子元素按等宽列布局。
+Column count, 1 to 6. Defaults to 2.	列数，1 到 6。默认 2。
+Space between cells in pixels, 0 to 48. Defaults to 8.	单元格间距（像素），0 到 48。默认 8。
+A bordered surface that groups related content.	将相关内容分组的带边框表面。
+Optional heading inside the card.	卡片内的可选标题。
+Makes the whole card pressable.	使整个卡片可点击。
+A run of text.	一段文本。
+Defaults to default.	默认 default。
+Defaults to md.	默认 md。
+Defaults to regular.	默认 regular。
+Monospace font.	等宽字体。
+Clamp to one line with an ellipsis.	截断为一行并显示省略号。
+A section heading.	章节标题。
+1 is the largest. Defaults to 2.	1 为最大。默认 2。
+A short status label.	简短状态标签。
+A pressable button. Its children are the label.	可点击按钮。其子元素为标签。
+Runs when the button is pressed.	按下按钮时运行。
+Defaults to secondary.	默认 secondary。
+Greys the button out and ignores presses.	将按钮置灰并忽略点击。
+Inline link text. Opens href in a new tab, or runs onPress.	内联链接文本。在新标签页打开 href，或运行 onPress。
+An https URL.	一个 https URL。
+Runs instead of opening href.	代替打开 href 运行。
+A vertical list, usually of Row children.	垂直列表，通常由 Row 子元素组成。
+One list row with a title, an optional subtitle, and leading or trailing content. indent and expanded turn a List into a tree.	一个列表行，包含标题、可选副标题以及前置或后置内容。indent 和 expanded 可将 List 变为树。
+The row's main text.	行的主文本。
+Secondary text under the title.	标题下的次要文本。
+Content before the title, such as an Icon.	标题前的内容，例如 Icon。
+Content after the title, such as a Badge.	标题后的内容，例如 Badge。
+Makes the row pressable.	使行可点击。
+Nesting depth for a tree, 0 to 6. Defaults to 0.	树的嵌套深度，0 到 6。默认 0。
+Draws a chevron: true points down, false points right. Leave it out on leaf rows.	绘制箭头：true 向下，false 向右。叶子行请省略。
+Called with the new expanded value when the chevron is pressed, or the row when it has no onPress.	按下箭头时以新的展开值调用，或行没有 onPress 时以该行调用。
+A table. Cells are text, numbers, or one small element.	表格。单元格为文本、数字或一个小元素。
+Pressing a header sorts by that column: numbers numerically, elements by their text.	按下表头按该列排序：数字按数值，元素按其文本。
+Called with the row's index in rows when a row is pressed, also after sorting.	按下行时以该行在 rows 中的索引调用，排序后亦然。
+A labelled number for dashboards.	用于仪表板的带标签数字。
+What the number counts.	数字统计的内容。
+The number or short value.	数字或短值。
+A short line under the value, such as a change.	值下方的短行，例如变化。
+A bar, line, or donut chart. Capy draws the axes, legend, and tooltip.	柱状图、折线图或环形图。Capy 会绘制坐标轴、图例和提示框。
+The x-axis labels for series, one per value.	系列的 x 轴标签，每个值一个。
+Height in pixels, 80 to 480. Defaults to 200.	高度（像素），80 到 480。默认 200。
+How values print: number, percent (42 prints 42%), or duration (seconds). Defaults to number.	值的显示方式：number、percent（42 显示为 42%）或 duration（秒）。默认 number。
+A small inline trend line, for a Row, a Stat, or a Table cell.	小型内联趋势线，用于 Row、Stat 或 Table 单元格。
+A horizontal progress bar.	水平进度条。
+How far along, 0 to max.	进度，0 到 max。
+The full value. Defaults to 100.	满值。默认 100。
+A short line above the bar.	进度条上方的短行。
+Color intent. Defaults to accent.	颜色意图。默认 accent。
+A small icon.	小图标。
+An image from an origin in permissions.network. Capy fetches it: PNG, JPEG, GIF, or WebP, up to 2 MB.	来自 permissions.network 中源的图片。Capy 会获取它：PNG、JPEG、GIF 或 WebP，最大 2 MB。
+An https URL on an origin in permissions.network.	permissions.network 中源上的 https URL。
+What the image shows. Screen readers read it, and it shows if the image fails.	图片内容。屏幕阅读器会读取它，图片加载失败时也会显示。
+Width in pixels, 16 to 1200. Defaults to the full width.	宽度（像素），16 到 1200。默认占满宽度。
+Height in pixels, 16 to 1200.	高度（像素），16 到 1200。
+How the image fills width and height. Defaults to contain.	图片如何填充宽高。默认 contain。
+Renders Markdown text. Its child is the Markdown source.	渲染 Markdown 文本。其子元素为 Markdown 源。
+A block of monospace text.	一块等宽文本。
+A language name, shown as a label.	语言名称，显示为标签。
+A highlighted note.	高亮提示。
+Optional first line in bold.	可选的粗体首行。
+A horizontal rule.	水平分隔线。
+A text input, one line or multiline. Keep its value in useState.	文本输入框，单行或多行。用 useState 保存其值。
+The current text.	当前文本。
+Called with the new text on every keystroke.	每次按键时以新文本调用。
+Called with the text when Enter is pressed.	按下 Enter 时以文本调用。
+Hint shown while empty.	为空时显示的提示。
+A label above the input.	输入框上方的标签。
+A multi-line box. Enter adds a line; Cmd or Ctrl+Enter runs onSubmit.	多行输入框。Enter 换行；Cmd 或 Ctrl+Enter 运行 onSubmit。
+Visible lines when multiline, 2 to 12. Defaults to 4.	多行时可见行数，2 到 12。默认 4。
+A dropdown that picks one option. Keep its value in useState.	选择一个选项的下拉框。用 useState 保存其值。
+The selected option value, or "" for none.	选中的选项值，无则为 ""。
+Called with the chosen option value.	以所选选项值调用。
+A label above the dropdown.	下拉框上方的标签。
+Shown while value is "". Defaults to Select.	value 为 "" 时显示。默认 Select。
+A check box with a label. Keep checked in useState.	带标签的复选框。用 useState 保存 checked。
+Whether it is ticked.	是否勾选。
+Called with the new boolean.	以新布尔值调用。
+What the box controls. Leave it out only when a Row title beside it says so.	复选框控制的内容。仅当旁边的 Row 标题已说明时可省略。
+A date picker. Keep its value in useState.	日期选择器。用 useState 保存其值。
+A "YYYY-MM-DD" date, or "" for none.	"YYYY-MM-DD" 格式的日期，无则为 ""。
+Called with the new "YYYY-MM-DD" date, or "" when cleared.	以新的 "YYYY-MM-DD" 日期调用，清除时为 ""。
+A label above the field.	字段上方的标签。
+Previous and next buttons with "21 to 40 of 340", for paging a list you load in pages.	带“21 to 40 of 340”的上一页和下一页按钮，用于分页加载列表。
+The current page, starting at 0.	当前页，从 0 开始。
+Items per page, 1 to 1000.	每页条目数，1 到 1000。
+How many items there are in all.	条目总数。
+Called with the new page number.	以新页码调用。
+An on and off toggle with a label.	带标签的开关。
+Whether it is on.	是否开启。
+What the switch controls.	开关控制的内容。
+A loading placeholder. Return it while data is loading.	加载占位符。数据加载时返回它。
+Defaults to Loading.	默认 Loading。
+An empty or error state with a title and description.	带标题和描述的空状态或错误状态。
+One short line.	一行短文本。
+One or two sentences.	一两句话。
+Usually a Button.	通常是 Button。
+Plugins cannot add CSS. Use component props such as tone, size, and gap.	插件不能添加 CSS。请使用 tone、size 和 gap 等组件属性。
+Plugins cannot add scripts.	插件不能添加脚本。
+Plugins cannot embed frames in API 1.	API 1 中插件不能嵌入框架。
+customize is not available yet.	customize 尚不可用。
+name is required: a short title such as "Team board".	name 为必填：简短标题，例如 "Team board"。
+A presigned URL. PUT the file's bytes to it with exactly the declared `Content-Type` and `Content-Length`, and no Authorization header.	预签名 URL。使用声明的 `Content-Type` 和 `Content-Length` 将文件字节 PUT 到该地址，且不带 Authorization 头。
+0 left	剩余 0
+with ads isn't available in your region,	含广告版在你所在地区不可用，
+Purchase didn't go through, try again or contact support	购买未成功，请重试或联系支持
+Purchase didn't go through	购买未成功
+Follow Capy's default review tier	遵循 Capy 的默认评审层级
+and its remaining credits end now, with no refund	其剩余额度立即终止，且不予退款
+, plus $	，另加 $
+You'd have saved $	你本可节省 $
+You're on the new	你已使用新的
+We couldn't confirm the payment	我们无法确认支付
+Type `/swarm` or `/goal` and a Captain runs crew waves toward a target, within spend, memory, and model limits you approve first	输入 `/swarm` 或 `/goal`，Captain 会在你先批准的支出、记忆和模型限制内，朝目标运行团队波次
+Edit and save Drive files in a thread's side pane, and when two threads add to the same file, both keep their lines	在线程侧边栏中编辑和保存 Drive 文件，当两个线程向同一文件添加内容时，双方都保留各自的行
+A finished thread opens at rest, and the rows you're reading stay on screen while a thread settles	已完成的线程打开时处于静止状态，线程结束时你正在阅读的行会留在屏幕上
+Move a thread between the cloud and your computers, and start one on a computer that doesn't have the project yet	在线程在云端和你的电脑之间移动，并在尚未拥有该项目的电脑上启动线程
+Add and remove labels from the pull view, and open every preview deployment a pull request has	在拉取视图中添加和移除标签，并打开拉取请求的每个预览部署
+A thread's child agents are now called subagents in the app, the CLI, Slack, and the docs	线程的子代理现在在应用、CLI、Slack 和文档中称为子代理
+The **Models** page lists your subscriptions and keys and your organization's in order, and a thread asks before it falls back to Capy credits	**模型**页面按顺序列出你的订阅和密钥以及你组织的，线程在回退到 Capy 额度前会先询问
+Category pills and `author:`, `repo:`, `status:`, `label:`, and `since:` tokens in the command menu and on the Threads and Pulls pages	命令菜单以及线程和拉取请求页面上的分类标签和 `author:`、`repo:`、`status:`、`label:`、`since:` 标记
+Couldn't switch now, switch at renewal instead or contact support	现在无法切换，请在续订时切换或联系支持
+This offer isn't available here - subscribing charges the regular price	此优惠在此处不可用——订阅将按正常价格收费
+The $1 intro isn't available here - subscribing charges the regular price	$1 体验优惠在此处不可用——订阅将按正常价格收费
+You're on Capy Lite, $1 for your first week	你正在使用 Capy Lite，首周 $1
+Latest on the remote	远程最新
+It doesn't exist, or this account can't open it	它不存在，或此账户无法打开它
+Animated images must be at most 4096px per side and 16 megapixels	动图每边最多 4096 像素且不超过 1600 万像素
+People you share with see everything the thread's agent sees, including your personal memory and drive	你共享的人可以看到线程代理看到的一切，包括你的个人记忆和 Drive
+'s docks can read private work placed there	的 Dock 可以读取放置在那里的私有工作
+Could not remove access	无法移除访问权限
+%, Brightness	%，亮度
+A Captain's crew stays in its own project	Captain 的团队留在其自己的项目中
+Could not remove from crew	无法从团队移除
+Library full, remove one to upload	库已满，请移除一个后再上传
+This Captain's picture	此 Captain 的图片
+Manage this Captain's picture	管理此 Captain 的图片
+No Captain uses it, and it leaves every member's picker	没有 Captain 使用它，它将从每个成员的选择器中移除
+Could not remove this image	无法移除此图片
+Add to a Captain's crew	添加到 Captain 的团队
+Could not remove thread from folder	无法从文件夹移除线程
+Set up an MCP server for me: ask which service I want tools from, then propose the server for my review; I fill in any secret myself.	为我设置一个 MCP 服务器：询问我想使用哪个服务的工具，然后提出服务器供我审核；任何密钥由我自己填写。
+Could not remove member	无法移除成员
+Objects are not valid as a React child (found:	对象不能作为 React 子元素（发现：
+). If you meant to render a collection of children, use an array instead.	）。如果你想渲染子元素集合，请改用数组。
+The argument must be a React element, but you passed	参数必须是 React 元素，但你传入了
+forceFrameRate takes a positive int between 0 and 125, forcing frame rates higher than 125 fps is not supported	forceFrameRate 接受 0 到 125 之间的正整数，不支持强制高于 125 fps 的帧率
+Minified React error #	压缩版 React 错误 #
+for the full message or use the non-minified dev environment for full errors and additional helpful warnings.	查看完整消息，或使用非压缩的开发环境获取完整错误和更多有用警告。
+Suspense Fallback	Suspense 回退
+Error generating stack:	生成堆栈时出错：
+Or copy keys from https://dashboard.clerk.com/~/api-keys into your .env file.	或将密钥从 https://dashboard.clerk.com/~/api-keys 复制到你的 .env 文件。
+Expected enabled to be a boolean or a callback that returns a boolean	enabled 应为布尔值或返回布尔值的回调
+experimental_prefetchInRender feature flag is not enabled	未启用 experimental_prefetchInRender 功能标志
+No mutationFn found	未找到 mutationFn
+initialState cannot be a promise if React version is less than 19	React 版本低于 19 时 initialState 不能是 Promise
+Invalid state. Feel free to submit a bug or reach out to support here: https://clerk.com/contact/support	状态无效。欢迎提交错误或在此联系支持：https://clerk.com/contact/support
+Custom menu item must have either onClick or open property	自定义菜单项必须具有 onClick 或 open 属性
+No root element provided	未提供根元素
+loadScript cannot be called when document does not exist	document 不存在时无法调用 loadScript
+loadScript cannot be called without a src	没有 src 时无法调用 loadScript
+Use the `redirectToUserProfile()` method instead.	请改用 `redirectToUserProfile()` 方法。
+Use the `redirectToOrganizationProfile()` method instead.	请改用 `redirectToOrganizationProfile()` 方法。
+Use the `redirectToCreateOrganization()` method instead.	请改用 `redirectToCreateOrganization()` 方法。
+__internal_toSnapshot called before Clerk is loaded	在 Clerk 加载之前调用了 __internal_toSnapshot
+__internal_effect called before Clerk is loaded	在 Clerk 加载之前调用了 __internal_effect
+__internal_computed called before Clerk is loaded	在 Clerk 加载之前调用了 __internal_computed
+SignOutButton `signOutOptions`	SignOutButton `signOutOptions`
+Use the `redirectUrl` and `sessionId` props directly instead.	请直接使用 `redirectUrl` 和 `sessionId` 属性。
+'s Linear default, `org` the organization default, and `platform` Capy	的 Linear 默认值，`org` 为组织默认值，`platform` 为 Capy
+Cannot convert infinite duration to nanos	无法将无限时长转换为纳秒
+All fibers interrupted without error	所有纤程均被中断且无错误
+Empty cause	空原因
+The fiber was interrupted by:	纤程被以下原因中断：
+An error occurred in Effect.try	Effect.try 中发生错误
+An error occurred in Effect.tryPromise	Effect.tryPromise 中发生错误
+(excluded)	（已排除）
+with index signatures. Index signatures already allow keys to be absent; use	带索引签名。索引签名已允许键缺失；请使用
+If it keeps happening, reach out to	如果持续发生，请联系
+Unable to get redacted value	无法获取脱敏值
+Expected a valid value	需要有效值
+Missing key	缺少键
+Expected no excess property	不应有多余属性
+Forbidden operation	禁止的操作
+Expected exactly one member to match	需要恰好一个成员匹配
+a valid JSON string	有效的 JSON 字符串
+a JSON-serializable value	可 JSON 序列化的值
+A required element cannot follow an optional element. ts(1257)	必需元素不能位于可选元素之后。ts(1257)
+An optional element cannot follow a rest element. ts(1266)	可选元素不能位于剩余元素之后。ts(1266)
+Cannot use `Schema.optionalKey` or `Schema.optional` with index signatures. Index signatures already allow keys to be absent; use `Schema.UndefinedOr` to allow `undefined` values.	不能在索引签名中使用 `Schema.optionalKey` 或 `Schema.optional`。索引签名已允许键缺失；请使用 `Schema.UndefinedOr` 允许 `undefined` 值。
+Cannot add checks to Suspend	无法向 Suspend 添加检查
+a string representing a finite number	表示有限数字的字符串
+Schema validation failed	模式验证失败
+Constructor adapter can only throw schema issues	构造函数适配器只能抛出模式问题
+Objects property names must be strings	对象属性名必须是字符串
+Missing structural codec for StringTree	缺少 StringTree 的结构编解码器
+No composer is open, so capy.composer.replace() has nothing to change. Check composer for null in a command's run, or use capy.copy(text) outside a thread	没有打开的输入框，因此 capy.composer.replace() 没有可更改的内容。请在命令的 run 中检查 composer 是否为 null，或在线程外使用 capy.copy(text)
+Infinite loop on byte:	字节处出现无限循环：
+Token with "	Token 类型 "
+" type was not found.	" 未找到。
+extension name required	需要扩展名称
+extension level must be 'block' or 'inline'	扩展级别必须是 'block' 或 'inline'
+, string expected	，需要字符串
+Please report this to https://github.com/markedjs/marked.	请将此问题报告至 https://github.com/markedjs/marked。
+an "https://" URL	一个 "https://" URL
+a "YYYY-MM-DD" date or ""	"YYYY-MM-DD" 日期或 ""
+an array of rows, each an array of cells	行数组，每行是单元格数组
+"auto", "fill", or a pixel width from 16 to 800	"auto"、"fill" 或 16 到 800 的像素宽度
+Text in the slot	插槽中的文本
+Remove raw HTML; use Markdown syntax or Capy components	移除原始 HTML；请使用 Markdown 语法或 Capy 组件
+Plugin sandbox	插件沙箱
+The plugin stopped before the command finished	插件在命令完成前停止
+The plugin reloaded before the command finished	插件在命令完成前重新加载
+Capy is still loading. Try again.	Capy 仍在加载。请重试。
+The plugin has no manifest	插件没有清单
+The plugin has not compiled yet	插件尚未编译
+The plugin is no longer available	插件已不再可用
+Image load cancelled	图片加载已取消
+Capy is still loading	Capy 仍在加载
+Plugin unloaded	插件已卸载
+Could not load the plugin bundle. Press Reload to try again.	无法加载插件包。按“重新加载”重试。
+turn one option on or off	开启或关闭一个选项
+a typed number or a search term	输入的数字或搜索词
+run an action such as replay or reset	运行操作，例如重放或重置
+one item in a set, opening a thread or pull request	集合中的一个条目，打开线程或拉取请求
+a line, step or bar chart on the app's chart grammar	应用图表语法中的折线图、阶梯图或柱状图
+2500 millis	2500 毫秒
+300 millis	300 毫秒
+30 millis	30 毫秒
+500 millis	500 毫秒
+400 millis	400 毫秒
+24 millis	24 毫秒
+Control Calculator	Control Calculator
+Fix the onboarding flow	修复引导流程
+Maya's MacBook Pro	Maya 的 MacBook Pro
+the organization	组织
+Self Serve Business Prolite	自助商务 Prolite
+npm login --auth-type=legacy	npm login --auth-type=legacy
+will be ignored.	将被忽略。
+unsupported interpolation for	不支持的插值方式：
+keyframe track named	关键帧轨道名为
+but it wasn't found.	但未找到。
+not supported, using	不支持，改用
+extension not supported.	不支持扩展。
+OpenGL ES	OpenGL ES
+) to (	) 到 (
+Expected a JSON object	需要 JSON 对象
+Unknown error	未知错误
+Failed to parse API error response as JSON:	无法将 API 错误响应解析为 JSON：
+Unsupported browser!	不支持的浏览器！
+This operation was aborted	此操作已中止
+Unhandled error.	未处理的错误。
+Not a browser.	不是浏览器。
+Not a supported browser.	不是受支持的浏览器。
+Unknown reason	未知原因
