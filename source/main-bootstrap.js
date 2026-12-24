@@ -20,7 +20,6 @@ import { Menu as __ZhMenu, dialog as __ZhDialog, Notification as __ZhNotificatio
   function tr(raw) {
     if (typeof raw !== "string" || !raw) return raw;
     if (!/[A-Za-z]/.test(raw)) return raw;
-    if (/[\u4e00-\u9fff]/.test(raw)) return raw;
     var lead = raw.match(/^\s*/)[0];
     var tail = raw.match(/\s*$/)[0];
     var core = raw.trim();

@@ -15,8 +15,8 @@ export const SOURCE_DIR = __dirname;
 export const REPO_DIR = path.resolve(__dirname, "..");
 export const PAYLOAD_DIR = path.join(REPO_DIR, "payload");
 export const DICT_DIR = path.join(SOURCE_DIR, "dictionary");
-export const VERSION = "1.0.0";
-export const SUPPORTED_APP_VERSIONS = ["0.13.2"];
+export const VERSION = "1.0.1";
+export const SUPPORTED_APP_VERSIONS = ["0.13.3"];
 
 export function readTsv(file) {
   const out = {};

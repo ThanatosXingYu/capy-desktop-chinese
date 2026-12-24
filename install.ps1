@@ -32,7 +32,7 @@ $OriginAsar = Join-Path $BackupDir "app.asar"
 $ScriptTag = '<script src="/assets/zh-cn.js"></script>'
 $PatchTag = "/* CAPY-ZH-CN-BOOTSTRAP"
 $PatchEndTag = "CAPY-ZH-CN-BOOTSTRAP-END */"
-$SupportedVersions = @("0.13.2")
+$SupportedVersions = @("0.13.3")
 $Utf8NoBom = New-Object System.Text.UTF8Encoding($false)
 
 function Write-Step([string]$msg) { Write-Host "• $msg" -ForegroundColor Cyan }
@@ -192,7 +192,7 @@ function Write-AsarArchive([string]$OutPath, $Header, [System.Collections.ArrayL
 }
 
 Write-Host ""
-Write-Host "Capy Desktop 简体中文汉化补丁 v1.0.0" -ForegroundColor White
+Write-Host "Capy Desktop 简体中文汉化补丁 v1.0.1" -ForegroundColor White
 Write-Host ""
 
 foreach ($f in @("zh-cn.js", "main-bootstrap.js", "build-info.json")) {
@@ -343,7 +343,7 @@ $buildInfo = $null
 try {
   $buildInfo = Get-Content -LiteralPath (Join-Path $PayloadDir "build-info.json") -Raw -Encoding UTF8 | ConvertFrom-Json
 } catch { $buildInfo = $null }
-$patchVersion = "1.0.0"
+$patchVersion = "1.0.1"
 $dictCount = 0; $ruleCount = 0; $mainCount = 0; $mainRuleCount = 0
 if ($buildInfo) {
   if ($buildInfo.version) { $patchVersion = $buildInfo.version }

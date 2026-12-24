@@ -27,7 +27,8 @@
   var SKIP_SEL = [
     "[contenteditable='']", "[contenteditable='true']", "[contenteditable='plaintext-only']",
     "[data-zhcn-skip]",
-    "[data-chat-row-id]", "[data-bubble-body]", "[data-quote-source]",
+    "[data-bubble-body]", "[data-quote-source]",
+    "[data-slot='reply-quote']", "[data-slot='ask-context']", "[data-slot='drive-references']",
     "[data-md-line]", "[data-markdown-plain]", "[data-md-table]", "[data-md-split-row]",
     "[data-md-split-cell]", "[data-markdown-heading]", "[data-markdown-heading-anchor]",
     "[data-markdown-disclosure-body]", "[data-markdown-gallery]", "[data-markdown-alert-title]",
@@ -70,15 +71,19 @@
     miss[s]++;
   }
 
-  function lookup(t) {
-    if (Object.prototype.hasOwnProperty.call(DICT, t)) return DICT[t];
-    var low = t.toLowerCase();
-    if (low !== t && Object.prototype.hasOwnProperty.call(DICT, low)) return DICT[low];
+  function lookupRules(t) {
     for (var i = 0; i < RULES.length; i++) {
       var m = t.match(RULES[i][0]);
       if (m) return typeof RULES[i][1] === "function" ? RULES[i][1](m) : t.replace(RULES[i][0], RULES[i][1]);
     }
     return null;
+  }
+
+  function lookup(t) {
+    if (Object.prototype.hasOwnProperty.call(DICT, t)) return DICT[t];
+    var low = t.toLowerCase();
+    if (low !== t && Object.prototype.hasOwnProperty.call(DICT, low)) return DICT[low];
+    return lookupRules(t);
   }
 
   /** 返回替换后的完整字符串；无命中返回 null */
@@ -89,7 +94,7 @@
     var tail = raw.match(/\s*$/)[0];
     var core = raw.trim();
     if (!core) return null;
-    if (/[\u4e00-\u9fff]/.test(core)) return null;
+    if (core === "for") return lead ? lead + "用时" + tail : "：";
     var hit = lookup(core);
     if (hit === null) {
       // 处理尾部省略号/冒号差异

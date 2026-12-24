@@ -2,9 +2,9 @@
 
 为 Capy Desktop（Windows）提供简体中文界面：运行时词典注入 + 主进程引导 + Chromium 中文语言包。**不修改业务 JS bundle**，支持一键安装与还原。
 
-- 适配版本：Capy Desktop **0.13.2**（Electron 45.3.3 / Chromium 156）
-- 补丁版本：v1.0.0
-- 词条规模：渲染进程 1163 条词条 + 148 条动态规则；主进程 148 条词条 + 18 条规则
+- 适配版本：Capy Desktop **0.13.3**（Electron 45.3.3 / Chromium 156）
+- 补丁版本：v1.0.1
+- 词条规模：渲染进程 1852 条词条 + 253 条动态规则；主进程 199 条词条 + 44 条规则
 - 安装方式：解压后双击 `install.bat`（PowerShell 实现，**无需 Node、无需下载 exe**）
 - 还原方式：双击 `restore.bat`
 
@@ -22,7 +22,7 @@
 
 安装器做的事情：
 
-1. 读取 `app.asar` 中的 `package.json` 确认版本（0.13.2）；
+1. 读取 `app.asar` 中的 `package.json` 确认版本（0.13.3）；
 2. 备份原始 `_shell.html`、`app.asar` 到 `%LOCALAPPDATA%\Capy-ZH-CN\backup`；
 3. 复制 `payload/zh-cn.js` 到 `resources/renderer/assets/zh-cn.js`；
 4. 在 `_shell.html` 的 `</head>` 前注入脚本标签；
@@ -66,7 +66,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\restore.ps1 -Force
 ## 特性
 
 - **不改业务 JS**：渲染进程只在 `_shell.html` 中注入一个同源脚本 `/assets/zh-cn.js`，通过词典 + 正则规则 + `MutationObserver` 在运行时翻译文本节点和 `placeholder`、`aria-label`、`title`、`alt` 等属性。
-- **安全跳过**：聊天消息、代码块、终端（xterm/ghostty）、Monaco/CodeMirror 编辑器、Shiki、KaTeX、Mermaid、`contenteditable` 区域不会被翻译，避免误伤用户内容。
+- **安全跳过**：聊天消息正文、引用、代码块、终端（xterm/ghostty）、Monaco/CodeMirror 编辑器、Shiki、KaTeX、Mermaid、`contenteditable` 区域不会被翻译，避免误伤用户内容；聊天行内的操作按钮、状态与活动文案仍会正常汉化。
 - **主进程汉化**：在 `app.asar` 的 `out/main/main.js` 顶部前置一小段 bootstrap，包装 `Menu.buildFromTemplate`、`dialog.*`、`Notification.prototype.show`，翻译应用菜单、托盘菜单、对话框和系统通知。
 - **中文语言包**：安装 `locales/zh-CN.pak` 并追加 `--lang=zh-CN`，让 Chromium 原生控件和日期格式跟随中文。
 - **可回滚**：安装前自动备份原始 `_shell.html` 和 `app.asar` 到 `%LOCALAPPDATA%\Capy-ZH-CN\backup`，`restore.bat` 一键还原。
@@ -85,7 +85,7 @@ flowchart LR
 | 部分 | 改动 | 说明 |
 | --- | --- | --- |
 | 渲染进程 | `_shell.html` 注入 `<script src="/assets/zh-cn.js"></script>`；写入 `assets/zh-cn.js` | 现有 CSP 为 `script-src 'self'`，同源外部脚本可正常加载 |
-| 主进程 | 重打包 `app.asar`，在 `out/main/main.js` 顶部前置 bootstrap | 0.13.2 的 asar 完整性校验 fuse 未开启，重打包后可正常启动 |
+| 主进程 | 重打包 `app.asar`，在 `out/main/main.js` 顶部前置 bootstrap | 0.13.3 的 asar 完整性校验 fuse 未开启，重打包后可正常启动 |
 | 语言包 | 复制 `locales/zh-CN.pak`，启动时追加 `--lang=zh-CN` | 使用 Electron 45.3.3 对应的 Chromium 中文语言包 |
 
 ## 目录结构
@@ -113,7 +113,7 @@ capy-desktop-chinese/
    ├─ lib/patch.mjs       # 补丁核心逻辑
    └─ dictionary/         # 词典与规则
       ├─ source.tsv        # 核心词条（英文<TAB>中文）
-      ├─ batch-02..06.tsv  # 分批词条
+      ├─ batch-02..07.tsv  # 分批词条
       ├─ rules.json        # 渲染进程动态规则
       ├─ main.json         # 主进程词条
       └─ main-rules.json   # 主进程动态规则
@@ -121,7 +121,7 @@ capy-desktop-chinese/
 
 ## 已知限制
 
-- 跳过规则覆盖了聊天消息、代码、终端、Monaco/CodeMirror、Shiki、KaTeX、Mermaid、`contenteditable`，但极少数由 canvas 绘制或主进程拼接的动态文本可能仍是英文。
+- 跳过规则覆盖了聊天消息正文、引用、代码、终端、Monaco/CodeMirror、Shiki、KaTeX、Mermaid、`contenteditable`，但极少数由 canvas 绘制或主进程拼接的动态文本可能仍是英文。
 - 词典是运行时精确匹配 + 正则规则；新版本 Capy 新增的文案需要补充词典（见下文“维护词典”）。
 - 自动更新不可禁用，每次升级后需重新安装补丁。
 - 仅支持 Windows（安装器为 PowerShell）；核心词典与引擎本身与平台无关。

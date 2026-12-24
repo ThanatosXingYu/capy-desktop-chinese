@@ -1,0 +1,690 @@
+# English	Chinese (Simplified)
+(empty)	（空）
+API format	API 格式
+API version	API 版本
+Activity totals	活动总计
+Actual size	实际大小
+Add a connection	添加连接
+Add a passkey	添加通行密钥
+Add ignore paths	添加忽略路径
+Add passkey	添加通行密钥
+Add rule	添加规则
+Add to message	添加到消息
+Adjust dashboard background	调整仪表板背景
+Adjust organization image	调整组织图片
+After	之后
+Agent access	代理访问
+Agent time	代理时间
+Agents & bots	代理与机器人
+All merged	全部已合并
+All organization projects	所有组织项目
+All plugins	所有插件
+All projects	所有项目
+All providers	所有提供商
+All roles	所有角色
+All skills	所有技能
+All sources	所有来源
+Allow private work	允许私有工作
+Allowed	允许
+Anyone with the link	任何拥有链接的人
+Appearance sync	外观同步
+Apply credits	使用额度
+Approval expired	批准已过期
+Ask each thread	询问每个线程
+Ask in each thread	在每个线程中询问
+Auth mount	认证挂载点
+Author	作者
+Auto review	自动审查
+Auto-merge	自动合并
+Automatic	自动
+Automatic reviews on your pull requests	自动审查你的拉取请求
+Automation name	自动化名称
+Average agent time	平均代理时间
+Back to API	返回 API
+Back to archive	返回归档
+Back to files	返回文件
+Base URL	基础 URL
+Base branch	基础分支
+Before	之前
+Billed by Capy	由 Capy 计费
+Block approval for	阻止批准
+Blocked by	被阻塞
+Blocking	阻塞中
+Bot feedback	机器人反馈
+Budget limit	预算上限
+Build	构建
+Build snapshot	构建快照
+By created	按创建时间
+By last activity	按最近活动
+By tokens	按令牌数
+Cache write	缓存写入
+Cancelled	已取消
+Captain options	Captain 选项
+Capy Lite annual	Capy Lite 年付
+Capy Pro annual	Capy Pro 年付
+Capy browser	Capy 浏览器
+Capy contribution	Capy 贡献
+Change email	更改邮箱
+Change plan	更改套餐
+Check your connection and try again	检查连接后重试
+Check your email	检查你的邮箱
+Checking your account	正在检查你的账号
+Checks pending	检查待定
+Choose an organization	选择组织
+Client secret	客户端密钥
+Close issue panel	关闭问题面板
+Close memory panel	关闭记忆面板
+Close pane	关闭面板
+Close sidebar	关闭侧边栏
+Cloud, starts on the first run	云端，首次运行时启动
+Code review	代码审查
+Color	颜色
+Color theme	颜色主题
+Colors	颜色
+Compacting the conversation	正在压缩对话
+Compare from	比较起点
+Compare to	比较终点
+Completed	已完成
+Connected workspaces	已连接的工作区
+Connection help	连接帮助
+Connection is unavailable right now	当前连接不可用
+Connections	连接
+Context window	上下文窗口
+Contribution	贡献
+Copied	已复制
+Copy branch	复制分支
+Copy code	复制代码
+Copy frame	复制画面
+Copy image	复制图片
+Copy message	复制消息
+Copy message ID	复制消息 ID
+Copy prompt for agent	复制给代理的提示词
+Copy quote	复制引用
+Copy section	复制片段
+Copy whole message	复制整条消息
+Could not add this deal	无法添加此优惠
+Could not check single sign-on	无法检查单点登录
+Could not copy code	无法复制代码
+Could not copy message ID	无法复制消息 ID
+Could not delete the theme	无法删除主题
+Could not load cloud credentials	无法加载云端凭据
+Could not load organizations	无法加载组织
+Could not load skills	无法加载技能
+Could not load this file	无法加载此文件
+Could not load this pull request	无法加载此拉取请求
+Could not load this skill	无法加载此技能
+Could not read the file	无法读取文件
+Could not render this diff	无法渲染此差异
+Could not update the repositories	无法更新仓库
+Create API key	创建 API 密钥
+Create new org	创建新组织
+Create or join organization	创建或加入组织
+Create service user	创建服务用户
+Creator	创建者
+Credentials	凭据
+Custom date	自定义日期
+Custom endpoint	自定义端点
+Custom range	自定义范围
+Custom time	自定义时间
+Danger	危险
+Danger zone	危险区域
+Dark	深色
+Date	日期
+Deadline	截止时间
+Declined	已拒绝
+Default reasoning	默认推理
+Delete instruction	删除指令
+Desktop app	桌面应用
+Device name	设备名称
+Device offline	设备离线
+Discard changes	放弃更改
+Discard unsaved changes?	放弃未保存的更改？
+Display name	显示名称
+Due date	截止日期
+Duration	时长
+Empty folder	空文件夹
+Error excerpt	错误摘录
+Est. API value	估算 API 价值
+Exclude paths	排除路径
+Filter by	筛选依据
+Filter names and paths	筛选名称和路径
+Filter skills	筛选技能
+Filter tools	筛选工具
+First review	首次审查
+Follow-up reviews	后续审查
+Force merge	强制合并
+Fork PRs	Fork 的 PR
+Fork summary	Fork 摘要
+Former member	前成员
+Friday	星期五
+From	从
+Generate pull request guides	生成拉取请求指南
+GitHub refused the comment	GitHub 拒绝了评论
+GitHub refused the edit	GitHub 拒绝了编辑
+GitHub refused this action	GitHub 拒绝了此操作
+GitHub stars	GitHub 星标
+GitHub status check	GitHub 状态检查
+Goal	目标
+Goals	目标
+Head branch	头部分支
+Idle	空闲
+Image input	图像输入
+In Explore	在探索中
+Included	已包含
+Initialize	初始化
+Instruction	指令
+Interval	间隔
+Invite a teammate	邀请队友
+Invite members	邀请成员
+Invite teammates	邀请队友
+Invoices may take up to 24 hours to appear	发票最多可能需要 24 小时才会显示
+Issue title	问题标题
+Issuer URL	颁发者 URL
+Issues detected	检测到的问题
+JWKS URL	JWKS URL
+Join	加入
+Join organization	加入组织
+Keep plan	保留套餐
+Last activity	最近活动
+Layout	布局
+Leave a comment (optional)	留下评论（可选）
+Light	浅色
+Light and dark	浅色和深色
+Limit	限制
+List	列表
+Live updates paused	实时更新已暂停
+Loading API keys	正在加载 API 密钥
+Loading GitHub	正在加载 GitHub
+Loading Linear issues	正在加载 Linear 问题
+Loading artifact	正在加载产物
+Loading audit events	正在加载审计事件
+Loading automations	正在加载自动化
+Loading billing	正在加载账单
+Loading devices	正在加载设备
+Loading domains	正在加载域名
+Loading email preferences	正在加载邮件偏好
+Loading files	正在加载文件
+Loading ignore paths	正在加载忽略路径
+Loading instructions	正在加载指令
+Loading instructions…	正在加载指令…
+Loading issue states	正在加载问题状态
+Loading labels	正在加载标签
+Loading limits	正在加载限制
+Loading machine settings	正在加载机器设置
+Loading memories	正在加载记忆
+Loading offer	正在加载优惠
+Loading older messages	正在加载更早的消息
+Loading organizations	正在加载组织
+Loading plugin	正在加载插件
+Loading project	正在加载项目
+Loading projects	正在加载项目
+Loading pull request	正在加载拉取请求
+Loading pull requests	正在加载拉取请求
+Loading review	正在加载审查
+Loading rules	正在加载规则
+Loading service users	正在加载服务用户
+Loading setup	正在加载设置
+Loading shared files	正在加载共享文件
+Loading skills	正在加载技能
+Log out	退出登录
+Made by	作者
+Mark all as read	全部标记为已读
+Mark as read	标记为已读
+May people make private work?	允许成员创建私有工作吗？
+Merge commit	合并提交
+Message	消息
+Metadata URL	元数据 URL
+Metadata file	元数据文件
+Model ID	模型 ID
+Model default	模型默认值
+Monthly referral kickback	每月推荐返利
+Monthly spend cap	每月支出上限
+Namespace	命名空间
+Needs attention	需要关注
+Needs re-approval	需要重新批准
+Needs you, the run waits on this	需要你处理，运行正在等待
+New password	新密码
+No API keys	没有 API 密钥
+No action	无操作
+No charge	不收费
+No connections	没有连接
+No default	无默认值
+No devices	没有设备
+No files yet	还没有文件
+No grouping	不分组
+No instructions	没有指令
+No matching labels	没有匹配的标签
+No matching projects	没有匹配的项目
+No matching reviewers	没有匹配的审阅者
+No projects yet	还没有项目
+No repositories yet	还没有仓库
+No tools	没有工具
+Not approved	未批准
+Not available yet	尚不可用
+Not in use	未使用
+Not linked	未关联
+Not measured yet	尚未测量
+Not read yet	尚未读取
+Not recorded	未记录
+Not trusted	不受信任
+Not verified	未验证
+Nothing matches	没有匹配项
+Notifications	通知
+OAuth client	OAuth 客户端
+OAuth client ID	OAuth 客户端 ID
+OSS allowance	开源额度
+Observe	观察
+Only specific people	仅特定人员
+Open Settings	打开设置
+Open URL	打开 URL
+Open desktop	打开桌面
+Open desktop app	打开桌面应用
+Open in Desktop	在桌面版中打开
+Open in Drive	在 Drive 中打开
+Open in new window	在新窗口中打开
+Open in thread	在线程中打开
+Open issue	打开问题
+Open its page to try again	打开其页面以重试
+Open pane	打开面板
+Open preview	打开预览
+Open sidebar	打开侧边栏
+Open to your email domain	对你的邮箱域名开放
+Organization instructions	组织指令
+Organizations to join	可加入的组织
+Other worktrees	其他工作树
+Output excerpt	输出摘录
+PR author	PR 作者
+PRs contributed to	贡献的 PR
+Pair a device	配对设备
+Paired device	已配对设备
+Pairing code	配对码
+Passed	已通过
+Passkey	通行密钥
+Passkey sign-in	通行密钥登录
+Permissions	权限
+Pinned	已固定
+Popular	热门
+Private threads only	仅私有线程
+Project name	项目名称
+Project number	项目编号
+Provider	提供商
+Pull request title	拉取请求标题
+Queued	排队中
+Read	已读
+Read access	读取权限
+Read-write	读写
+Ready for review	可供审查
+Recommended for you	为你推荐
+Referral reward	推荐奖励
+Refresh to retry	刷新以重试
+Region	区域
+Repository access changed	仓库访问权限已更改
+Require a passkey to sign in	登录时需要通行密钥
+Resend code	重新发送验证码
+Resize sidebar	调整侧边栏宽度
+Retry disconnect	重试断开连接
+Retry loading files	重试加载文件
+Retry purchase	重试购买
+Return to sign in	返回登录
+Review pull requests in chapters with summaries linked to the changed files	按章节审查拉取请求，摘要链接到更改的文件
+Role ARN	角色 ARN
+Saturday	星期六
+Save your recovery codes	保存你的恢复代码
+Search members	搜索成员
+Search skills	搜索技能
+Search threads, actions, settings…	搜索线程、操作、设置…
+Select all	全选
+Sending review	正在发送审查
+Service account	服务账号
+Sharing	共享
+Sign in again	重新登录
+Sign-in	登录
+Signed grants	已签名授权
+Signed in as	登录身份
+Since	起始时间
+Size unavailable	规格不可用
+Skipped	已跳过
+Source file	源文件
+Split	分栏
+Startup	启动
+Sub-issues	子问题
+Subscription	订阅
+Sunday	星期日
+Switch organization	切换组织
+System browser	系统浏览器
+Table	表格
+Tabs	标签页
+Teammates can control apps	队友可以控制应用
+Tenant ID	租户 ID
+Thinking	思考中
+This browser	此浏览器
+This period	本期
+Thought	思考
+Thread usage	线程用量
+Thursday	星期四
+Timeline	时间线
+Timeout	超时
+To	到
+Token ID	令牌 ID
+Token hint	令牌提示
+Tomorrow	明天
+Try again before choosing a destination	请先重试再选择目标
+Try again before setting up a provider	请先重试再设置提供商
+Try again in a minute	请稍后一分钟再试
+Try again in a moment	请稍后重试
+Try again to disconnect Google Workspace	请重试以断开 Google Workspace
+Try another word or clear the search	尝试其他关键词或清除搜索
+Tuesday	星期二
+Two-step	两步验证
+Unified	统一
+Unlimited	无限制
+Urgent	紧急
+Used	已使用
+Vault address	Vault 地址
+View all threads…	查看所有线程…
+View billing	查看账单
+Viewing stopped	查看已停止
+Viewport	视口
+Visible to	可见范围
+Waiting	等待中
+Waiting on you	等待你处理
+Wallpaper	壁纸
+Wednesday	星期三
+Weekly	每周
+Who sees new work by default?	默认谁可以看到新工作？
+Without Capy	不使用 Capy
+Working	工作中
+Working directory	工作目录
+Worktree	工作树
+Writing	正在写入
+Your devices	你的设备
+Your organization	你的组织
+Your themes	你的主题
+current checkout	当前检出
+referral link	推荐链接
+setting up	正在设置
+worktree	工作树
+Called	已调用
+Calling	正在调用
+Checked	已检查
+Checking	正在检查
+Compacted	已压缩
+Compacting	正在压缩
+Direct message	私信
+Edited	已编辑
+Editing	正在编辑
+Fetched	已获取
+Fetching	正在获取
+Ran	已运行
+Reading	正在读取
+Searched	已搜索
+Started by Capy	由 Capy 启动
+Started manually	手动启动
+Wrote	已写入
+sent an update	发送了更新
+show the Slack conversation	显示 Slack 对话
+Sends when the current run finishes	当前运行结束后发送
+Read when the current response finishes	当前回复结束后读取
+Alias	别名
+Available in every project, or only in one	可用于所有项目，或仅用于一个项目
+Cancel keep awake	取消保持唤醒
+Crew rules	团队规则
+Crew size	团队规模
+Dump	转储
+Environment	环境
+Images	图片
+Import your history	导入你的历史
+Machines and phones	机器与手机
+Marketing	营销
+Request headers	请求头
+Rotate	轮换
+Server	服务器
+Setup	设置
+Start threads from Slack messages and reply in thread	从 Slack 消息启动线程并在线程中回复
+Target	目标
+Team	团队
+The machine did not answer	机器未响应
+The machines you paired to this organization	你配对到此组织的机器
+Turn off for everyone	为所有人关闭
+Turn on for everyone	为所有人开启
+Unlink thread	取消关联线程
+Variables	变量
+Vercel team	Vercel 团队
+Where	位置
+grant command	授权命令
+trust commands	信任命令
+Could not copy the link	无法复制链接
+Could not copy the image	无法复制图片
+Could not copy the file	无法复制文件
+Could not copy the text	无法复制文本
+Action	操作
+Action required	需要操作
+Actions	操作
+Add Captain	添加 Captain
+Add a custom OIDC provider in your vendor with these values	在你的供应商中添加自定义 OIDC 提供商，使用以下值
+Add a dock	添加 Dock
+Add domain	添加域名
+Add project	添加项目
+Add target	添加目标
+Added from Explore	从探索中添加
+Allow Drive lazy mounts (FUSE)	允许 Drive 延迟挂载（FUSE）
+Allow port previews	允许端口预览
+Also listens on	同时监听
+Also snapshot smaller machine sizes	同时快照较小的机器规格
+Arguments	参数
+Artifacts	产物
+Ask Capy to set up	让 Capy 设置
+Ask before switching	切换前询问
+Ask to sign in when a thread needs it	线程需要时请求登录
+Authentication headers	认证头
+Auto-wake	自动唤醒
+Automate this skill	自动化此技能
+Automate this thread	自动化此线程
+Automation not found	未找到自动化
+Available only to your threads, overriding shared names	仅对你的线程可用，覆盖共享名称
+Available to every thread in this project	对此项目中的每个线程可用
+Backspace	退格
+Blocked by organization policy	被组织策略阻止
+Branch pushed	分支已推送
+Building	正在构建
+Cancel batch	取消批次
+Captain settings	Captain 设置
+Capy credits only	仅使用 Capy 额度
+Changelog	更新日志
+Channel	频道
+Check completed	检查已完成
+Choose the new owner	选择新所有者
+Choose what to add	选择要添加的内容
+Cloned onto every machine in this project, open one to edit what it runs	克隆到此项目中的每台机器，打开其中一台以编辑其运行内容
+Closed issues leave counts and sit in folded sections at the bottom	已关闭的问题保留计数并放在底部的折叠区域中
+Cloud machine couldn't start	云机器无法启动
+Cloud threads	云端线程
+Collapse	折叠
+Collapse all	全部折叠
+Command to launch	启动命令
+Comment created	评论已创建
+Commented	已评论
+Configured	已配置
+Confirmed	已确认
+Connection mode	连接模式
+Could not load issue states	无法加载问题状态
+Create project	创建项目
+Create skill	创建技能
+Credentials that act as you or a service user	代表你或服务用户操作的凭据
+Credits	额度
+Debug	调试
+Decision	决策
+Delegate issues to Capy from Linear	从 Linear 将问题委托给 Capy
+Delete automation	删除自动化
+Deletion stops future runs, past runs and their threads stay readable	删除会停止未来的运行，过去的运行及其线程仍可读取
+Design files the agent can read and edit, shown live in the thread	代理可以读取和编辑的设计文件，在线程中实时显示
+Diffs	差异
+Diffs show up here as Capy works	Capy 工作时差异会显示在这里
+Disconnect account	断开账号连接
+Disk	磁盘
+Dismissed	已忽略
+Docker inside sandboxes	沙盒内的 Docker
+Docks are not enabled for this organization	此组织未启用 Dock
+Documentation	文档
+Don't allow	不允许
+Drive history	Drive 历史记录
+Drive unavailable	Drive 不可用
+Drives	Drive
+Each member	每个成员
+Email preferences are unavailable	邮件偏好不可用
+Emails	邮件
+Ended	已结束
+Endpoint	端点
+Enforce	强制执行
+Estimated list value of your plan and API key tokens, not billed by Capy	你的套餐和 API 密钥令牌的估算标价，不由 Capy 计费
+Event alert triggered	事件警报已触发
+Event limit	事件限制
+Every thread uses its creator's own account	每个线程使用其创建者自己的账号
+Everyone else	其他所有人
+Expand all	全部展开
+Fall back to Capy's cloud	回退到 Capy 云端
+Fatal	致命
+Feature	功能
+Featured	精选
+Feedback	反馈
+Filter files	筛选文件
+Finding sessions	正在查找会话
+For everyone without their own value	适用于没有自己值的所有人
+For support and API requests	用于支持和 API 请求
+Generating guide	正在生成指南
+GitHub guide	GitHub 指南
+GitHub login	GitHub 登录名
+Give the role only the policies the agent needs	仅授予代理所需的策略
+Grant it only the roles the agent needs	仅授予代理所需的角色
+Group events	对事件分组
+Group hosts under one name so new threads place on the dock with the most free slots	将主机归组到一个名称下，以便新线程放置到空闲槽位最多的 Dock
+Header	请求头
+Hide	隐藏
+History unavailable	历史记录不可用
+Hooks	钩子
+Ignore	忽略
+Imported	已导入
+Importing	正在导入
+Importing sessions	正在导入会话
+In	在
+Includes	包含
+Info	信息
+Install	安装
+Install on another account	在另一个账号上安装
+Internal	内部
+Issue comment created	问题评论已创建
+Issue sync	问题同步
+Issuer	颁发者
+Issues a test token for this audience, your vendor checks it on first use	为此受众签发测试令牌，你的供应商在首次使用时会检查它
+Its machines get a token for this audience	其机器会获得此受众的令牌
+Keep all work on our infrastructure	将所有工作保留在我们的基础设施上
+Keys	密钥
+Label changed	标签已更改
+Laptop	笔记本电脑
+Last updated	最近更新
+Lazy repositories	延迟加载仓库
+Limited	受限
+Linear team UUID	Linear 团队 UUID
+Manage GitHub access	管理 GitHub 访问权限
+Managed	托管
+Managed by Capy	由 Capy 管理
+Max sandboxes	最大沙盒数
+Members can connect their own subscriptions and keys	成员可以连接自己的订阅和密钥
+Members sign in through the server's own login before Capy can use it	成员需先通过服务器自己的登录方式登录，Capy 才能使用它
+Memory settings	记忆设置
+Merging	正在合并
+Modal tokens	Modal 令牌
+Modal workspace	Modal 工作区
+More settings	更多设置
+Move	移动
+Move to a dock	移动到 Dock
+Moves this thread and its billing to you	将此线程及其账单转移给你
+Needs connection	需要连接
+Needs support	需要支持
+Never expires	永不过期
+New actions blocked; could not confirm in-flight input stopped	新操作已阻止；无法确认进行中的输入已停止
+New file	新建文件
+New issue in	新建问题于
+New skill	新建技能
+Newline	换行
+Next turn	下一轮
+No limit	无限制
+No repositories match	没有匹配的仓库
+No session file is read until you allow it	在你允许之前不会读取任何会话文件
+No skills	没有技能
+Non-human identities for automation and integrations	用于自动化和集成的非人类身份
+Not built	未构建
+Not set	未设置
+Now	现在
+Offer unavailable	优惠不可用
+One standing thread	一个常驻线程
+Org default	组织默认值
+Other	其他
+Parts of this plugin Capy skipped when it read it	Capy 读取此插件时跳过的部分
+Patterns	模式
+Personal GitHub account	个人 GitHub 账号
+Personal Linear account	个人 Linear 账号
+Personal Slack account	个人 Slack 账号
+Phone	手机
+Placement	放置位置
+Plugin guide	插件指南
+Principal	主体
+Priority edits	优先级编辑
+Privileged	特权
+Project access	项目访问权限
+Proof	证明
+Raise	提升
+Reach private services from machines on your tailnet	从你的 tailnet 上的机器访问私有服务
+Read Slack as you	以你的身份读取 Slack
+Regenerate title	重新生成标题
+Remove link	移除链接
+Reopened	已重新打开
+Repositories in your organization's projects show up here	你组织项目中的仓库会显示在这里
+Required value	必填值
+Reset all	全部重置
+Revoked	已撤销
+Routing	路由
+Run GPU and Windows VMs on your Modal workspace	在你的 Modal 工作区中运行 GPU 和 Windows 虚拟机
+Run now	立即运行
+Run threads on your own computer	在你自己的电脑上运行线程
+Runs on Capy's cloud and bills cloud machine time	在 Capy 云端运行并按云机器时间计费
+Same model as	与…相同的模型
+Saving recreates it from your draft	保存会从你的草稿重新创建它
+Scripts	脚本
+Skill	技能
+Slack access	Slack 访问权限
+Streamable HTTP	可流式 HTTP
+Success	成功
+Tab	标签页
+Take over thread	接管线程
+Templates	模板
+Test	测试
+The audience your vendor expects, unique in this organization	你的供应商期望的受众，在此组织中唯一
+This file is not text, open it in Drive	此文件不是文本文件，请在 Drive 中打开
+Threads keep their history; the project disappears from pickers and boards	线程保留其历史记录；项目会从选择器和看板中消失
+Threads with usage this period	本期有用量的线程
+Timed out	已超时
+Toggle	切换
+Transport	传输
+Triggers	触发器
+Try now	立即重试
+Turborepo Remote Cache	Turborepo 远程缓存
+Turn back into a thread	转回线程
+Turn into thread	转为线程
+Updates	更新
+Updating	正在更新
+Variable	变量
+Verified by Capy	由 Capy 验证
+Waking	正在唤醒
+Warnings	警告
+Watching	监视中
+What Capy does when it uses this skill, in markdown	Capy 使用此技能时的行为，使用 Markdown
+When unavailable or full	当不可用或已满时
+Your changes are kept in this tab	你的更改保留在此标签页中
+Your draft was kept	你的草稿已保留
+Your drive	你的 Drive
+server, data, storage	服务器、数据、存储
+sparkle, star, ai	闪光、星星、AI
+timed out	已超时
+tokens	令牌
+charged by Capy	由 Capy 计费
