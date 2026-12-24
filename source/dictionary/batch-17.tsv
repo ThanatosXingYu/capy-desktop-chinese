@@ -1,0 +1,691 @@
+# English	Chinese (Simplified)
+Capy Agent and reviews	Capy Agent 和评审
+Capy Agent	Capy Agent
+Capy Agent and reviews share one pool	Capy Agent 和评审共用一个池
+Capy Agent and reviews draw from separate pools	Capy Agent 和评审从不同的池中扣除
+Capy Agent is charged to paid credits	Capy Agent 从付费额度中扣除
+Reviews are charged to paid credits	评审从付费额度中扣除
+, resets	，重置
+Covered work keeps running on the organization balance after its allowance is spent	覆盖的工作在额度用完后会继续使用组织余额运行
+Requires a plan or balance before covered work can continue	需要套餐或余额才能继续覆盖的工作
+Covered work stops when its allowance is spent, until the next reset	覆盖的工作在额度用完后停止，直到下次重置
+Continue on paid credits after the sponsored allowance	赞助额度用完后继续使用付费额度
+Continue on paid credits	继续使用付费额度
+Unlimited credit grant	无限额度授予
+Purchased credits never expire	购买的额度永不过期
+Open source program	开源计划
+Ambassador program	大使计划
+Partner program	合作伙伴计划
+Comped by Capy	由 Capy 赠送
+Unlimited credits, no recurring plan	无限额度，无定期套餐
+Choose a plan or purchase credits to start billable work	选择套餐或购买额度以开始计费工作
+Your plan and credits stay until the end of the cycle	你的套餐和额度会保留到周期结束
+Credits only, no recurring plan	仅额度，无定期套餐
+Action needed	需要操作
+Payment review required	需要付款审核
+Payment method needed	需要付款方式
+Last reload failed	上次充值失败
+Showing the last loaded billing details	显示上次加载的账单详情
+The latest read did not come back, so these numbers may be out of date	最新读取未返回，因此这些数字可能已过期
+Ending soon	即将结束
+Invoice awaiting payment	发票等待付款
+Paying it activates the plan's credits	付款后会激活套餐额度
+Choose a plan or purchase credits to run cloud machines	选择套餐或购买额度以运行云机器
+Top up automatically when the balance runs low	余额不足时自动充值
+Complete checkout	完成结账
+Available after the first purchase	首次购买后可用
+Managed through the billing portal	通过账单门户管理
+Email a receipt after each payment	每次付款后通过邮件发送收据
+Email payment receipts	邮件发送付款收据
+No invoices yet	还没有发票
+Invoices are unavailable right now	目前无法获取发票
+Showing the last loaded invoices	显示上次加载的发票
+No plan	无套餐
+Contact us to change your plan	联系我们以更改套餐
+Included in your plan	包含在你的套餐中
+Single sign-on turns off when the add-on ends	附加组件结束时单点登录会关闭
+Loading billing notice	正在加载账单通知
+Based on active members	基于活跃成员
+Shared organization workspace	共享组织工作区
+Individual workspace	个人工作区
+Billing details are unavailable right now	目前无法获取账单详情
+Loading balances	正在加载余额
+Covered work continues on paid credits	覆盖的工作继续使用付费额度
+Covered work stops when the allowance is spent	覆盖的工作在额度用完时停止
+Receipt emails turned off	收据邮件已关闭
+The scheduled change is removed and your plan renews as usual	已移除计划更改，你的套餐将照常续期
+You stay on your plan	你保留当前套餐
+Single sign-on keeps working until the cycle ends, then members go back to their usual sign-in	单点登录会继续有效到周期结束，之后成员恢复常规登录
+Single sign-on canceled, active until the cycle ends	单点登录已取消，有效期至周期结束
+Cancel single sign-on?	取消单点登录？
+Cancel single sign-on	取消单点登录
+Plan canceled, active until the cycle ends	套餐已取消，有效期至周期结束
+Plan canceled and unpaid invoice voided	套餐已取消，未付发票已作废
+Cancellation failed	取消失败
+Could not cancel single sign-on	无法取消单点登录
+Could not keep the plan	无法保留套餐
+Could not update receipt emails	无法更新收据邮件
+Could not update the sponsored allowance	无法更新赞助额度
+Could not retry the reload	无法重试充值
+Reload attempt started	充值尝试已开始
+Could not open the hosted payment	无法打开托管付款
+Could not open the billing portal	无法打开账单门户
+Your organizations didn't load	你的组织未加载
+Your account didn't load	你的账户未加载
+Can't open billing	无法打开账单
+The billing below is for another organization	下面的账单属于另一个组织
+Switch to	切换到
+Never seen	从未见过
+Replace with	替换为
+Keep as context	保留为上下文
+How Capy names, runs, and archives threads	Capy 如何命名、运行和归档线程
+How Capy commits and handles pull requests	Capy 如何提交和处理拉取请求
+Settings scope	设置范围
+Pinned threads and threads with an open pull request are kept	已固定的线程和有未关闭拉取请求的线程会保留
+Could not rotate the signing key	无法轮换签名密钥
+Could not update idle thread archiving	无法更新空闲线程归档
+Could not update signed commits	无法更新签名提交
+Could not update Git settings	无法更新 Git 设置
+Could not update your subagent limits	无法更新你的子代理限制
+Could not update your Capy behavior	无法更新你的 Capy 行为
+Could not update Capy behavior	无法更新 Capy 行为
+Could not update the organization subagent limits	无法更新组织子代理限制
+How far threads you start can fan out; Org default inherits the organization setting	你启动的线程可以扩展到什么程度；组织默认继承组织设置
+How far any thread in the organization can fan out; personal overrides win	组织中任何线程可以扩展到什么程度；个人覆盖优先
+Use org default	使用组织默认
+Use Capy default	使用 Capy 默认
+How many subagents may run at once across a thread's whole tree	一个线程的整个树中同时可以运行多少个子代理
+How many levels of subagents may nest under a thread; 1 means subagents cannot spawn their own	一个线程下可以嵌套多少层子代理；1 表示子代理不能生成自己的子代理
+Title instructions cleared	标题指令已清除
+Title instructions saved	标题指令已保存
+How Capy names the threads you start, on top of the organization's instructions	Capy 如何命名你启动的线程，在组织指令之上
+How Capy names every thread started in this organization	Capy 如何命名此组织中启动的每个线程
+Keep titles under 30 characters, name the package first	标题保持在 30 个字符以内，先写包名
+Prefix titles with the customer name when one is mentioned	提到客户名称时在标题前加上客户名称
+Thread titles	线程标题
+Could not save title instructions	无法保存标题指令
+A pull request opens	拉取请求打开时
+Capy finishes the first message	Capy 完成第一条消息时
+Either happens	任一情况发生时
+Titles you set by hand are kept	你手动设置的标题会保留
+Could not update the title triggers	无法更新标题触发器
+Your account authors, Capy credited as co-author	你的账户作为作者，Capy 列为共同作者
+Your account authors, no co-author	你的账户作为作者，无共同作者
+The Capy bot authors, you credited as co-author	Capy 机器人作为作者，你列为共同作者
+The Capy bot authors, no co-author	Capy 机器人作为作者，无共同作者
+Who authors and co-authors Capy's commits, on desktop your own Git authors	谁作为 Capy 提交的作者和共同作者，桌面端使用你自己的 Git 作者
+Sign commits with your managed GPG key	使用你托管的 GPG 密钥签名提交
+Available when commits are authored as you	当提交以你的身份作为作者时可用
+Signing key actions	签名密钥操作
+View key	查看密钥
+Copy public key	复制公钥
+Commit identity, signatures, and branch names	提交身份、签名和分支名称
+Verified on GitHub	已在 GitHub 上验证
+Registration pending	注册待处理
+Manual setup required	需要手动设置
+Public signing key copied	公钥已复制
+Signing key	签名密钥
+The GPG key Capy signs your commits with	Capy 用于签名你提交的 GPG 密钥
+Public key	公钥
+Add this key in GitHub settings to show commits as Verified	在 GitHub 设置中添加此密钥以将提交显示为已验证
+A verified email from your GitHub account, defaults to a private address	来自你 GitHub 账户的已验证邮箱，默认为私有地址
+Available when commits are authored by you or credit you as co-author	当提交由你作为作者或列你为共同作者时可用
+The release prefix is reserved	release 前缀已被保留
+Use lowercase letters, numbers, or interior hyphens	使用小写字母、数字或中间连字符
+Prefix for new Capy branches	新 Capy 分支的前缀
+Personal overrides for threads you start; Org default inherits the organization setting	你启动的线程的个人覆盖；组织默认继承组织设置
+Organization default for all members; personal overrides win	所有成员的组织默认值；个人覆盖优先
+Drafts stay unpublished until you ask for a ready pull request	草稿保持未发布，直到你请求可评审的拉取请求
+Adds an Open in Capy button to pull requests Capy opens	为 Capy 打开的拉取请求添加“在 Capy 中打开”按钮
+Reviews and comments from people	来自人员的评审和评论
+When checks fail or settle on a pull request Capy opened	当 Capy 打开的拉取请求检查失败或稳定时
+When an open pull request becomes conflicted	当打开的拉取请求出现冲突时
+Review bots	评审机器人
+Reviews and comments from listed bots	来自所列机器人的评审和评论
+Your list	你的列表
+Bot list source	机器人列表来源
+Maximum 20 bots	最多 20 个机器人
+No review bots	没有评审机器人
+Only listed GitHub bots can leave feedback Capy acts on	只有列出的 GitHub 机器人可以留下 Capy 会处理的反馈
+Seen on your pull requests	在你的拉取请求中看到
+Conflict updates wake threads active within this many days	冲突更新会唤醒在此天数内活跃的线程
+Expand all inside	展开内部全部
+Collapse all inside	折叠内部全部
+Clear file filter	清除文件过滤器
+matching files	个匹配文件
+Parent folders	父文件夹
+Select a file	选择文件
+Recently changed files	最近更改的文件
+Update available	有可用更新
+Up to date with the listing	与列表保持同步
+View in Explore	在探索中查看
+A file exists at this path again	此路径再次存在文件
+An unfinished commit writes this path	未完成的提交正在写入此路径
+A pinned version holds this name	固定的版本持有此名称
+An open read holds this name	打开的读取持有此名称
+An open conflict keeps this name	打开的冲突保留此名称
+A version still in history holds this name	历史中仍有版本持有此名称
+Name purged	名称已清除
+Could not purge name	无法清除名称
+No versions yet	还没有版本
+Author not shown	未显示作者
+Restore this version	恢复此版本
+Hide changes	隐藏更改
+Show changes	显示更改
+Changes unavailable	更改不可用
+Changes not available for this version	此版本没有更改
+No file changes	没有文件更改
+Purge deleted name	清除已删除的名称
+Can't purge this name	无法清除此名称
+Removes the name from this drive's row history permanently	从此驱动器的行历史中永久移除此名称
+Versions saved before this drive moved to row storage keep the name until they expire	此驱动器迁移到行存储之前保存的版本会保留该名称直到过期
+Raises the drive's tombstone floor, so replicas behind it remount cold	提高驱动器的墓碑下限，因此落后的副本会冷重挂载
+No undo, a purge has no inverse by design	无法撤销，清除操作按设计不可逆
+Still held by	仍被持有者
+No deleted name at this path	此路径没有已删除的名称
+This drive's format can't purge names yet	此驱动器的格式尚不支持清除名称
+Add instructions	添加指令
+Upload files	上传文件
+Upload folder	上传文件夹
+Drop files to upload	拖放文件以上传
+Into this scope	到此范围
+Skill created	技能已创建
+Could not create skill	无法创建技能
+File created	文件已创建
+Could not create file	无法创建文件
+Could not add instructions	无法添加指令
+Instructions added	指令已添加
+Upload is over 32 MB	上传超过 32 MB
+Split it into smaller uploads	将其拆分为更小的上传
+Upload paths conflict	上传路径冲突
+Could not upload skill	无法上传技能
+Could not upload	无法上传
+Could not check existing files	无法检查现有文件
+File deleted	文件已删除
+Crew threads leave files here as they work	团队线程在工作时会将文件留在这里
+Add a skill or instructions by hand, or ask Capy in a thread	手动添加技能或指令，或在线程中询问 Capy
+Item deleted	项目已删除
+Could not delete files	无法删除文件
+Delete file	删除文件
+Restore version	恢复版本
+Replace existing files	替换现有文件
+Search file contents	搜索文件内容
+Could not load this folder	无法加载此文件夹
+Could not open the file viewer	无法打开文件查看器
+Couldn't load	无法加载
+Search Capy Drive	搜索 Capy Drive
+No drives match	没有匹配的驱动器
+No drives	没有驱动器
+Loading more	正在加载更多
+Couldn't load every drive	无法加载所有驱动器
+Folder contents	文件夹内容
+Filter drives	过滤驱动器
+Archived only	仅已归档
+Display options	显示选项
+Loading server	正在加载服务器
+This server no longer exists	此服务器已不存在
+Server updated	服务器已更新
+Discard server changes?	放弃服务器更改？
+This page has unsaved configuration edits	此页面有未保存的配置编辑
+This cannot be undone	此操作无法撤销
+Server key renamed	服务器密钥已重命名
+Could not save the server name	无法保存服务器名称
+Could not save the server	无法保存服务器
+List tools	列出工具
+Could not refresh the server	无法刷新服务器
+The Failure row on this page has the details	此页面上的“失败”行有详细信息
+Could not test the server	无法测试服务器
+Grant permissions	授予权限
+Server actions	服务器操作
+Let Capy set up this server	让 Capy 设置此服务器
+Remove saved headers	移除已保存的请求头
+Add for yourself	为你自己添加
+Delete server	删除服务器
+Hidden from the model until you turn it on	在你开启之前对模型隐藏
+Your connection	你的连接
+Connect your own account to use it in your threads	连接你自己的账户以在你的线程中使用
+Connect once; every thread in the organization uses this account	连接一次；组织中的每个线程都使用此账户
+Last test	上次测试
+No version negotiated	未协商版本
+Your connection is hidden from shared threads and threads other members can message	你的连接对共享线程和其他成员可以发消息的线程隐藏
+Visible only to you; only your private threads can use it	仅你可见；只有你的私有线程可以使用
+Visible only to you; members who message your threads can use it	仅你可见；给你线程发消息的成员可以使用
+Every member can see it and connects their own account	每个成员都能看到并连接自己的账户
+Every member can see and use it	每个成员都能看到并使用
+Hidden from shared threads and threads other members can message	对共享线程和其他成员可以发消息的线程隐藏
+Whose account a thread uses when it calls this server	线程调用此服务器时使用谁的账户
+The prefix on every tool name the model sees	模型看到的每个工具名称的前缀
+Launched on each thread's machine	在每个线程的机器上启动
+Switch to Each member?	切换到“每位成员”？
+Switch to Shared?	切换到“共享”？
+Server scope changed	服务器范围已更改
+Every thread uses one organization account	每个线程使用一个组织账户
+No members connected	没有成员连接
+Members who connect their own account appear here	连接自己账户的成员会显示在这里
+No members match	没有匹配的成员
+Tools appear when a thread runs this server	线程运行此服务器时工具会出现
+Not listed yet, refresh to load them	尚未列出，刷新以加载
+This server reports no tools	此服务器没有报告工具
+Pending allow list	待处理允许列表
+Every tool stays hidden until the list is changed	在列表更改之前所有工具保持隐藏
+Tools outside this list are switched off at the first listing	此列表之外的工具在首次列出时会被关闭
+No tools match	没有匹配的工具
+Server key	服务器密钥
+API keys rotated	API 密钥已轮换
+API keys saved	API 密钥已保存
+Sent as authentication headers on every call, stored write-only and managed by admins	每次调用时作为身份验证请求头发送，只写存储并由管理员管理
+Sent as authentication headers on every call, stored write-only	每次调用时作为身份验证请求头发送，只写存储
+Rotate keys	轮换密钥
+Loading credentials	正在加载凭据
+Managed by admins	由管理员管理
+Only organization admins can rotate these keys	只有组织管理员可以轮换这些密钥
+Organization API key required	需要组织 API 密钥
+An admin must enter these keys before threads can use this server	管理员必须先输入这些密钥，线程才能使用此服务器
+Could not save the API keys	无法保存 API 密钥
+1 variable saved	已保存 1 个变量
+Passed to the process as environment variables when it launches	启动时作为环境变量传递给进程
+Sent as request headers on every call to the endpoint	每次调用端点时作为请求头发送
+Add variables	添加变量
+Replace variables	替换变量
+Save variable	保存变量
+Replaces the existing	替换现有
+Clear every variable?	清除所有变量？
+The server starts without it at its next launch	服务器下次启动时不会包含它
+Dropped from the next request	从下一个请求中移除
+Could not clear the variables	无法清除变量
+Variables cleared	变量已清除
+Could not save the variables	无法保存变量
+Posts as Capy ·	以 Capy 身份发布 ·
+Only images can be attached to GitHub comments	GitHub 评论只能附加图片
+Line numbers are from the reviewed commit and may have moved. Fix with a minimal change and run the relevant checks. Adapt any suggested code to the current code.	行号来自被评审的提交，可能已移动。请以最小更改修复并运行相关检查。将任何建议代码适配到当前代码。
+requested changes	请求更改
+review dismissed	评审已驳回
+Suggested fix	建议修复
+Review context details	评审上下文详情
+File context	文件上下文
+Review rule	评审规则
+Source no longer covered	来源不再覆盖
+No additional description	没有额外描述
+Loading context	正在加载上下文
+Context is no longer available	上下文已不可用
+Project memory details	项目记忆详情
+Project memory	项目记忆
+Production telemetry details	生产遥测详情
+production telemetry	生产遥测
+Production telemetry	生产遥测
+No summary was recorded for this read	此读取没有记录摘要
+Context is not available to you	你无法获取此上下文
+Still in project memory	仍在项目记忆中
+Renamed or retired since this review	自此次评审后已重命名或停用
+Open the entry in Drive to read it	在 Drive 中打开条目以阅读
+Prompt copied	提示词已复制
+Resolved on GitHub	已在 GitHub 上解决
+Not posted to GitHub	未发布到 GitHub
+Could not update the finding	无法更新发现的问题
+View outdated discussion on GitHub	在 GitHub 上查看过时的讨论
+· outdated	· 已过时
+· Not posted to GitHub	· 未发布到 GitHub
+Review re-requested	已重新请求评审
+Review dismissed	评审已驳回
+change request	更改请求
+On this pull request	在此拉取请求上
+Team review requested	已请求团队评审
+Mention someone on GitHub	在 GitHub 上提及某人
+Add to chat	添加到聊天
+Could not resolve the selected file	无法解析所选文件
+Comment posted	评论已发布
+Machine was replaced	机器已被替换
+Machine is unreachable	机器无法访问
+File is on another machine	文件在另一台机器上
+File isn't on this machine	文件不在此机器上
+This path is from the cloud machine this thread used before	此路径来自此线程之前使用的云机器
+This path is from a device this thread used before	此路径来自此线程之前使用的设备
+It was deleted, moved, or written on another machine	它已被删除、移动或在另一台机器上写入
+File too large to open on this machine	文件过大，无法在此机器上打开
+Can't edit without changing the text	无法在不更改文本的情况下编辑
+Edits can't be saved on this machine	无法在此机器上保存编辑
+Can't read this file from the machine	无法从机器读取此文件
+File changed on the machine	文件已在机器上更改
+Draft text unavailable	草稿文本不可用
+Could not save file	无法保存文件
+File saved to machine	文件已保存到机器
+Machine unavailable	机器不可用
+Copy your changes to Drive or reconnect before saving	保存前将更改复制到 Drive 或重新连接
+Could not read the draft	无法读取草稿
+File changed, your edits are kept in this tab	文件已更改，你的编辑保留在此标签页中
+Machine unavailable, your changes are kept in this tab	机器不可用，你的更改保留在此标签页中
+Machine unavailable, showing the last read	机器不可用，显示上次读取的内容
+Can't copy without changing the text	无法在不更改文本的情况下复制
+Copy to Drive needs a complete read of this file	复制到 Drive 需要完整读取此文件
+Connect the machine or wake it to read the file first	先连接机器或唤醒它以读取文件
+Copied to My Drive	已复制到我的 Drive
+Save a copy to My Drive without changing the machine file	将副本保存到我的 Drive，不更改机器上的文件
+Path in My Drive	我的 Drive 中的路径
+This path already exists	此路径已存在
+This file is gone	此文件已不存在
+It was on a machine that no longer exists and was never pushed or saved to Drive	它所在的机器已不存在，且从未推送或保存到 Drive
+That machine isn't running	那台机器未运行
+Not on this machine	不在此机器上
+This machine no longer has it	此机器已不再拥有它
+Couldn't find the machine that holds this file	找不到持有此文件的机器
+This file is on another machine	此文件在另一台机器上
+This file opens once the machine that holds it is awake	持有此文件的机器唤醒后即可打开
+File is on the thread's device	文件在线程的设备上
+Open this thread in the Capy desktop app on that device to read it	在该设备上的 Capy 桌面应用中打开此线程以读取
+File is outside this thread's folder	文件在此线程的文件夹之外
+It was deleted or moved on that device	它在该设备上被删除或移动
+Capy changed this file since you loaded it	自你加载后 Capy 更改了此文件
+Files unavailable	文件不可用
+The workspace is taking too long to answer	工作区响应时间过长
+No checkout in this thread	此线程没有检出
+Open on GitHub	在 GitHub 上打开
+Or try	或尝试
+File unavailable	文件不可用
+The agent's last copy of this file could not be read	无法读取代理对此文件的最后副本
+Machine was rebuilt	机器已重建
+Current file on the rebuilt machine	重建机器上的当前文件
+Current file on the new machine	新机器上的当前文件
+Show agent's copy	显示代理的副本
+Show current file	显示当前文件
+File is not in this capture	文件不在此捕获中
+Not in Capy Drive yet, reading it from the machine	尚未在 Capy Drive 中，正在从机器读取
+Capy Drive can't be read, reading it from the machine	无法读取 Capy Drive，正在从机器读取
+Not on the machine either	机器上也没有
+Capy Drive hasn't captured it and the machine doesn't have it	Capy Drive 尚未捕获，机器上也没有
+File not found	未找到文件
+Checking its history	正在检查其历史
+Its removal has aged out of this drive's history	其移除记录已超出此驱动器的历史范围
+File renamed	文件已重命名
+View Linear issues you can access, read-only for your account	查看你可以访问的 Linear 问题，对你的账户只读
+Personal Linear read access	个人 Linear 读取访问
+Edit issue priority in enabled teams using your Linear account	使用你的 Linear 账户在已启用的团队中编辑问题优先级
+Permission expired	权限已过期
+Personal Linear priority edits	个人 Linear 优先级编辑
+Allow Linear priority edits	允许 Linear 优先级编辑
+Review what Linear allows before you connect	连接前查看 Linear 允许的权限
+Linear permissions	Linear 权限
+Create and edit issues	创建和编辑问题
+Linear has no priority-only permission, so connecting asks for full read access (issues, comments, and metadata visible to your account) and issue-editing access on a separate personal connection	Linear 没有仅优先级权限，因此连接会请求完整读取权限（你的账户可见的问题、评论和元数据）以及在单独个人连接上的问题编辑权限
+Linear's permission is broader than priority and covers creating or updating issues, attachments, subscribing or unsubscribing, and uploading files or images	Linear 的权限范围比优先级更广，涵盖创建或更新问题、附件、订阅或取消订阅以及上传文件或图片
+Capy only changes priority on existing issues where an admin enabled edits for that project and Linear team	Capy 仅在管理员为该项目和 Linear 团队启用编辑的现有问题上更改优先级
+Permission lasts 90 days and disconnects separately from read access, though disconnecting the workspace or unlinking your account removes both	权限持续 90 天，并与读取访问分开断开，不过断开工作区或取消关联账户会同时移除两者
+Continue to Linear	继续前往 Linear
+Limit reached	已达到限制
+Cleaning up	正在清理
+Show a Linear team's open issues in a project and choose where priority edits are allowed, without changing where Linear sessions start	在项目中显示 Linear 团队的未关闭问题，并选择允许编辑优先级的位置，而不更改 Linear 会话的启动位置
+Unknown project	未知项目
+Restricted Linear team	受限的 Linear 团队
+Connect personal read access	连接个人读取访问
+Connect personal Linear read access above to choose teams	先连接上方的个人 Linear 读取访问以选择团队
+Reconnect personal read access	重新连接个人读取访问
+Reconnect personal Linear read access above to manage teams	先重新连接上方的个人 Linear 读取访问以管理团队
+Could not load Linear teams	无法加载 Linear 团队
+Add team	添加团队
+No shared Linear teams found between your account and Capy	你的账户与 Capy 之间没有找到共享的 Linear 团队
+Import open issues from a Linear team into a project	将 Linear 团队的未关闭问题导入项目
+Choose a team	选择团队
+Admin access required	需要管理员权限
+Only organization admins can manage Linear issue sync	只有组织管理员可以管理 Linear 问题同步
+Admin only	仅管理员
+Linear connected	Linear 已连接
+Linear connection canceled	Linear 连接已取消
+Could not connect Linear read access	无法连接 Linear 读取访问
+Could not connect Linear priority edits	无法连接 Linear 优先级编辑
+Delegate an issue to Capy from Linear and it works the issue, reporting back in the agent session	从 Linear 将问题委托给 Capy，它会处理该问题并在代理会话中回报
+Mention Capy on an issue to receive a secure account-link prompt	在问题上提及 Capy 以接收安全的账户关联提示
+Could not disconnect Linear read access	无法断开 Linear 读取访问
+Linear priority edits disconnected	Linear 优先级编辑已断开
+Could not disconnect Linear priority edits	无法断开 Linear 优先级编辑
+Linear workspace	Linear 工作区
+Workspace actions	工作区操作
+Disconnect workspace	断开工作区
+Where sessions land and which model they start on	会话落在哪里以及使用哪个模型启动
+Follows your web default unless you change it	除非你更改，否则遵循你的 Web 默认值
+Used when the issue's team has no route	当问题的团队没有路由时使用
+Team route	团队路由
+Priority edits enabled	优先级编辑已启用
+Priority edits disabled	优先级编辑已禁用
+Could not update priority edits	无法更新优先级编辑
+Import queued	导入已排队
+Could not disable issue sync	无法禁用问题同步
+Could not enable issue sync	无法启用问题同步
+Could not disconnect Linear	无法断开 Linear
+Linear read access disconnected	Linear 读取访问已断开
+Could not unlink the Linear account	无法取消关联 Linear 账户
+Could not update Linear settings	无法更新 Linear 设置
+Linear settings saved	Linear 设置已保存
+Add team route	添加团队路由
+Teams could not be read from Linear, paste the team's UUID or reconnect the workspace	无法从 Linear 读取团队，请粘贴团队的 UUID 或重新连接工作区
+Route one Linear team's sessions to a project	将一个 Linear 团队的会话路由到项目
+A team id is a UUID, not the key shown in Linear	团队 ID 是 UUID，不是 Linear 中显示的键
+Choose the Linear team first	先选择 Linear 团队
+Where this project lives on your devices	此项目在你的设备上的位置
+A build is running	构建正在运行
+Turn on Bake snapshots to build	开启“烘焙快照”以构建
+Build now	立即构建
+Bake snapshots	烘焙快照
+After Setup, so new machines restore instead of rebuilding	在设置之后，新机器会恢复而不是重新构建
+Snapshots enabled	快照已启用
+Each smaller disk tier bakes its own snapshot on the next scheduled build	每个较小的磁盘层级会在下次计划构建时烘焙自己的快照
+Machine sizes	机器大小
+Scheduled builds paused	计划构建已暂停
+Show all	显示全部
+Build history	构建历史
+Upgrade connector	升级连接器
+No current snapshot	没有当前快照
+Loading builds	正在加载构建
+Reading the organization's projects	正在读取组织的项目
+Organization is unavailable	组织不可用
+Logo saved	标志已保存
+No servers yet	还没有服务器
+Not configured	未配置
+Setup file not applied	设置文件未应用
+Move to lazy	移至延迟
+Move to primary	移至主要
+In snapshot	在快照中
+Change project icon	更改项目图标
+Name saved	名称已保存
+Project actions	项目操作
+Delete project	删除项目
+, name and icon follow the repositories	，名称和图标跟随仓库
+For new machines and snapshot bakes	用于新机器和快照烘焙
+Skills and instructions every thread in this project sees	此项目中每个线程都能看到的技能和指令
+Add repositories	添加仓库
+Listed to Capy and cloned only when a thread needs one	向 Capy 列出，仅在线程需要时克隆
+Adjust project logo	调整项目标志
+New threads stop cloning it; add it back any time	新线程停止克隆它；可随时重新添加
+Could not rename the project	无法重命名项目
+Could not update the icon	无法更新图标
+Icon removed	图标已移除
+Icon saved	图标已保存
+Base branch saved	基础分支已保存
+Could not delete the project	无法删除项目
+Could not restore the project	无法恢复项目
+Could not remove the logo	无法移除标志
+Logo removed	标志已移除
+Could not upload this logo	无法上传此标志
+Where new threads in this project start unless a thread picks another machine	此项目中的新线程启动位置，除非线程选择其他机器
+Could not update project placement default	无法更新项目放置默认值
+Updated project placement default	项目放置默认值已更新
+Snapshot status loading	正在加载快照状态
+Snapshot status unavailable	快照状态不可用
+Snapshot available	快照可用
+Snapshot rebuild needed	需要重建快照
+Snapshots disabled	快照已禁用
+Machine size saved	机器大小已保存
+Could not save the machine size	无法保存机器大小
+Could not update the code	无法更新代码
+Thread code saved	线程代码已保存
+Could not update snapshots	无法更新快照
+Could not update the snapshot machine sizes	无法更新快照机器大小
+Could not update the snapshot repositories	无法更新快照仓库
+Build started	构建已开始
+Could not start the build	无法启动构建
+Couldn't connect to the terminal	无法连接到终端
+Session cap reached, close one first	已达到会话上限，请先关闭一个
+WHEP offer with X-Request-ID failed; retrying without it	带 X-Request-ID 的 WHEP 提议失败；正在不带它重试
+WHEP release failed	WHEP 释放失败
+Mobile device session	移动设备会话
+Android phone	Android 手机
+Shut down	关闭
+Waiting for a phone	正在等待手机
+Waking phone	正在唤醒手机
+Starting phone	正在启动手机
+less than 1 min left	剩余不到 1 分钟
+1-hour limit reached	已达到 1 小时限制
+Phone added to this thread ·	手机已添加到此线程 ·
+the Captain and its crew	Captain 及其团队
+Delete for everyone	为所有人删除
+Waiting for the answer of the drive's user on	正在等待驱动器用户在以下位置回答
+A newer version of these files from the drive, and the changes that come with it, cannot reach	来自驱动器的这些文件的新版本及其附带更改无法到达
+until this is answered.	直到此问题得到回答。
+(top level)	（顶层）
+The deleted files changed, look at the list again before you answer	已删除的文件发生了变化，回答前请再次查看列表
+Sending changes	正在发送更改
+Waiting for this device	正在等待此设备
+Sync failed, retrying	同步失败，正在重试
+Checking for changes less often	正在降低检查更改的频率
+Getting newer files	正在获取较新的文件
+Many files deleted, needs an answer	许多文件被删除，需要回答
+Access to the drive lost	驱动器访问权限丢失
+Update Capy to sync a linked ~/.capy	更新 Capy 以同步链接的 ~/.capy
+A file is over the size limit	有文件超过大小限制
+Too many files	文件过多
+A file could not be read	有文件无法读取
+Organization storage full	组织存储已满
+File list too large	文件列表过大
+Holds files Capy did not put there	包含 Capy 未放入的文件
+Another drive is in this folder	此文件夹中有另一个驱动器
+Folder not found	未找到文件夹
+Not synced yet	尚未同步
+In sync	已同步
+Behind the drive	落后于驱动器
+Not syncing	未同步
+Device workspace	设备工作区
+Could not restore the worktree	无法恢复工作树
+Worktree restored	工作树已恢复
+Provisioning machine	正在配置机器
+Restoring snapshot	正在恢复快照
+Connecting to machine	正在连接机器
+Preparing environment	正在准备环境
+Cloning repositories	正在克隆仓库
+Not enough credits	额度不足
+Add credits to buy machine time	添加额度以购买机器时间
+Daily allowance used	每日额度已用完
+At the 30 minute cap	已达到 30 分钟上限
+A machine holds at most 30 prepaid minutes ahead	一台机器最多预存 30 分钟
+Machine awake	机器已唤醒
+Machine waking	机器正在唤醒
+The machine could not wake	机器无法唤醒
+Keeping the machine awake	正在保持机器唤醒
+The machine could not be kept awake	无法保持机器唤醒
+Keep awake cancelled	保持唤醒已取消
+Keep awake could not be cancelled	无法取消保持唤醒
+Setup is running again	设置正在重新运行
+Setup could not run again	设置无法重新运行
+Loading service user	正在加载服务用户
+Service user unavailable	服务用户不可用
+Loading service-user details	正在加载服务用户详情
+This service user may be unavailable in the selected organization	此服务用户在所选组织中可能不可用
+Spend cap must be a positive dollar amount	支出上限必须是正数金额
+Monthly spend cap saved	每月支出上限已保存
+change service-user role	更改服务用户角色
+change allowed projects	更改允许的项目
+Could not change project access	无法更改项目访问权限
+change external subscriptions	更改外部订阅
+Subscriptions disconnected	订阅已断开
+Subscriptions connected	订阅已连接
+change default model	更改默认模型
+Default model changed	默认模型已更改
+Only organization admins can change admin service users	只有组织管理员可以更改管理员服务用户
+No projects	没有项目
+save service-user icon	保存服务用户图标
+remove service-user icon	移除服务用户图标
+Change service user icon	更改服务用户图标
+save service-user name	保存服务用户名称
+save service-user description	保存服务用户描述
+Can read allowed resources	可以读取允许的资源
+Can read and mutate ordinary project and thread resources	可以读取和修改普通项目和线程资源
+Can use organization-admin API operations	可以使用组织管理员 API 操作
+Active keys can authenticate as this service user	活跃密钥可以以此服务用户身份进行身份验证
+Every key is blocked until this service user is restored	在此服务用户恢复之前，所有密钥都会被阻止
+restore service user	恢复服务用户
+Loading organization projects	正在加载组织项目
+Project data unavailable	项目数据不可用
+No projects available	没有可用项目
+Not set, so its API keys use the organization default	未设置，因此其 API 密钥使用组织默认值
+Used when its API keys start a thread without a model	当其 API 密钥在没有模型的情况下启动线程时使用
+Use your connected subscriptions for this service user	为此服务用户使用你连接的订阅
+Use my subscriptions	使用我的订阅
+External subscriptions	外部订阅
+Model access	模型访问
+Blank means uncapped; blocks new billable work at the current-month limit	留空表示无上限；在当前月达到限制时阻止新的计费工作
+Monthly spend cap in dollars	每月支出上限（美元）
+API access	API 访问
+See its keys on API	在 API 中查看其密钥
+API keys unavailable	API 密钥不可用
+disable service user	禁用服务用户
+Every API key for this service user stops authenticating until it is restored	此服务用户的每个 API 密钥都会停止身份验证，直到恢复
+Disconnect external subscriptions?	断开外部订阅？
+Future model requests from this service user stop using the connected subscriptions	此服务用户未来的模型请求将停止使用已连接的订阅
+Could not disable service user	无法禁用服务用户
+Service user disabled	服务用户已禁用
+Its creator isn't a member of every private project	其创建者不是每个私有项目的成员
+Could not restore service user	无法恢复服务用户
+Service user restored	服务用户已恢复
+Could not change external subscriptions	无法更改外部订阅
+Project access changed	项目访问权限已更改
+an unsupported service	不受支持的服务
+Hidden value	隐藏值
+Project variable	项目变量
+Machine variable	机器变量
+Env file	环境文件
+For everyone	供所有人使用
+On for every member, set up once for the organization	对所有成员开启，为组织设置一次
+Connect your own account	连接你自己的账户
+Added for everyone, each member connects their own account	为所有人添加，每位成员连接自己的账户
+Added by you	由你添加
+Only you see and use these	只有你能看到并使用
+Connect your account	连接你的账户
+Add argument	添加参数
+Passed to the process as environment variables when it launches; values are sealed on save	启动时作为环境变量传递给进程；保存时值会被密封
+Sent as request headers on every call to the endpoint; values are sealed on save	每次调用端点时作为请求头发送；保存时值会被密封
+Connecting to the server	正在连接服务器
+Negotiating the protocol	正在协商协议
+Listing tools	正在列出工具
+Checking the server	正在检查服务器
+Server found, sign-in required	已找到服务器，需要登录
+Server found, a header credential is required	已找到服务器，需要请求头凭据
+Server found	已找到服务器
+After sign-in	登录后
+Capy talks to a process it launches over stdin and stdout	Capy 通过 stdin 和 stdout 与它启动的进程通信
+Capy speaks MCP over HTTP to a listening server	Capy 通过 HTTP 与监听中的服务器进行 MCP 通信
+Could not check the server	无法检查服务器
+Runs on each thread's machine; checked when a thread starts it	在每个线程的机器上运行；线程启动它时检查
+A loopback server is launched by a command: pick STDIO and put this url under Also listens on	回环服务器由命令启动：选择 STDIO 并将此 URL 放在“同时监听”下
+Use https	使用 https
+Stored request header	已保存的请求头
+Stored header	已保存的请求头
+Could not read the value	无法读取值
+A token Capy sends as a header on every request	Capy 在每次请求时作为请求头发送的令牌
+No sign-in	无需登录
+The server accepts requests without credentials	服务器接受无凭据的请求
+Nothing works without sign-in; members sign in through the server's own login	没有登录就无法工作；成员通过服务器自己的登录方式登录
+The check got a sign-in challenge, so this will likely fail without sign-in	检查收到登录挑战，因此不登录很可能会失败
+The check was refused without a credential, so this will likely fail without a key	检查在没有凭据的情况下被拒绝，因此没有密钥很可能会失败
+The check succeeded without credentials	检查在无凭据的情况下成功
+Use the tools that work without an account now; a call that needs sign-in raises a connect card in the thread	现在使用无需账户即可工作的工具；需要登录的调用会在线程中显示连接卡片
+Only organization admins can set or rotate organization API keys	只有组织管理员可以设置或轮换组织 API 密钥
+Stored write-only, entering rows replaces existing headers	只写存储，输入行会替换现有请求头
+Capy's published identity when the server supports it, else it registers itself	服务器支持时使用 Capy 的公开身份，否则自行注册
+Capy's published identity	Capy 的公开身份
+Nothing to set up; the server reads Capy's client metadata document	无需设置；服务器读取 Capy 的客户端元数据文档
+Register automatically	自动注册
+Capy registers a client with the server when a member connects	成员连接时 Capy 向服务器注册客户端
+Your own client	你自己的客户端
+A client id you registered with the server yourself	你自行向服务器注册的客户端 ID
+Optional pre-registered client	可选的预注册客户端
+Removed on save	保存时移除
+Reveal stored secret	显示已保存的密钥
+Hide stored secret	隐藏已保存的密钥
+Clear stored secret	清除已保存的密钥
