@@ -1,0 +1,155 @@
+# English	Chinese (Simplified)
+Can you rerun the suite?	你能重新运行测试套件吗？
+can you look at the deploy	你能看看部署吗
+Sending this one now	正在发送此条
+This one never landed	此条从未送达
+Investigate the flaky retry test on develop and report the root cause	调查 develop 上不稳定的重试测试并报告根本原因
+Your limit	你的上限
+current refill	当前补充
+Budget in dollars	预算（美元）
+Change any limit in	更改任意上限于
+Checking current spend	正在检查当前支出
+You approved	你已批准
+Open diagram	打开图表
+Suite is green, PR is up	测试套件通过，PR 已提交
+Dropped events, before and after	丢弃事件，前后对比
+Window boundary trace	窗口边界跟踪
+Reconnect overlap	重连重叠
+Position must be a non-negative integer.	位置必须是非负整数。
+Comment on this element	评论此元素
+Frozen preview	已冻结预览
+Annotation stage	注释舞台
+in 1 Slack channel	在 1 个 Slack 频道中
+when a Slack channel is created	当创建 Slack 频道时
+on each matching webhook without AI triage	在每个匹配的 Webhook 上，无需 AI 分诊
+on a Sentry issue	在 Sentry 问题上
+Could not list worktrees	无法列出工作树
+No worktrees yet	尚无工作树
+Search worktrees	搜索工作树
+Changes unknown	更改未知
+Clerk session token unavailable	Clerk 会话令牌不可用
+Head back to setup and try again	返回设置并重试
+Return to setup	返回设置
+Completing your GitHub connection	正在完成你的 GitHub 连接
+Ordered Setup edits applied atomically to the named version.	有序设置编辑以原子方式应用于指定版本。
+Read the story	阅读故事
+on capy.ai, opens in a new tab	在 capy.ai 上，在新标签页打开
+What Capy does	Capy 能做什么
+Turnstile loaded without its api	Turnstile 加载时缺少其 API
+The security check script failed to load	安全检查脚本加载失败
+The security check is not configured	未配置安全检查
+Security check expired, try again	安全检查已过期，请重试
+Upload storage timed out	上传存储超时
+Could not open upload storage	无法打开上传存储
+Upload storage is blocked	上传存储被阻止
+Upload storage failed	上传存储失败
+Completing the shared account connection	正在完成共享账户连接
+Return to the command center and try connecting again	返回命令中心并再次尝试连接
+Return to X command center	返回 X 命令中心
+No Plot to render, please provide a plot with some data	没有可渲染的 Plot，请提供带数据的 plot
+New comment	新评论
+Insert into message	插入到消息
+Tap to pin	点击以固定
+View runs	查看运行
+Automations enabled	自动化已启用
+Automations disabled	自动化已禁用
+No issues for this crew yet	此团队尚无问题
+Nothing in this crew is assigned to you	此团队中没有分配给你的内容
+No issues in this crew mention you	此团队中没有提及你的问题
+Keep typing to try again	继续输入以重试
+Back to commands	返回命令
+Run work on	运行工作于
+Could not save your dock consent	无法保存你的 Dock 授权
+Saved to Downloads	已保存到下载
+Save cancelled	保存已取消
+Save interrupted	保存已中断
+Annotations box	注释框
+a line break or the end of input	换行或输入结束
+Custom Built	自定义构建
+An event needs a time period before it.	事件前需要一个时间段。
+Allow access above to find sessions	允许上述访问以查找会话
+Default branches exceed 32 KB	默认分支超过 32 KB
+Team mappings repeat a linearTeamId	团队映射重复了 linearTeamId
+API is not configured	API 未配置
+Invalid response from Linear	来自 Linear 的无效响应
+Invalid priority edit request	无效的优先级编辑请求
+Built in	内置
+Demote to thread	降级为线程
+Fork created	分支已创建
+Could not fork thread	无法分叉线程
+At the root of this scope	在此范围的根目录
+This path collides with an existing file or folder	此路径与现有文件或文件夹冲突
+Create file	创建文件
+Retry flaky jobs with backoff	使用退避重试不稳定任务
+Backoff has no cap, so the sixth retry waits over 30 minutes	退避没有上限，因此第六次重试要等待超过 30 分钟
+This paste is too large to check for secrets	此粘贴内容过大，无法检查密钥
+The formatted text may contain a secret	格式化文本可能包含密钥
+This paste contains more secret data than Capy can store at once	此粘贴内容包含的密钥数据超过 Capy 一次可存储的量
+Search Slack channels	搜索 Slack 频道
+Loading Slack channels	正在加载 Slack 频道
+No Slack channels found	未找到 Slack 频道
+Thread batch is too large	线程批次过大
+Invalid additional thread lists	无效的附加线程列表
+Invalid thread batch workload	无效的线程批次负载
+Reload to see the latest files	重新加载以查看最新文件
+Could not restore version	无法恢复版本
+Agent swarms for your engineering team	为你的工程团队提供的代理集群
+New to Capy?	初次使用 Capy？
+Create an account	创建账户
+Close pull panel	关闭拉取面板
+Pull request not shown here	拉取请求未在此显示
+a title or the end of input	标题或输入结束
+Could not save your color theme	无法保存你的颜色主题
+Not signed in	未登录
+The command was cancelled because you switched organizations	命令已取消，因为你切换了组织
+The command was cancelled because you switched threads	命令已取消，因为你切换了线程
+Not in this version	不在此版本中
+This file changed since you started editing	自你开始编辑以来此文件已更改
+File search results	文件搜索结果
+A sha256 is 64 lowercase hex characters	sha256 是 64 个小写十六进制字符
+A file batch carries between 1 and 64 files	文件批次包含 1 到 64 个文件
+An error was thrown.	抛出了错误。
+Reveal value	显示值
+Hide value	隐藏值
+Completing the server connection	正在完成服务器连接
+a field, a title, or a line break	字段、标题或换行
+Expected IDs of 1 to 320 characters	需要 1 到 320 个字符的 ID
+Expected at most 500 object IDs	最多需要 500 个对象 ID
+It may have been pruned from the build history	它可能已从构建历史中清除
+build ID	构建 ID
+Could not finish signing in	无法完成登录
+Signing you in	正在为你登录
+Could not ask for access	无法请求访问权限
+Ask for access	请求访问权限
+a section, a title, or a line break	章节、标题或换行
+WebCodecs AudioDecoder is not available in this worker	此 worker 中无法使用 WebCodecs AudioDecoder
+Artifact paths repeat	产物路径重复
+A cost day must be a real UTC calendar date as YYYY-MM-DD	成本日期必须是 YYYY-MM-DD 格式的真实 UTC 日历日期
+WebCodecs is not available in this worker	此 worker 中无法使用 WebCodecs
+claude setup-token	claude setup-token
+Could not save diff layout	无法保存差异布局
+Could not save line wrapping	无法保存自动换行
+The app beneath the cover	封面下的应用
+Drive index requires a StoreProvider	Drive 索引需要 StoreProvider
+Manage all email	管理所有邮件
+Filter suggestions	过滤建议
+a frame, an entity, a data block, a note, or a specification	帧、实体、数据块、注释或规范
+Back to issues	返回问题
+Completing your workspace connection	正在完成你的工作区连接
+Connecting your Linear read access	正在连接你的 Linear 读取访问
+Connecting your Linear priority edits	正在连接你的 Linear 优先级编辑
+Local command	本地命令
+Not started	未开始
+Connecting to desktop	正在连接到桌面
+Completing your Paper connection	正在完成你的 Paper 连接
+Admins only	仅管理员
+Could not update Captain	无法更新 Captain
+Upload image	上传图片
+Invalid email address	无效的邮箱地址
+Credits applied to your organization	额度已应用到你的组织
+Hide guide	隐藏指南
+Could not save the sidebar	无法保存侧边栏
+A skill with this name already exists	已存在同名技能
+Could not load plugin	无法加载插件
+Editing in another tab	正在另一个标签页中编辑
+Older version	旧版本

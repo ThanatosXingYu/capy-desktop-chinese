@@ -4,7 +4,7 @@
 
 - 适配版本：Capy Desktop **0.13.3**（Electron 45.3.3 / Chromium 156）
 - 补丁版本：v1.0.1
-- 词条规模：渲染进程 9406 条词条 + 247 条动态规则；主进程 203 条词条 + 40 条规则
+- 词条规模：渲染进程 9560 条词条 + 247 条动态规则；主进程 203 条词条 + 40 条规则
 - 安装方式：解压后双击 `install.bat`（PowerShell 实现，**无需 Node、无需下载 exe**）
 - 还原方式：双击 `restore.bat`
 
@@ -113,7 +113,7 @@ capy-desktop-chinese/
    ├─ lib/patch.mjs       # 补丁核心逻辑
    └─ dictionary/         # 词典与规则
       ├─ source.tsv        # 核心词条（英文<TAB>中文）
-      ├─ batch-02..23.tsv  # 分批词条
+      ├─ batch-02..24.tsv  # 分批词条
       ├─ rules.json        # 渲染进程动态规则
       ├─ main.json         # 主进程词条
       └─ main-rules.json   # 主进程动态规则
