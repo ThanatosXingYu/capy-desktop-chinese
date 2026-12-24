@@ -1,0 +1,688 @@
+# English	Chinese (Simplified)
+M cursor.ts	M cursor.ts
+Nested work group parked on a wait keeps the wait as its header	停在等待中的嵌套工作组将等待保留为其标题
+Waiting for the bare-metal proof run	正在等待裸机验证运行
+Nested work group has no header, only the turn line says Worked	嵌套工作组没有标题，只有轮次行显示“已工作”
+Creating scratch dir, writing and running Fibonacci script	正在创建临时目录，编写并运行斐波那契脚本
+Live group, tail window with shimmer on the newest row	实时组，尾部窗口在最新行上闪烁
+The board port is blocked on the new pane contract. Can you share the ratified shape?	看板移植被新的面板契约阻塞。你能分享已批准的形态吗？
+Ping when the release branch is cut.	发布分支切出时通知我。
+Maya Chen	Maya Chen
+Transfers name the machine the files came from and went to	传输会指明文件来自和去往的机器
+Repeated status reads collapse into one row with a count	重复的状态读取折叠为一行并带计数
+Repeated status reads inside an open program	打开的程序内重复的状态读取
+Work group with folded batches, expanded	带折叠批次的工作组，已展开
+Reproduce the dropped events after reconnect	复现重连后丢弃的事件
+Fix the window read so reconnects replay the gap	修复窗口读取，使重连能重放缺口
+Open a PR and get the suite green	提交 PR 并让测试套件通过
+Backfill the staging metrics dashboard	回填预发布指标仪表板
+Reading the log and the window read before I touch anything.	在动手之前先阅读日志和窗口读取。
+read files and inspect attached images	读取文件并检查附加图片
+Waiting for the event store suite	正在等待事件存储测试套件
+Diagram of the events window before and after the reconnect fix	重连修复前后事件窗口的图表
+Presented 3 questions to the user.	向用户展示了 3 个问题。
+Counting ledger rows across the gap	统计缺口中的账本行
+Replaying the dropped-event rollup over the gap	在缺口上重放丢弃事件汇总
+Comparing panel totals against the ledger	将面板总计与账本比较
+The reconnect test is flaky again. Can you find out why and get a fix up?	重连测试又不稳定了。你能找出原因并提交修复吗？
+Running the suite to reproduce it first.	先运行测试套件复现。
+Checking the branch before I run the suite.	运行测试套件前先检查分支。
+My machine is back. Re-running the suite from where it stopped.	我的机器恢复了。从停止处重新运行测试套件。
+Here is the image check page with its pictures.	这是带图片的图片检查页面。
+Generate the reconnect bench cases as a fixture and point the suite at them.	将重连基准用例生成为夹具，并让测试套件指向它们。
+Receiving run 13c machine-server restart diagnostics	接收运行 13c 机器服务器重启诊断
+Report the plan and park on the watch.	报告计划并停在监视上。
+Engine side of the drive lazy front	Drive 延迟前端的引擎侧
+A request arrived on the webhook for Receiving run 13c machine-server restart diagnostics.	Webhook 收到请求：接收运行 13c 机器服务器重启诊断。
+Maya Chen commented on CAP-212.	Maya Chen 评论了 CAP-212。
+The hang is the stop, not the start.	卡住的是停止，而不是启动。
+Tracing the 6 died sandboxes across all hosts.	正在追踪所有主机上 6 个已死亡的沙箱。
+Tracing the 6 died sandboxes across all hosts	追踪所有主机上 6 个已死亡的沙箱
+Checking what changed in the ops scripts.	正在检查运维脚本中的更改。
+Steering FRO-3 and retitling its issue.	正在引导 FRO-3 并重命名其问题。
+vite v7.2.1 building for production...	vite v7.2.1 正在为生产构建...
+ELIFECYCLE  Command failed with exit code 1.	ELIFECYCLE  命令失败，退出码 1。
+Replaying 2 migrations against a copy of the local database	正在对本地数据库副本重放 2 个迁移
+Run the full checks before the release cut and tell me what fails	在发布切出前运行完整检查并告诉我什么失败了
+Starting the core suite in the background.	正在后台启动核心测试套件。
+Building the desktop app alongside it.	同时构建桌面应用。
+Seeding the local database for the e2e run.	正在为端到端运行填充本地数据库。
+Starting the browser suite with a ten minute cap.	正在启动浏览器测试套件，限时十分钟。
+The seed is redundant now that the e2e suite seeds its own org. Cancelling it.	端到端套件会自行填充其组织，因此填充已多余。正在取消。
+Command exited with code 1 in 47.9s.	命令在 47.9 秒后以退出码 1 结束。
+Command exited with code 0 in 84.2s.	命令在 84.2 秒后以退出码 0 结束。
+Replaying the migrations against a copy before the release.	发布前对副本重放迁移。
+Profiling the bundle while the dry run finishes.	演练完成时分析包。
+Command exited with code 0 in 374.4s.	命令在 374.4 秒后以退出码 0 结束。
+vite v7.2.1 building client environment for production...	vite v7.2.1 正在为生产构建客户端环境...
+Building the seat pricing calculator.	正在构建席位定价计算器。
+Show me how savings compound, our latency by region, and what seat pricing looks like	向我展示节省如何复利、我们各地区的延迟以及席位定价是什么样
+Guest balloon race in snapshot restore	快照恢复中的客户机气球竞态
+vsock auth bypass on resumed sandboxes	恢复的沙箱上的 vsock 认证绕过
+Path traversal in template upload	模板上传中的路径遍历
+Hugepage accounting underflow on pause	暂停时大页计数下溢
+That was a provider connection error. Continue where you left off.	那是提供商连接错误。从上次中断处继续。
+git push origin ios-group-look	git push origin ios-group-look
+Is the template on the new kernel yet?	模板已经用上新内核了吗？
+Trace the cold start on a fresh machine and give me numbers	追踪全新机器上的冷启动并给我数字
+Template pull is 41 s of the 58 s cold start. Measuring the snapshot restore next.	模板拉取占 58 秒冷启动中的 41 秒。接下来测量快照恢复。
+Snapshot restore is 9 s. The rest is DNS on first boot. Full numbers are in the report.	快照恢复为 9 秒。其余是首次启动时的 DNS。完整数字在报告中。
+Where does the scheduler retry today?	调度器目前在哪里重试？
+Only in the worker loop, with a fixed 5 s wait and no jitter.	仅在 worker 循环中，固定等待 5 秒且无抖动。
+Port the retry backoff to the scheduler and keep the jitter bounds	将重试退避移植到调度器并保留抖动边界
+The backoff now lives in the scheduler with the same jitter bounds.	退避现在位于调度器中，抖动边界相同。
+Did the ledger migration land on the billing branch?	账本迁移已落到账单分支了吗？
+Run the full suite on the billing branch	在账单分支上运行完整测试套件
+Out of Capy credits. Add credits to continue.	Capy 额度不足。添加额度以继续。
+What does the group header look like on web today?	Web 上现在的群组标题是什么样？
+Does the meta line truncate or wrap?	元信息行是截断还是换行？
+Next I am opening the PR with before and after frames for each size.	接下来我会提交 PR，包含每种尺寸的前后帧。
+Release trains, hotfixes, and the changelog	发布列车、热修复和更新日志
+Customer escalations and enterprise support	客户升级和企业支持
+Slack support queue, refunds, and onboarding calls	Slack 支持队列、退款和引导电话
+Public docs at docs.capy.ai and the API reference	docs.capy.ai 上的公共文档和 API 参考
+Security hunts across the sandbox and proxy surfaces	跨沙箱和代理表面的安全狩猎
+Block Party, the browser party game	Block Party，浏览器派对游戏
+The person is reviewing the token changes and has an unanswered access request	此人正在评审 token 更改，且有一个未回答的访问请求
+Toast stacking regression on mixed heights	混合高度下的 Toast 堆叠回归
+Waiting for the desktop build to publish	正在等待桌面构建发布
+Two merge words outstanding, both listed in NOTES.md.	有两个合并许可尚未给出，均列在 NOTES.md 中。
+Ready to merge hides pulls with red checks	“可合并”会隐藏检查为红色的拉取请求
+Notes updated. Nothing to report until a PR moves.	笔记已更新。在 PR 有进展之前无可报告。
+sweep is done, the toasts stack right on staging	巡检完成，预发布环境上的 Toast 堆叠正确
+Sweep the crew every weekday morning and report here.	每个工作日早上巡检团队并在此报告。
+Created automation Morning standup digest	已创建自动化“早间站会摘要”
+Read every crew thread and report PRs and blockers here.	阅读每个团队线程并在此报告 PR 和阻塞项。
+Which layer index size did you measure the 9s against?	你是针对哪个层索引大小测得 9 秒的？
+Never merge without a word. Report PRs and blockers, nothing else.	没有许可绝不合并。只报告 PR 和阻塞项，其他不报。
+Where are cold starts and the exporter	冷启动和导出器在哪里
+marine captain scope	marine captain 范围
+I should start with an opener message, then locate the video in drive.	我应该先发一条开场消息，然后在 Drive 中定位视频。
+Locating the flash recording in drive	正在 Drive 中定位闪存录像
+Nothing new for the person this round	本轮没有新事项需要此人处理
+Add the staging Slack signing secret	添加预发布 Slack 签名密钥
+The webhook replay test signs its requests with it	Webhook 重放测试用它签名请求
+Checks are green and review is clean. It fixes the retry backoff	检查通过且评审干净。它修复了重试退避
+Keeps it open until you say merge	保持打开直到你说合并
+Fix the retry backoff in the webhook sender and ship it	修复 Webhook 发送器中的重试退避并发布
+Checking report R-42 in the browser	正在浏览器中检查报告 R-42
+why do turns flake after a CI wake? show me the path and the latency by model	为什么 CI 唤醒后轮次会不稳定？展示路径和各模型延迟
+send me the settings captures and the walkthrough	把设置截图和导览发给我
+Decide on the tooltip fix for the usage chip in a split pane	决定分屏中用量标签的提示框修复
+The credits fix and the tooltip both ride this release	额度修复和提示框都随此版本发布
+What should the changelog headline say?	更新日志标题应该写什么？
+Which deck should the staging test use?	预发布测试应使用哪个演示文稿？
+Both staging runs need a deck, Akhil owns the ticket	两次预发布运行都需要演示文稿，Akhil 负责该工单
+Anything before I clear the hold?	在我解除暂停之前还有什么吗？
+The hold stops both staging runs until someone clears it	暂停会阻止两次预发布运行，直到有人解除
+Decide on the ring fix in the context meter before the release	发布前决定上下文计量器中的环形修复
+Green and reviewed, one line in the context meter	通过且已评审，上下文计量器中的一行
+The retry runs once and takes about an hour	重试运行一次，约需一小时
+gh pr checks 14036	gh pr checks 14036
+the usage chip tooltip clips when the pane is split, can you get that fixed?	分屏时用量标签提示框会被裁剪，你能修好吗？
+Fix the usage chip tooltip in a split pane	修复分屏中的用量标签提示框
+Ship it, and check the chip again once the credits fix lands	发布它，并在额度修复落地后再次检查标签
+Which window should the release take?	发布应占用哪个窗口？
+And a headline for the changelog?	更新日志的标题呢？
+You wrote Tooltips stay inside split panes	你写了“提示框保持在分屏内”
+You wrote whatever the ticket says	你写了“按工单所说”
+You wrote keep the old resolver up for a day after the cutover	你写了“切换后保留旧解析器一天”
+is 14008 safe to take before the credits fix lands?	14008 在额度修复落地前可以安全合并吗？
+The credits retry is ready too. It runs once, so pick the day.	额度重试也准备好了。它只运行一次，请选择日期。
+Checking on the credits fix and the retry backoff in the billing worker	正在检查账单 worker 中的额度修复和重试退避
+can you check why the nightly eval went red?	你能检查为什么夜间评估变红了吗？
+did the review findings on the drive fix get resolved?	Drive 修复的评审发现解决了吗？
+can Akhil take the credits retry?	Akhil 能接手额度重试吗？
+The nightly eval went red on one flaky browser test. I reran it and it passed.	夜间评估因一个不稳定的浏览器测试变红。我重跑后通过了。
+Staging is on the new build. Nothing failed on the way out.	预发布已使用新构建。发布过程中没有失败。
+Both findings are resolved and the review came back clean on the second round.	两个发现都已解决，第二轮评审结果干净。
+The iOS build passed review and waits on the release train.	iOS 构建已通过评审，正在等待发布列车。
+As item 3. says, the cache stays.	如第 3 项所说，缓存保留。
+Block Party screens smooth and playable	Block Party 屏幕流畅可玩
+A full playthrough of each screen, every frame under 16.7 ms	每个屏幕完整通关，每帧低于 16.7 毫秒
+Wave 4 covers two surfaces at once	第 4 波同时覆盖两个表面
+The rule is in CREW.md now and applies to every new crew thread	规则现在在 CREW.md 中，适用于每个新团队线程
+Attempting to open the SSO authorization page in your default browser.	正在尝试在默认浏览器中打开 SSO 授权页面。
+VITE v7.2.1  ready in 812 ms	VITE v7.2.1  812 毫秒内就绪
+Approve the AWS sign-in in your browser	在浏览器中批准 AWS 登录
+Submitting Capy-0.9.4-arm64.dmg to the Apple notary service	正在将 Capy-0.9.4-arm64.dmg 提交到 Apple 公证服务
+Build the Windows installer for 0.9.4 and check it installs clean	为 0.9.4 构建 Windows 安装程序并检查能否干净安装
+The socket drops its listener on reconnect under load, find it and fix it	高负载下重连时套接字会丢失监听器，找到并修复它
+Sign and notarize the 0.9.4 Mac build from my laptop	从我的笔记本电脑签名并公证 0.9.4 Mac 构建
+The settings rows drift by a pixel between sections, line them up	设置行在各部分之间偏移一个像素，请对齐它们
+All five sections now share one row height. The web app is running if you want to look.	五个部分现在共享同一行高。Web 应用正在运行，你可以查看。
+Install 0.9.4 on a clean Windows machine and over 0.9.3 on a second one	在一台干净的 Windows 机器上安装 0.9.4，并在第二台上覆盖 0.9.3
+Ship desktop 0.9.4 on every platform	在所有平台发布桌面 0.9.4
+Sign in to GitHub with your work account, the browser code is on screen	使用你的工作账户登录 GitHub，浏览器代码在屏幕上
+The staging migration asks for the database password before it applies.	预发布迁移在应用前会要求输入数据库密码。
+Type the passphrase for the deploy key	输入部署密钥的密码短语
+Publishing needs an npm session with a one-time code.	发布需要带一次性代码的 npm 会话。
+Open the release pull request for the CLI and publish 0.6.0 to npm	为 CLI 打开发布拉取请求并将 0.6.0 发布到 npm
+The terminal request expired after 1 hour and the command was stopped	终端请求在 1 小时后过期，命令已停止
+Publish the CLI 0.6.0 release and push the tag	发布 CLI 0.6.0 并推送标签
+Signed in as justinsunyt. Pushing the v0.6.0 tag now.	已登录为 justinsunyt。现在推送 v0.6.0 标签。
+Justin Sun	Justin Sun
+Kenji Mori	Kenji Mori
+Noor Haddad	Noor Haddad
+Context ring flickers while typing	输入时上下文环闪烁
+Nami Okafor	Nami Okafor
+Priya Natarajan	Priya Natarajan
+same question for the tooltip, Theo asked	提示框也是同样的问题，Theo 问的
+Alexandra Ivanova	Alexandra Ivanova
+can the usage pill sit under the composer?	用量胶囊能放在输入框下方吗？
+Bartholomew Featherstonehaugh	Bartholomew Featherstonehaugh
+it can, but the pill under it would need to move left by the width of the model chip	可以，但其下方的胶囊需要向左移动模型标签的宽度
+Akhil Gupta	Akhil Gupta
+Does this also stop the flicker when the model switches mid-turn?	这也能阻止轮次中途切换模型时的闪烁吗？
+kicking off the onboarding checklist copy review, three options are in the doc	正在启动引导检查清单文案评审，文档中有三个选项
+Hana Novak	Hana Novak
+option B reads best to me, the verbs are clearer	我觉得选项 B 读起来最好，动词更清晰
+agree B is clearer, but A is shorter and fits the mobile card	同意 B 更清晰，但 A 更短，适合移动端卡片
+trimmed B works for me	精简版 B 我可以接受
+Sofia Alvarez	Sofia Alvarez
+Theo Brandt	Theo Brandt
+the onboarding checklist copy needs a pick by Friday	引导检查清单文案需要在周五前选定
+credits page shows the old plan name	额度页面显示旧套餐名称
+TestFlight build 212 crashes on launch	TestFlight 构建 212 启动时崩溃
+staging deploy is queued behind the migration	预发布部署排在迁移之后
+Every Claude subscription on this thread hit its weekly limit	此线程上的每个 Claude 订阅都达到了每周限制
+the conversation card shows initials for everyone, does it not know who we are	会话卡片对所有人都显示首字母，它不知道我们是谁吗
+the faces are all there in Slack	Slack 里人脸都在
+that tooltip still clips on the right	那个提示框右侧仍被裁剪
+and the lines that only look like a list?	以及那些只是看起来像列表的行？
+and a list that keeps counting under a heading?	以及标题下继续计数的列表？
+and bullets or a quote right after?	以及紧接其后的项目符号或引用？
+Approve GitHub in the browser, then sign in to npm and press Done	在浏览器中批准 GitHub，然后登录 npm 并按完成
+Cancelling the combined sign-in terminal	正在取消组合登录终端
+the footer has no room for faces at that width	该宽度下页脚没有空间放人脸
+The machine is not responding, and Capy keeps trying.	机器没有响应，Capy 会继续尝试。
+cold starts feel slow again, can someone dig in	冷启动又感觉慢了，有人能深入调查吗
+split up the palette skeleton, the digest copy, and the cold start trace	拆分调色板骨架、摘要文案和冷启动跟踪
+run the weekly sweep across everything open	对所有开放事项运行每周巡检
+Answering the tweets thread and Justin now	现在回复推文线程和 Justin
+The changelog draft is up for your read	更新日志草稿已就绪供你阅读
+Settings in both themes after the ring fix, tracked in FAN-17457	环形修复后两种主题下的设置，跟踪于 FAN-17457
+how does the composer look after the ring fix?	环形修复后输入框看起来如何？
+the tab bar clips on the Duo cover screen	标签栏在 Duo 外屏上被裁剪
+tried to send the screen recording too, Slack says it uploaded	也尝试发送屏幕录制，Slack 说已上传
+can you check the usage chip move with Rail first? they own the chips under the composer	你能先和 Rail 确认用量标签移动吗？输入框下方的标签归他们负责
+is the usage chip move still on for today?	用量标签移动今天还按计划进行吗？
+Backfill batch 3 of 6 is through, no errors.	回填第 3/6 批已完成，无错误。
+Will do. Mention me there when something needs me	好的。有需要我处理的事就在那里提及我
+diff one is still cooking, i found some bugs	第一个差异还在处理中，我发现了一些错误
+idk if this is a ui bug, the bullet point rendering just like squishes into paragraph	不知道这是不是 UI 错误，项目符号渲染就像被挤进段落里
+can you also check the same list on the phone layout	你能也检查手机布局上的同一列表吗
+the fold crease shows through the sidebar on the duo	Duo 上折叠折痕透过侧边栏显示出来
+could be the safe area inset, it changed last week	可能是安全区域内边距，上周改过
+only landscape matters for this one	这个只有横屏重要
+Rough v11 of the launch film is up, 56 seconds with the new outro	发布影片粗略 v11 已上线，56 秒，带新片尾
+can a crew thread build the group look on iOS	团队线程能构建 iOS 上的群组外观吗
+Back after the reset. The ring fix is green and waiting on review.	重置后回来了。环形修复已通过，等待评审。
+run the billing suite on the ledger branch	在账本分支上运行账单测试套件
+now port the retry backoff to the scheduler	现在将重试退避移植到调度器
+do it, and tell me when the checks pass	去做，检查通过时告诉我
+keep hunting through the night, tell me in the morning what it found	整夜继续搜寻，早上告诉我发现了什么
+Thread view matrix, light and dark	线程视图矩阵，浅色和深色
+Tighten the gap above the gallery	收紧画廊上方的间距
+pin at 900,420	固定在 900,420
+This badge should use the accent colour	此徽章应使用强调色
+pin at 480,300	固定在 480,300
+The toast should wait until the upload finishes	Toast 应等到上传完成
+The composer pass is done, here are the two states side by side	输入框处理完成，这是两种状态并排展示
+The after state keeps the send button visible while the model menu is open	之后的状态在模型菜单打开时保持发送按钮可见
+Send every image shape as placed and attached galleries.	按放置和附加的画廊发送每种图片形状。
+Tracing upload asset introduction history	正在追踪上传资产引入历史
+Inspecting upload asset commit and PR	正在检查上传资产提交和 PR
+Tracing compatibility failure lifecycle history	正在追踪兼容性失败生命周期历史
+Inspecting PR compatibility review discussion	正在检查 PR 兼容性评审讨论
+Inspecting upload asset PR review rationale	正在检查上传资产 PR 评审理由
+what was that PR for, who made it	那个 PR 是做什么的，谁做的
+Inspecting PR ownership and stated purpose	正在检查 PR 所有权和声明目的
+Designing tool-local compatibility fallback	正在设计工具本地兼容性回退
+Trace dispatch settlement and design a tool-local upload compatibility failure	追踪分派结算并设计工具本地上传兼容性失败
+Implementing retained-VM fallback	正在实现保留 VM 回退
+Add regression coverage and update the retained-VM incident record	添加回归覆盖并更新保留 VM 事件记录
+Install dependencies, format, and run focused checks	安装依赖、格式化并运行重点检查
+Create the PR and run automated review	创建 PR 并运行自动评审
+Checking repository state before edits	编辑前检查仓库状态
+this should be the case for every tool that we add	我们添加的每个工具都应如此
+Designing generic capability fallback	正在设计通用能力回退
+Implementing generic compatibility handling	正在实现通用兼容性处理
+Updating incidents and regression coverage	正在更新事件和回归覆盖
+Add generic regression coverage and update the retained-VM incident record	添加通用回归覆盖并更新保留 VM 事件记录
+Install dependencies, format, and run focused and repository checks	安装依赖、格式化并运行重点和仓库检查
+Checking incident IDs and code history	正在检查事件 ID 和代码历史
+Reviewing generic compatibility fix diff	正在评审通用兼容性修复差异
+Checking dependency and tool availability	正在检查依赖和工具可用性
+Indexing new VM lifecycle incident	正在索引新 VM 生命周期事件
+Installing workspace dependencies before verification	验证前安装工作区依赖
+Running retained VM compatibility tests	正在运行保留 VM 兼容性测试
+Validating incident record and indexes	正在验证事件记录和索引
+Formatting compatibility fix and incident record	正在格式化兼容性修复和事件记录
+Reviewing formatted compatibility changes	正在评审格式化后的兼容性更改
+Revalidating incident indexes and formatting	正在重新验证事件索引和格式
+Formatting final compatibility adjustment	正在格式化最终兼容性调整
+Testing final retained VM behavior	正在测试最终保留 VM 行为
+Type checking backend compatibility changes	正在类型检查后端兼容性更改
+Linting backend compatibility changes	正在 lint 后端兼容性更改
+Checking final incident and patch integrity	正在检查最终事件和补丁完整性
+Inspecting final diff before pull request	提交拉取请求前检查最终差异
+Review is currently running. Check back when it completes.	评审正在运行。完成后请回来查看。
+Formatting review follow-up clarifications	正在格式化评审跟进澄清
+Type checking review follow-up changes	正在类型检查评审跟进更改
+Validating final review follow-up patch	正在验证最终评审跟进补丁
+Capy review passed with 0 findings	Capy 评审通过，0 个发现
+we need to extend this to any other new vm cap in future	我们需要将来将其扩展到任何其他新 VM 能力
+Inventory every VM capability and classify required versus optional fallback behavior	盘点每个 VM 能力并分类必需与可选回退行为
+Implementing typed capability policy	正在实现类型化能力策略
+Centralize capability descriptors and enforce request-extension capability mappings	集中能力描述符并强制执行请求扩展能力映射
+Add compile-time and runtime regression coverage for future capability additions	为未来能力添加添加编译时和运行时回归覆盖
+Format and run focused tests, type checks, incident checks, and repository checks	格式化并运行重点测试、类型检查、事件检查和仓库检查
+Checking expanded fix branch state	正在检查扩展修复分支状态
+Checking shared capability policy types	正在检查共享能力策略类型
+Checking backend capability policy types	正在检查后端能力策略类型
+Checking VM capability policy types	正在检查 VM 能力策略类型
+Building shared policy and checking backend	正在构建共享策略并检查后端
+Testing centralized capability negotiation paths	正在测试集中式能力协商路径
+Testing generic VM capability advertisement	正在测试通用 VM 能力通告
+Checking expanded capability policy diff	正在检查扩展能力策略差异
+Formatting expanded VM capability policy	正在格式化扩展 VM 能力策略
+Reviewing formatted capability policy diff	正在评审格式化后的能力策略差异
+Formatting final capability policy changes	正在格式化最终能力策略更改
+Testing final capability policy integration	正在测试最终能力策略集成
+Testing final VM capability negotiation	正在测试最终 VM 能力协商
+Validating incident and final patch	正在验证事件和最终补丁
+Running full checks for capability policy	正在为能力策略运行完整检查
+Generalize optional VM capability fallbacks	泛化可选 VM 能力回退
+Rebuilding generalized policy on develop	正在 develop 上重建泛化策略
+Implement and verify the generalized optional VM capability policy on a fresh branch	在全新分支上实现并验证泛化可选 VM 能力策略
+Build the required VM snapshot after explicit approval	明确批准后构建所需 VM 快照
+Shipping and reviewing follow-up PR	正在发布并评审跟进的 PR
+Create a fresh follow-up PR and rerun CI and review gates	创建新的跟进 PR 并重新运行 CI 和评审门禁
+Inspecting follow-up branch and incident collision	正在检查跟进分支和事件冲突
+Run the toast suite and fix whatever fails.	运行 Toast 测试套件并修复所有失败项。
+Waiting for the snapshot subagent	正在等待快照子代理
+Waiting on Subagent 1, resuming when it completes.	正在等待子代理 1，完成后继续。
+git push origin HEAD	git push origin HEAD
+Waiting on 1 operation, resuming when it completes.	正在等待 1 个操作，完成后继续。
+Summarise where the toast work landed.	总结 Toast 工作落地情况。
+Pull the facts before writing it up.	撰写前先拉取事实。
+Building the app, then booting a device to walk onboarding.	正在构建应用，然后启动设备走查引导。
+iPhone 17 Pro added to this thread	iPhone 17 Pro 已添加到此线程
+Sync the drive notes, then finish the review of the latency audit.	同步 Drive 笔记，然后完成延迟审计的评审。
+The user sent feedback to the Capy team	用户向 Capy 团队发送了反馈
+The model provider rejected the request.	模型提供商拒绝了请求。
+Capy could not sign in to the model provider.	Capy 无法登录模型提供商。
+No connection can run this model right now.	目前没有连接可以运行此模型。
+The model returned output Capy could not read.	模型返回了 Capy 无法读取的输出。
+Sign in to Revyl with your work account and open the Benchmarks page, then press Done	使用你的工作账户登录 Revyl 并打开 Benchmarks 页面，然后按完成
+Revyl needs a signed-in session before I can read the numbers.	Revyl 需要已登录的会话，我才能读取数字。
+The earlier session is gone, so the sign-in has to happen again.	之前的会话已消失，因此需要重新登录。
+Checking the release calendar for the freeze window first	先检查发布日历中的冻结窗口
+put the phones master in my OneDrive and tell me when REL-41 is done	把手机母版放到我的 OneDrive，并在 REL-41 完成时告诉我
+Before we ship the public API on dispatch-web, look for the ways it could be abused	在我们于 dispatch-web 发布公共 API 之前，寻找它可能被滥用的方式
+Gives Capy a repeatable way to map trust boundaries and attacker paths in dispatch-web	为 Capy 提供可重复的方式映射 dispatch-web 中的信任边界和攻击者路径
+The suggestion of Security Threat Model is waiting for the user in the app.	Security Threat Model 建议正在应用中等待用户。
+Asked the person about installing the plugin posthog.	已询问用户是否安装插件 posthog。
+Asked the person about adding the MCP server keiki.	已询问用户是否添加 MCP 服务器 keiki。
+gh run view 40565157941	gh run view 40565157941
+Wire Stripe webhooks into the billing worker and run the integration suite	将 Stripe Webhook 接入账单 worker 并运行集成测试套件
+The worker reads its database from the environment, and this machine has none.	worker 从环境读取数据库，而此机器没有。
+Pick the limit the public API ships with	选择公共 API 发布时的限制
+Pick where throttled calls are logged	选择被限流调用的记录位置
+One line per 429 in the existing request log	在现有请求日志中每个 429 一行
+Leaves it open until the GA date is set	保持开放直到 GA 日期确定
+Only organization admins see the dashboard	仅组织管理员可见仪表板
+Every member sees per-key throttling	每个成员都能看到按密钥限流
+Flips the flag for every organization at once	同时为所有组织翻转标志
+Keeps production off and turns staging on	保持生产关闭并开启预发布
+Pick the header throttled clients read	选择被限流客户端读取的响应头
+Seconds until the window frees a slot	窗口释放槽位前的秒数
+The draft IETF header with the reset time	带重置时间的 IETF 草案头
+Publishes the note as soon as the PR lands	PR 落地后立即发布说明
+Holds it for the weekly release post	保留到每周发布帖子
+Pick the limit for free plan keys	选择免费套餐密钥的限制
+Free keys share the 120 a minute limit today	免费密钥目前共享每分钟 120 次的限制
+A shorter window reacts faster and costs more memory	更短的窗口反应更快但消耗更多内存
+Matches the dashboard granularity	匹配仪表板粒度
+Pick where the override list lives	选择覆盖列表的位置
+Support emails Acme before the flip	翻转前支持团队给 Acme 发邮件
+Pick the alert threshold for 429 spikes	选择 429 峰值的告警阈值
+The pager fires on a jump in 429s per minute	每分钟 429 数量跳升时触发寻呼
+About one alert a week from last month	上个月大约每周一次告警
+Pick the docs page for the limit in CAP-177	在 CAP-177 中选择限制的文档页面
+Pick when the old limit code is deleted	选择何时删除旧限制代码
+Deletes it once the flag is on everywhere	标志在所有地方开启后删除它
+Add rate limiting to the public API before the GA announcement	在 GA 公告前为公共 API 添加速率限制
+flowchart LR	flowchart LR
+Pick the composer attachment direction	选择输入框附件方向
+Build B with a Remove in the lightbox for phones, web and iOS	为手机、Web 和 iOS 构建带灯箱移除功能的 B
+Build the one-row chip strip with real names, matching iOS today	用真实名称构建单行标签条，匹配当前 iOS
+Ship the first treatment, spend first	发布第一种处理方式，支出优先
+Ship the second, with the bar chart on top	发布第二种，条形图在上方
+Ship the third, per-key rows without a chart	发布第三种，按密钥分行且无图表
+Ship the typing line in the composer footer	在输入框页脚发布输入中提示行
+Drop the avatars and keep the names	去掉头像并保留名称
+Pick the settings frames that ship in the changelog	选择更新日志中发布的设置帧
+Eight frames from the settings redesign, light theme, in page order.	设置重新设计的八帧，浅色主题，按页面顺序。
+The changelog carries every frame	更新日志包含每一帧
+The changelog carries frames 1 to 4	更新日志包含第 1 到 4 帧
+One click to attach, fits on phones	一键附加，适合手机
+Matches iOS today, clips after three	匹配当前 iOS，三个后裁剪
+Ship the tray walkthrough with the release card	随发布卡片发布托盘导览
+The card plays the video and falls back to the still	卡片播放视频并回退到静态图
+Bring me directions for attachments in the composer	给我输入框中附件方向的方案
+Directions are built in the real app. Six calls are yours.	方向已在真实应用中构建。六个决定由你做。
+Akhil Gupta becomes the owner and you leave the thread	Akhil Gupta 成为所有者，你离开线程
+Pick when the billing page rollout starts	选择账单页面推广的开始时间
+Pick who gets the billing page first	选择谁先获得账单页面
+Our own org sees every invoice shape we support. A bad render there costs nobody money	我们自己的组织会看到我们支持的每种发票形态。那里渲染错误不会让任何人损失钱
+Only the Capy org sees the new page	仅 Capy 组织看到新页面
+You wrote Today, but only our own org first	你写了“今天，但先仅我们自己的组织”
+PR checklist blocks merge on red CI	PR 检查清单在 CI 为红色时阻止合并
+Issues page, issue view, and the Captain Issues tab	问题页面、问题视图和 Captain 问题标签页
+Thread board reads the dashboard projection	线程看板读取仪表板投影
+Ship OTLP exporter sidecars for workers	为 worker 发布 OTLP 导出器 sidecar
+Retry budget for machine reconnect	机器重连的重试预算
+Interactive exec keepalive frames	交互式 exec 保活帧
+Reconnect telemetry over keepalive frames	通过保活帧传输重连遥测
+Size the diff worker pool from available cores	根据可用核心数设置差异 worker 池大小
+Optional machine tools fail soft on older retained VMs	可选机器工具在较旧的保留 VM 上软失败
+Reconnect machines through the backing registry	通过后备注册表重连机器
+Pin the listener registration ahead of the socket open	将监听器注册固定在套接字打开之前
+Checks passed and the review has no open findings. It blocks merge while CI is red	检查通过且评审没有未解决的发现。CI 为红色时阻止合并
+Leaves it open until the release branch is cut	保持开放直到发布分支切出
+Add the DNS record for api.capy.ai	为 api.capy.ai 添加 DNS 记录
+I check the record every minute and close this when it resolves	我每分钟检查记录，解析后关闭此项
+Paste hostd heartbeat logs from example-host-3	粘贴来自 example-host-3 的 hostd 心跳日志
+Staging API goes down for 10 minutes at 6pm	预发布 API 在下午 6 点停机 10 分钟
+The database moves to the new cluster. Threads on staging pause and resume on their own	数据库迁移到新集群。预发布上的线程会自行暂停并恢复
+Approve the v1 build plan and start the first slice	批准 v1 构建计划并开始第一个切片
+Move the public API to api.capy.ai and run the GPU eval	将公共 API 迁移到 api.capy.ai 并运行 GPU 评估
+The API is ready on the new host and the eval is queued. A few things only you can do.	API 已在新主机上就绪，评估已排队。有几件事只有你能做。
+The dark theme reads three of the twelve unused tokens	深色主题读取了十二个未使用 token 中的三个
+Twelve tokens have no readers left, the ticket lists them in order	十二个 token 已无读取者，工单按顺序列出
+Two readers still point at it after the cutover	切换后仍有两个读取者指向它
+Checks passed and the review has no open findings	检查通过且评审没有未解决的发现
+Twelve stacking tokens have no readers left. One question before I prune.	十二个堆叠 token 已无读取者。清理前有一个问题。
+Pruned the twelve tokens from both themes, and the types still check.	已从两种主题中清理十二个 token，类型检查仍通过。
+Before the cutover, four things only you can decide.	切换前有四件事只有你能决定。
+The pricing table refresh, approved by design	定价表刷新，已由设计批准
+The fix for the failing type check is pushed	失败类型检查的修复已推送
+Second layer of the token prune stack	token 清理堆栈的第二层
+Checks are still running on the last push	最后一次推送的检查仍在运行
+Still a draft while the reviewer looks	评审者查看期间仍为草稿
+Land the base of the native stack	落地原生栈的基础
+Eleven pull requests are waiting on your word to merge.	十一个拉取请求正在等待你的合并许可。
+Rotate the Stripe webhook signing secret	轮换 Stripe Webhook 签名密钥
+Rotate the Stripe webhook secret, it leaked in a screenshot	轮换 Stripe Webhook 密钥，它在截图中泄露了
+Move billing exports onto the new ledger	将账单导出迁移到新账本
+Approve the backfill window before I run it against production	在我对生产运行前批准回填窗口
+Exports now read the ledger. The backfill covers 41 days and takes about 20 minutes	导出现在读取账本。回填覆盖 41 天，约需 20 分钟
+Point the CSV billing exports at the ledger tables	将 CSV 账单导出指向账本表
+Pick one of the two headline options in the draft	选择草稿中两个标题选项之一
+Two headline options are in the draft, the rest of the checklist copy is done	草稿中有两个标题选项，检查清单其余文案已完成
+Tighten the onboarding checklist copy, it reads like a manual	收紧引导检查清单文案，它读起来像手册
+Virtualize the pull request file tree	虚拟化拉取请求文件树
+Windowing works on the 2,000 file fixture. Fixing keyboard focus when a folder collapses	窗口化在 2,000 文件夹具上有效。正在修复文件夹折叠时的键盘焦点
+The file tree on big pulls locks up the tab, window it	大型拉取请求上的文件树会卡住标签页，请窗口化
+Approve a retry cap of five uploads before I ship it	在我发布前批准最多重试五次上传
+Revyl uploads fail on a 502 about once a day, retry them	Revyl 上传大约每天因 502 失败一次，请重试
+Profile cold boot of the machine server	分析机器服务器的冷启动
+Waiting on the benchmark run, about 15 minutes left	正在等待基准运行，还剩约 15 分钟
+Find out where the machine server spends its first 8 seconds	找出机器服务器前 8 秒花在哪里
+Fix the composer losing drafts on tab switch	修复输入框在切换标签页时丢失草稿
+PR is up and green. Drafts now persist per thread, so switching tabs keeps them	PR 已提交且通过。草稿现在按线程持久化，切换标签页会保留
+My composer draft disappears when I switch tabs	切换标签页时我的输入框草稿消失了
+CI failed again on the same assertion, the board loads after the first paint	CI 又在同一断言上失败，看板在首次绘制后加载
+The threads page e2e fails one run in five	线程页面端到端测试每五次运行失败一次
+Add rate limits to the public API	为公共 API 添加速率限制
+Limits are per key, 600 requests a minute, with a Retry-After header on 429	限制按密钥，每分钟 600 次请求，429 时带 Retry-After 头
+Add rate limits to the public API before the launch	发布前为公共 API 添加速率限制
+Dark mode contrast on the usage charts	用量图表的深色模式对比度
+The usage chart lines are hard to see in dark mode	深色模式下用量图表线条很难看清
+Split the worker drain into two queues	将 worker 排空拆分为两个队列
+Draft is up. Wakes no longer wait behind long drains in the load test	草稿已提交。负载测试中唤醒不再排在长排空之后
+Wakes sit behind long drains, split the queue	唤醒排在长排空之后，请拆分队列
+Investigate the 3 a.m. ClickHouse timeouts	调查凌晨 3 点的 ClickHouse 超时
+The timeouts line up with the hourly rollup. The query plan is in the thread	超时与每小时汇总吻合。查询计划在线程中
+Why does ClickHouse time out every night around 3	为什么 ClickHouse 每晚 3 点左右超时
+The pricing table overflows on my phone	定价表在我的手机上溢出
+Hints show after the modifier is held for 200 ms, waiting on CI	按住修饰键 200 毫秒后显示提示，正在等待 CI
+Show the jump number when I hold the modifier	按住修饰键时显示跳转编号
+Remove the legacy pull mirror tables	删除旧的拉取镜像表
+Closed in favour of the expand-only plan, the drop waits 14 days	已关闭，改用仅扩展计划，删除等待 14 天
+The draft covers the three outages and their follow-ups	草稿涵盖三次故障及其跟进
+Draft the Q4 incident review from the postmortems	根据事后分析起草 Q4 事件回顾
+Upgrade Node to 24.22 in the VM template	将 VM 模板中的 Node 升级到 24.22
+Merged and the template rebuilt, snapshots pick it up on the next build	已合并并重建模板，快照在下次构建时采用
+Approve the lockfile bump for the two high severity advisories	批准针对两个高危公告的锁文件升级
+Two high severity advisories in transitive packages, the bump is staged	传递依赖包中有两个高危公告，升级已暂存
+Audit the lockfiles for new advisories	审计锁文件中的新公告
+Rerunning the 14 tests that failed more than twice this week	正在重跑本周失败超过两次的 14 项测试
+Posted the digest to the standup channel, 9 merges and 2 open failures	已将摘要发布到站会频道，9 次合并和 2 个未解决失败
+Summarize overnight activity for the standup channel	为站会频道总结夜间活动
+Three new issues, two are duplicates of the socket reset already filed	三个新问题，两个是已提交的套接字重置的重复项
+Triage the Sentry issues opened since the last run	分诊自上次运行以来打开的 Sentry 问题
+Refresh the pricing page screenshots	刷新定价页面截图
+Six screenshots retaken in both themes, the draft PR has them side by side	两种主题下重拍了六张截图，草稿 PR 并排展示
+Retake the pricing page screenshots	重拍定价页面截图
+Rotated four keys, the old ones expire on Friday	轮换了四个密钥，旧密钥周五过期
+Added the two new labels to the mobile repo	已将两个新标签添加到移动仓库
+Mirror new Linear labels onto the GitHub repos	将新的 Linear 标签镜像到 GitHub 仓库
+Draft a reply to Acme about nightly syncs	起草给 Acme 关于夜间同步的回复
+Move the billing tables to the new ledger schema and backfill last quarter	将账单表迁移到新账本模式并回填上季度
+Split the importer into a parser and a writer, one subagent each	将导入器拆分为解析器和写入器，各一个子代理
+Subagent 2 is paused on a credits question only a person can answer	子代理 2 因只有人能回答的额度问题而暂停
+Ship the ledger move, the importer split and the boot cache fix in parallel	并行发布账本迁移、导入器拆分和启动缓存修复
+Move billing to the ledger schema	将账单迁移到账本模式
+Split the importer into parser and writer	将导入器拆分为解析器和写入器
+Batch three landed. Running the reconciliation query against last quarter now.	第三批已落地。现在对上季度运行对账查询。
+Add a dark mode toggle to the settings page	为设置页面添加深色模式切换
+Add a retry budget to the webhook sender	为 Webhook 发送器添加重试预算
+A cloud machine still uses Capy credits for machine time	云机器仍使用 Capy 额度支付机器时间
+Report the failed git connection to the Capy team	向 Capy 团队报告失败的 Git 连接
+Please improve the git connection error. The push could not complete in this thread.	请改进 Git 连接错误。此线程中推送无法完成。
+Every Claude subscription on this thread hit its usage limit	此线程上的每个 Claude 订阅都达到了用量限制
+Every Claude subscription on this thread	此线程上的每个 Claude 订阅
+Make my appearance match this photo	让我的外观匹配这张照片
+Applied the forest photo with a sage accent, dark mode and grain	已应用森林照片，带鼠尾草强调色、深色模式和颗粒
+Warm up Forest a little and use vignette	把 Forest 调暖一点并使用暗角
+Forest now has a warmer accent and a vignette	Forest 现在有更暖的强调色和暗角
+Which wallpaper am I using right now?	我现在用的是哪个壁纸？
+Where did everything for the phones article end up	手机文章的所有内容最终在哪里
+Is the launch film still only on my laptop	发布影片还只在我的笔记本电脑上吗
+Fix the double rounding in report totals and bump date-fns to 4.1. Run both at once.	修复报告总计中的双重舍入并将 date-fns 升级到 4.1。同时运行两者。
+The tree sits beside the open file	树位于打开文件旁边
+Rollup reads the newest run per sha	汇总读取每个 sha 的最新运行
+Snapshots rebuild on lockfile change	锁文件更改时重建快照
+Findings carry their triage forward	发现会延续其分诊状态
+The plan step fits at laptop height	计划步骤适合笔记本电脑高度
+Cron previews the next three runs	Cron 预览接下来三次运行
+Settings rows match their descriptions	设置行与其描述匹配
+Digest sections follow the standing order	摘要章节遵循固定顺序
+Labels merge instead of replacing	标签合并而非替换
+The card shows the command it runs	卡片显示其运行的命令
+Reconnect re-reads every mounted key	重连会重新读取每个已挂载的密钥
+Measured at 1440x900 and 1440x800, light and dark.	在 1440x900 和 1440x800、浅色和深色下测量。
+Checks are green and the review has no open high or medium finding.	检查通过且评审没有未解决的高或中等级发现。
+Captures ran in 41 s wall clock across 12 parallel pages.	截图在 12 个并行页面上耗时 41 秒。
+The p95 for the first page stayed under 180 ms.	首页 p95 保持在 180 毫秒以下。
+Port thread board to new dashboard	将线程看板移植到新仪表板
+Sidebar resize rail keyboard support	侧边栏调整大小轨道的键盘支持
+Diff worker pool sizing on low-core machines	低核心机器上的差异 worker 池大小
+Slack origin badges on thread rows	线程行上的 Slack 来源徽章
+Preserve runs when a retained VM lacks a new tool	保留 VM 缺少新工具时保留运行
+Offer letter for the staff engineer	给资深工程师的录用信
+Pricing page trial length experiment	定价页面试用时长实验
+Refund for the double-charged Wombat Works invoice	Wombat Works 重复收费发票的退款
+Onboarding call notes for Halcyon	Halcyon 的引导电话笔记
+Pick the org to test snapshot key reuse against	选择要测试快照密钥重用的组织
+Pick how to continue past the Claude Max usage limit	选择如何越过 Claude Max 用量限制继续
+Set the 3 Revyl variables or ship without a preview	设置 3 个 Revyl 变量或不带预览发布
+You add the three on staging and the build resumes	你在预发布上添加三个，构建就会恢复
+The web side merges with no preview build	Web 侧在没有预览构建的情况下合并
+Sign in to GitHub in the terminal	在终端中登录 GitHub
+Pick the retry schedule after a credits lift	选择额度提升后的重试计划
+Pick the release window for 0.6.0	选择 0.6.0 的发布窗口
+Pick the release window for 0.9.0	选择 0.9.0 的发布窗口
+Shard the supabase-realtime join race	分片 supabase-realtime 加入竞态
+Long transcript for scroll probes	用于滚动探测的长对话记录
+Run the suite fifty times once the fix is in.	修复到位后运行测试套件五十次。
+Wire the OTLP exporter into the worker boot.	将 OTLP 导出器接入 worker 启动。
+Move this thread to my Mac Studio and keep going there.	将此线程移到我的 Mac Studio 并在那里继续。
+Fix the dropped events after websocket reconnect	修复 WebSocket 重连后丢弃的事件
+Verify Expensely onboarding on device	在设备上验证 Expensely 引导
+Summarize what Acme said about the glossary sync	总结 Acme 关于术语表同步的说法
+Bullet list renders as one paragraph	项目符号列表渲染为一个段落
+Bound the socket handshake, machine rebuilt	限制套接字握手，机器已重建
+Bound the socket handshake, machine replaced	限制套接字握手，机器已替换
+Publish the CLI 0.6.0 release to npm	将 CLI 0.6.0 发布到 npm
+Keiki MCP proposal waiting on you	Keiki MCP 提案等待你处理
+Wire Stripe webhooks into the billing worker	将 Stripe Webhook 接入账单 worker
+Move billing to the ledger schema on Codex	在 Codex 上将账单迁移到账本模式
+Pick how to continue past the Codex usage limit	选择如何越过 Codex 用量限制继续
+Backfill the ledger on Capy credits	使用 Capy 额度回填账本
+Add credits or pick a plan to resume this thread	添加额度或选择套餐以恢复此线程
+Pick how to continue past the Claude usage limit	选择如何越过 Claude 用量限制继续
+Roll out the billing page after a reply	收到回复后推出账单页面
+Roll out the billing page for Maya	为 Maya 推出账单页面
+Move the public API to api.capy.ai	将公共 API 迁移到 api.capy.ai
+Cut over api.capy.ai and run the GPU eval	切换 api.capy.ai 并运行 GPU 评估
+Port the retry backoff to the scheduler	将重试退避移植到调度器
+Check where the launch film lives	检查发布影片在哪里
+Leave archived threads out of the weekly digest	将已归档线程排除在每周摘要之外
+Port the thread board to the new dashboard layout	将线程看板移植到新仪表板布局
+Check capy-demo onboarding on iPhone and Pixel	在 iPhone 和 Pixel 上检查 capy-demo 引导
+Sync the drive notes and finish the latency review	同步 Drive 笔记并完成延迟评审
+Draft the copy for the weekly automations digest email.	起草每周自动化摘要邮件的文案。
+Investigate the failed workflow run and open a fix PR when the cause is clear.	调查失败的工作流运行，原因明确后提交修复 PR。
+Keep watching until the release branch is cut.	继续监视直到发布分支切出。
+Will keep watching and only post if a new failure lands.	会继续监视，仅在有新失败时发帖。
+Reproduce the dropped events with a forced reconnect	通过强制重连复现丢弃的事件
+Trace the resume cursor through the reconnect path	追踪重连路径中的恢复游标
+Replay buffered events from the last acknowledged id	从最后确认的 id 重放缓冲事件
+Cover the reconnect window in the event store suite	在事件存储测试套件中覆盖重连窗口
+Backfill the events dropped in staging last night	回填昨晚预发布中丢弃的事件
+Raise the websocket ping interval	提高 WebSocket ping 间隔
+Run the suite fifty times to confirm the flake is gone	运行测试套件五十次以确认不稳定已消失
+Walk onboarding on Android and a second iPhone	在 Android 和第二台 iPhone 上走查引导
+Reproduce the reconnect race under load	在负载下复现重连竞态
+Rerun the soak test on the patched build	在修补后的构建上重跑浸泡测试
+Capture a failing run with tracing on	开启跟踪捕获失败的运行
+Bisect the listener registration order	二分查找监听器注册顺序
+Read the listener registration order	阅读监听器注册顺序
+Fix double rounding in report totals	修复报告总计中的双重舍入
+Event store suite on the reconnect branch	重连分支上的事件存储测试套件
+Ideate the crew onboarding experience	构思团队引导体验
+Compare the widget preview with the live widget	将小组件预览与实时小组件比较
+Find every stacking token no caller reads	找出每个无调用者读取的堆叠 token
+Delete the tokens and their generated CSS	删除这些 token 及其生成的 CSS
+Audit the crew reports for merge words	审计团队报告中的合并许可
+Grep the stacking tokens across packages	在各包中 grep 堆叠 token
+Write imported rows to the ledger	将导入的行写入账本
+Verify the moved workspace in a sibling worktree	在兄弟工作树中验证移动后的工作区
+Measure stacking context depth per surface	测量每个表面的堆叠上下文深度
+Wait for the design token build before the re-render	重新渲染前等待设计 token 构建
+Every component in the system, on the surface it ships on	系统中的每个组件，在其发布的表面上
+Only the combos the product ships	仅产品发布的组合
+Square controls on the same size tiers	相同尺寸层级上的方形控件
+Selected gets the inset fill and hairline ring	选中项获得内嵌填充和细线环
+Status colors lead with their glyph on a text-only badge	状态颜色在纯文本徽章上以字形为主
+An own icon replaces the glyph and takes the color	自有图标替换字形并采用该颜色
+Clickable badges gain hover and focus	可点击徽章获得悬停和焦点样式
+Cloud or paired device, with size and subagents on hover	云或配对设备，悬停时显示大小和子代理
+xs 16 and sm 24, the image edge to edge	xs 16 和 sm 24，图片边到边
+Fallback on the muted fill, never the accent	回退使用柔和填充，绝不用强调色
+Ada Lovelace	Ada Lovelace
+Alan Kay	Alan Kay
+The large editor keeps its edit button on the corner	大型编辑器将编辑按钮保留在角落
+Install the app on capy-labs so threads can open pull requests	在 capy-labs 上安装应用以便线程可以打开拉取请求
+The workspace VM did not boot, retry or pick another region	工作区 VM 未启动，请重试或选择其他区域
+Repositories may be missing until Capy retries setup	在 Capy 重试设置之前仓库可能缺失
+Capy deploys tonight at 9pm PT, running threads are not affected	Capy 今晚太平洋时间 9 点部署，运行中的线程不受影响
+Connected through the capy GitHub App	通过 capy GitHub App 连接
+Open pull requests and sync attribution	打开拉取请求并同步归属
+Region and machine size for new threads	新线程的区域和机器大小
+Port the composer to Base UI	将输入框移植到 Base UI
+feature branch with spaces	带空格的功能分支
+No box chrome, for inline edits	无框外观，用于内联编辑
+No box chrome, grows with its text	无框外观，随文本增长
+One line sits centred like an Input, longer text grows	单行像 Input 一样居中，更长文本会增长
+Beside other small settings controls	位于其他小型设置控件旁
+Masked until revealed, copies either way	显示前遮蔽，两种状态都可复制
+Label pairs with any control via htmlFor	标签通过 htmlFor 与任何控件配对
+Type or paste, onComplete fires on the last digit	输入或粘贴，onComplete 在最后一位触发
+Name new threads from their first message	根据首条消息命名新线程
+Play a chime when a thread finishes	线程完成时播放提示音
+Lint and type-check every branch capy pushes	对 capy 推送的每个分支运行 lint 和类型检查
+A single line that runs out of room	空间不足的单行
+Investigate slow cold starts on the restore path	调查恢复路径上的缓慢冷启动
+The folder shrinks before the name	文件夹在名称之前收缩
+Raised chips for standalone hints	用于独立提示的凸起标签
+The digit on the chosen option of an ask	请求所选选项上的数字
+Fix flaky retry test	修复不稳定的重试测试
+Spacing under the header looks off here	标题下方的间距在这里看起来不对
+Make this card match the overlay surface	让此卡片匹配遮罩表面
+Confirm dialog with a danger action	带危险操作的确认对话框
+The lg title carries the picker-style hero heading, base stays the default	lg 标题采用选择器风格的主标题，base 保持默认
+Ordinary dialogs keep the base title step	普通对话框保持基础标题层级
+Constant width, icon and description always	固定宽度，始终显示图标和描述
+Determinate upload progress, 0 to 100	确定性上传进度，0 到 100
+An empty pane still expecting its content, before the resolved miss	仍期待内容的空面板，在确认未命中之前
+Dense compositions pulse as one layer, static fills inside	密集组合作为一层脉动，内部为静态填充
+Rows shaped like settings rows, inside a card the page already draws	形状像设置行的行，位于页面已绘制的卡片内
+Capy clones, pushes, and opens pull requests as you	Capy 以你的身份克隆、推送并打开拉取请求
+GitHub did not complete the installation	GitHub 未完成安装
+Connected as capy-bot to clone, push, and open pull requests as you	已连接为 capy-bot，以你的身份克隆、推送并打开拉取请求
+Selection actions pin to the page column, centered above the panel floor	选择操作固定在页面列，居中于面板底部上方
+Horizontal separators are half-pixel hairlines on the structure border	水平分隔线是结构边框上的半像素细线
+Snapshot restored from the last checkpoint	已从最后检查点恢复快照
+Deleted automatically after merge	合并后自动删除
+Lint and type-check before every push	每次推送前运行 lint 和类型检查
+Render verification on visual changes	视觉更改时进行渲染验证
+Default trigger, trailing chevron like a button icon	默认触发器，尾部箭头像按钮图标
+Two folders linked on this device	此设备上关联了两个文件夹
+Rows of the group sit under the header	组的行位于标题下方
+Run the integration suite before every push	每次推送前运行集成测试套件
+Row states, from the exported constants	行状态，来自导出的常量
+The same rows anchored to a right click	相同的行锚定到右键点击
+Pressable rows driven by hover and focus	由悬停和焦点驱动的可点击行
+A digit typed into the empty search picks that row	在空搜索中输入数字会选中该行
+Grace Hopper	Grace Hopper
+Search in a submenu, multi-select rows keep the menu open	在子菜单中搜索，多选行保持菜单打开
+Bucket glyphs, idle carries nothing	桶字形，空闲时不携带任何内容
+PR states, the state lives in the icon color	PR 状态，状态体现在图标颜色中
+Port dashboard fixtures	移植仪表板夹具
+Available to every thread in Frontend	可用于 Frontend 中的每个线程
+Left mobile nav on the panel surface, content stays mounted	左侧移动导航位于面板表面，内容保持挂载
+Bottom drawer on the overlay surface, sized by its content	底部抽屉位于遮罩表面，按内容调整大小
+Expanded context, every unchanged line rendered	展开的上下文，渲染每个未更改的行
+Unparseable patch falls back to raw text	无法解析的补丁回退到原始文本
+Static document, block-cached prose and worker-highlighted code	静态文档，块缓存散文和 worker 高亮代码
+Audit motion for timing, easing, and reduced-motion coverage	审计动效的时序、缓动和减少动效覆盖
+Render a component in both themes with pnpm render	使用 pnpm render 在两种主题下渲染组件
+Claude Sonnet 5	Claude Sonnet 5
+Claude Fable 5	Claude Fable 5
+Claude Fable 5.1	Claude Fable 5.1
+Nano Banana 2	Nano Banana 2
+Root search with direct skill hits	带直接技能命中的根搜索
+Add detail, links, and what done looks like	添加细节、链接以及完成的样子
+Cost popover redesign	成本弹出框重新设计
+Three threads reported	三个线程已报告
+Which suites should run on the release branch?	发布分支上应运行哪些测试套件？
+Inline in the transcript, expand opens the lightbox	内联在对话记录中，展开打开灯箱
+Overlay register, the pane file viewer	遮罩寄存器，面板文件查看器
+Scope value not yet known keeps the default row	范围值未知时保留默认行
+Custom label, tag, and disabled option	自定义标签、标记和禁用选项
+Dhruv Amin	Dhruv Amin
+Scroll sideways with the name pinned	横向滚动时固定名称
+One series is one ink, on two dashed lines and a baseline with three y labels	一个系列一种墨色，位于两条虚线和带三个 y 标签的基线上
+Loading is the same plot with resting bars	加载时是带静止条的相同图表
+Heatmap in the same ink, arrow keys move between cells	相同墨色的热力图，方向键在单元格之间移动
+Weekday heatmap, arrow keys move between cells	工作日热力图，方向键在单元格之间移动
+The meter fills its track from ordered segments in the closed tone vocabulary	计量器用封闭色调词汇表中的有序段填充其轨道
+A token split stacks cached, cache write, input and output	token 拆分堆叠缓存、缓存写入、输入和输出
+A used-up allowance shows an empty warning track	用尽的额度显示空的警告轨道
+The inline meter is the same bar in a row or a table cell, value to its right	内联计量器是行或表格单元格中的同一进度条，值在其右侧
+The categorical family in assignment order, overflow last	按分配顺序的分类家族，溢出最后
