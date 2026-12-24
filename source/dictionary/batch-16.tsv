@@ -1,0 +1,676 @@
+# English	Chinese (Simplified)
+GitHub user	GitHub 用户
+File actions	文件操作
+Comment on file	评论文件
+View changes	查看更改
+View final file	查看最终文件
+Open file in GitHub	在 GitHub 中打开文件
+Link copied	链接已复制
+Copy link to file	复制文件链接
+Path copied	路径已复制
+Copy full path	复制完整路径
+Filename copied	文件名已复制
+Compare range	比较范围
+Show all commits	显示所有提交
+Change description unavailable	更改描述不可用
+Returned changes without a valid group	返回了没有有效分组的更改
+Files without a chapter home or with unresolved references	没有章节归属或引用未解析的文件
+Files pushed after this guide was written, grouped once it updates	本指南编写后推送的文件，更新后会分组
+component tree	组件树
+Collapse before / after	折叠前/后
+Expand before / after	展开前/后
+Requested changes	请求更改
+Loading reviewers	正在加载评审者
+Could not confirm the accepted pull review	无法确认已接受的拉取评审
+Review refused	评审被拒绝
+Show findings	显示发现的问题
+View review chat	查看评审聊天
+Started by repository auto review	由仓库自动评审启动
+Review requested	已请求评审
+Show fewer	收起
+Rerun Capy review	重新运行 Capy 评审
+Run Capy review	运行 Capy 评审
+Choose review tier	选择评审层级
+Review failed	评审失败
+No issues found	未发现问题
+Review complete	评审完成
+New thread with PR	使用 PR 新建线程
+Could not unlink thread	无法取消线程关联
+Branch copied	分支名已复制
+GitHub refused	GitHub 拒绝了请求
+Files in this chapter	本章节中的文件
+Jump to chapter	跳转到章节
+Diff unavailable	差异不可用
+These commits are no longer on GitHub	这些提交已不在 GitHub 上
+Commit diff unavailable	提交差异不可用
+files reviewed	个文件已评审
+Comment before force merging	强制合并前评论
+Comment before merging	合并前评论
+Enable auto-merge	启用自动合并
+Merge when checks pass	检查通过后合并
+Attempt before checks pass	在检查通过前尝试
+Retry squash merge	重试压缩合并
+Retry merge commit	重试合并提交
+Retry rebase merge	重试变基合并
+GitHub could not merge	GitHub 无法合并
+Connect GitHub to use your bypass permissions	连接 GitHub 以使用你的绕过权限
+Branch update requested	已请求更新分支
+Auto-merge disabled	自动合并已禁用
+Auto-merge updated	自动合并已更新
+Auto-merge enabled	自动合并已启用
+Merge submitted to GitHub	合并已提交到 GitHub
+Confirming merge on GitHub	正在 GitHub 上确认合并
+Merging on GitHub	正在 GitHub 上合并
+Merge conflicts with the base branch	与基础分支存在合并冲突
+Merge conflicts	合并冲突
+Updating branch	正在更新分支
+Preview building	预览构建中
+Preview failed	预览失败
+Diff too large for a guide	差异过大，无法生成指南
+Guide timed out	指南超时
+Guide source unavailable	指南来源不可用
+Guide unavailable	指南不可用
+Could not check GitHub connection	无法检查 GitHub 连接
+Loading guide	正在加载指南
+This usually takes about 20 seconds	这通常需要约 20 秒
+Open the linked thread	打开关联的线程
+Start a thread with this pull	使用此拉取请求启动线程
+Pull request actions	拉取请求操作
+Copy link to guide	复制指南链接
+GitHub link copied	GitHub 链接已复制
+Copy GitHub link	复制 GitHub 链接
+Copy branch name	复制分支名称
+Marked ready for review	已标记为可评审
+Mark ready for review	标记为可评审
+Converted to draft	已转换为草稿
+Convert to draft	转换为草稿
+Merge pull request	合并拉取请求
+Reopen pull request	重新打开拉取请求
+Loading conversation	正在加载对话
+No transcript	没有对话记录
+everyone in the organization	组织中的所有人
+Made private	已设为私有
+Could not change thread access	无法更改线程访问权限
+Make private	设为私有
+only specific people	仅特定人员
+No one to share with	没有可共享的人
+Could not share the thread	无法共享线程
+Add subscriber	添加订阅者
+No one to subscribe	没有可订阅的人
+Could not add the subscriber	无法添加订阅者
+No one to hand it to	没有可移交的人
+In this thread	在此线程中
+setting up from snapshot	正在从快照设置
+setup degraded	设置已降级
+Waiting for Setup	正在等待设置
+Setup degraded	设置已降级
+Starts on the first run	在首次运行时启动
+Organization dock	组织 Dock
+Standing rule	长期规则
+Authorized by	授权者
+Lazy FUSE	延迟 FUSE
+Moved to cloud	已移至云端
+Handoff failed	交接失败
+Preparing device	正在准备设备
+Moved to device	已移至设备
+Move failed	移动失败
+Moved to dock	已移至 Dock
+Could not move to cloud	无法移至云端
+No devices online	没有在线设备
+No docks ready	没有就绪的 Dock
+No other docks ready	没有其他就绪的 Dock
+Sends personal values to pool hosts	将个人值发送到池主机
+Sends personal values to this host	将个人值发送到此主机
+The move could not be cancelled	无法取消移动
+Cancel move to	取消移动到
+Move to another dock	移动到另一个 Dock
+Last attempt failed:	上次尝试失败：
+Starts from the last checkpoint	从上次检查点开始
+No checkpoint saved yet	尚未保存检查点
+Move to another device	移动到另一台设备
+Move to linked folder	移动到链接文件夹
+Move to a new worktree	移动到新工作树
+Moves to	移动到
+Access requested	已请求访问权限
+Could not install Git for Windows	无法安装 Git for Windows
+Git for Windows installed	Git for Windows 已安装
+Send another message to continue	发送另一条消息以继续
+Finish the installer that opened, this card updates on its own	完成已打开的安装程序，此卡片会自动更新
+Capy runs commands on This PC with Git Bash	Capy 在此 PC 上使用 Git Bash 运行命令
+Open installer again	再次打开安装程序
+Install Git	安装 Git
+Install Git for Windows to continue	安装 Git for Windows 以继续
+Could not stop run	无法停止运行
+Composer unavailable	输入框不可用
+Could not compact the conversation	无法压缩对话
+Try sending again once the run status updates	运行状态更新后请重试发送
+Your first message is waiting for access; send this one after it is allowed	你的第一条消息正在等待访问权限；允许后再发送此消息
+Could not send message	无法发送消息
+Attachment no longer available	附件已不可用
+Upload failed: no outcome	上传失败：没有结果
+Your first message is waiting for access; retry after it is allowed	你的第一条消息正在等待访问权限；允许后重试
+Could not retry	无法重试
+Could not switch model	无法切换模型
+Could not remove message	无法移除消息
+Message already sent	消息已发送
+Could not edit message	无法编辑消息
+Subscribe to this Captain?	订阅此 Captain？
+Subscribe to this thread?	订阅此线程？
+Subscribed Captains stay in your sidebar and notify you	已订阅的 Captain 会保留在侧边栏并通知你
+Subscribed threads stay in your sidebar and notify you	已订阅的线程会保留在侧边栏并通知你
+Stream every trace, log and deploy into one searchable timeline and find the failing request in seconds.	将所有追踪、日志和部署流式汇入一个可搜索的时间线，几秒内找到失败的请求。
+Debug production faster	更快地调试生产环境
+Try Orbit Logs free	免费试用 Orbit Logs
+Learn more	了解更多
+Waiting for	正在等待
+Waiting on	正在等待
+Nothing changes until you approve	在你批准之前不会有任何变化
+Adds headroom to both charged and list-price caps on each refill	每次补充时同时增加计费上限和标价上限的余量
+Updates the recurring refill; today's caps stay unchanged	更新定期补充；今天的上限保持不变
+Updates the recurring refill; today's cap stays unchanged	更新定期补充；今天上限保持不变
+List-price spent	标价已用
+Charged spent	计费已用
+Recurring refill	定期补充
+List-price refill	标价补充
+Charged refill	计费补充
+Also raises	同时提高
+Set your own	自行设置
+Crew size in GB	团队大小（GB）
+A thread takes about 32 GB	一个线程约占用 32 GB
+Nothing is spent until you approve	在你批准之前不会产生费用
+Refills both charged and list-price caps	同时补充计费上限和标价上限
+Refill amount	补充金额
+Billed on Capy API credits	按 Capy API 额度计费
+Only this model is added	仅添加此模型
+This ask is no longer open	此请求已不再开放
+The answer did not send	答案未发送
+Could not send answers	无法发送答案
+MCP setup	MCP 设置
+Finish or cancel your edit first	请先完成或取消编辑
+Stop recording first	请先停止录制
+The suggestion did not close	建议未关闭
+Upload stopped	上传已停止
+Files still uploading were left out of the reply	仍在上传的文件未包含在回复中
+Save & next	保存并继续
+Only people added	仅已添加的人员
+Couldn't load this conversation	无法加载此对话
+Connect GitHub to reveal details	连接 GitHub 以显示详情
+Unlocks cloud machines, pull request truth, checks, and Capy review	解锁云机器、拉取请求真实状态、检查和 Capy 评审
+Unlocks live pull request state, checks, and Capy review	解锁实时拉取请求状态、检查和 Capy 评审
+Capy acts as you on GitHub	Capy 在 GitHub 上以你的身份操作
+Connect your GitHub account	连接你的 GitHub 账户
+Grant the App access to these repos	授予该应用访问这些仓库的权限
+Install the GitHub App	安装 GitHub App
+Turns on checks and Capy review	开启检查和 Capy 评审
+Opening GitHub	正在打开 GitHub
+Install GitHub App	安装 GitHub App
+Not covered	未覆盖
+Could not start the GitHub connection	无法启动 GitHub 连接
+Could not remove the pull request link	无法移除拉取请求链接
+Recorded by	记录者
+No Capy callbacks until GitHub connects	在 GitHub 连接之前没有 Capy 回调
+Refresh pull request	刷新拉取请求
+Close search	关闭搜索
+No goal	没有目标
+Clear the search or filters to see more	清除搜索或过滤器以查看更多
+No subagents yet	还没有子代理
+Subagents this thread starts show up here	此线程启动的子代理会显示在这里
+Untitled subagent	未命名子代理
+Side thread	侧边线程
+Mac desktop	Mac 桌面
+The phone could not be added	无法添加手机
+The phone could not be started	无法启动手机
+No change yet	尚无变化
+, Paused	，已暂停
+No refill	无补充
+the Captain	Captain
+Open goals in settings	在设置中打开目标
+Open limits in settings	在设置中打开限制
+1 stopped crew thread	1 个已停止的团队线程
+Go to	前往
+Search Captains…	搜索 Captain…
+Search threads…	搜索线程…
+Search pull requests…	搜索拉取请求…
+Search automations…	搜索自动化…
+Search files…	搜索文件…
+Search actions…	搜索操作…
+Search settings…	搜索设置…
+Copy current URL	复制当前 URL
+Unpin thread	取消固定线程
+Pin thread	固定线程
+Copy thread link	复制线程链接
+Recent threads	最近的线程
+Type to search pull requests	输入以搜索拉取请求
+New thread:	新线程：
+Loading the next step	正在加载下一步
+1 repository	1 个仓库
+Reviews stay off, finish in Settings → Review	评审保持关闭，请在设置 → 评审中完成
+Review tier stays on the platform default, finish in Settings → Review	评审层级保持平台默认值，请在设置 → 评审中完成
+Sign in with GitHub to pick repositories	使用 GitHub 登录以选择仓库
+Checking which repositories Capy can reach	正在检查 Capy 可以访问哪些仓库
+Capy can't reach a repository yet	Capy 还无法访问任何仓库
+An admin of this organization turns reviews on	此组织的管理员开启评审
+Connect GitHub and Capy reviews every pull request	连接 GitHub，Capy 会评审每个拉取请求
+Runs on your plan's credits	使用你套餐的额度运行
+Runs on Capy credits, not your subscription	使用 Capy 额度运行，而不是你的订阅
+Runs on your Capy credits	使用你的 Capy 额度运行
+Uses credits, your subscription doesn't cover reviews	使用额度，你的订阅不覆盖评审
+Uses credits from any plan	使用任何套餐的额度
+Pick how often Capy reviews each repository	选择 Capy 评审每个仓库的频率
+Review tier	评审层级
+Could not start the Slack connection	无法启动 Slack 连接
+Connect Slack	连接 Slack
+Slack is connected	Slack 已连接
+Mention @Capy in a channel	在频道中提及 @Capy
+Capy starts a thread from that message	Capy 会从该消息启动线程
+Replies come back in the Slack thread	回复会回到 Slack 线程
+Pull request cards and status post as the work lands	工作完成时发布拉取请求卡片和状态
+Could not start the Linear connection	无法启动 Linear 连接
+Linear is connected	Linear 已连接
+Assign an issue to Capy	将问题分配给 Capy
+Capy works the issue like a teammate	Capy 像队友一样处理问题
+It reports back in the agent session	它会在代理会话中回报
+Delegate an issue to Capy from Linear	从 Linear 将问题委托给 Capy
+1 session	1 个会话
+Allow and find sessions	允许并查找会话
+Looking for sessions	正在查找会话
+Could not read sessions	无法读取会话
+Some addresses were not invited	部分地址未被邀请
+Send invitations	发送邀请
+Separate addresses with commas or spaces	用逗号或空格分隔地址
+1 invitation sent	已发送 1 份邀请
+They join with one click from the email	他们可以通过邮件一键加入
+Could not send the invitations	无法发送邀请
+Work in your own folders	在你自己的文件夹中工作
+Edits land on your disk as they happen	编辑会实时写入你的磁盘
+Git runs with your own credentials	Git 使用你自己的凭据运行
+Keeps a temporary cloud copy of uncommitted work	保留未提交工作的临时云端副本
+Respects .gitignore	遵循 .gitignore
+Capy moves a thread to the cloud or back when that unblocks the work	当能解除工作阻塞时，Capy 会将线程移到云端或移回
+Off: only you move threads	关闭：只有你可以移动线程
+Close the lid and Capy can carry a thread to the cloud when the work allows it	合上盖子，当工作允许时 Capy 可以将线程带到云端
+Could not save the device settings, finish in Settings → Devices	无法保存设备设置，请在设置 → 设备中完成
+Adjust background	调整背景
+Upload background	上传背景
+Replace background	替换背景
+Make Capy look like yours	让 Capy 看起来像你的风格
+A few things worth turning on	几项值得开启的功能
+All optional, and all in Settings later	全部可选，之后都可以在设置中找到
+Code review is where most teams start	大多数团队从代码评审开始
+Mention @Capy in any channel	在任何频道中提及 @Capy
+Assign issues to Capy	将问题分配给 Capy
+Add them by email	通过邮箱添加他们
+Capy can carry a thread to the cloud	Capy 可以将线程带到云端
+Mode, colors and background	模式、颜色和背景
+Use your ChatGPT plan	使用你的 ChatGPT 套餐
+Copilot Pro or Business	Copilot Pro 或 Business
+Use your SuperGrok plan	使用你的 SuperGrok 套餐
+Use your Claude plan	使用你的 Claude 套餐
+Your default model is now free	你的默认模型现在是免费的
+Could not save the default model	无法保存默认模型
+Bring a model subscription	带上模型订阅
+Capy runs on plans you already pay for	Capy 运行在你已经付费的套餐上
+Continue without a subscription to use free models or Capy credits	不订阅继续使用免费模型或 Capy 额度
+Capy credits cover model use without a subscription	Capy 额度可在没有订阅时覆盖模型使用
+Capy works in the repositories you pick	Capy 在你选择的仓库中工作
+GitHub is connected	GitHub 已连接
+Capy can reach 1 repository	Capy 可以访问 1 个仓库
+Only the repositories you pick	仅你选择的仓库
+Change the list any time from GitHub	随时在 GitHub 中更改列表
+Changes arrive as pull requests	更改以拉取请求形式到达
+Each on its own branch, ready for review	每个更改在各自分支上，准备好评审
+No token on the machine	机器上没有令牌
+Git goes through Capy, tokens stay on our servers	Git 通过 Capy 进行，令牌保留在我们的服务器上
+Already on GitHub	已在 GitHub 上
+Checking GitHub	正在检查 GitHub
+Add account	添加账户
+Something went wrong, try again	出了点问题，请重试
+Could not add this email	无法添加此邮箱
+That code didn't work, check it or send a new one	该代码无效，请检查或发送新代码
+Invited email	受邀邮箱
+Verify email	验证邮箱
+Could not send a verification code	无法发送验证码
+Verification code sent	验证码已发送
+Join an organization	加入组织
+Your team is already on Capy	你的团队已经在使用 Capy
+Only the selected organization is joined	仅加入所选组织
+No invitations available	没有可用的邀请
+Ask an admin to invite you, or start your own workspace instead	请管理员邀请你，或改为创建自己的工作区
+Verify the email you were invited at to see the invitation	验证你受邀时使用的邮箱以查看邀请
+Who is this workspace for?	这个工作区是给谁的？
+You can invite people later either way	无论哪种方式，你之后都可以邀请他人
+Just me	只有我
+Your repos, your plan	你的仓库，你的套餐
+My team	我的团队
+Shared threads and reviews	共享线程和评审
+Have an invite?	有邀请吗？
+You can change both in Settings later	之后都可以在设置中更改
+People you choose	你选择的人
+Starts private, shared on purpose	默认私有，按需共享
+Private threads, projects and Captains	私有线程、项目和 Captain
+Keep it shared	保持共享
+Everything stays visible	所有内容保持可见
+Your plan is active	你的套餐已生效
+Every plan includes monthly usage	每个套餐都包含每月用量
+Pick a plan	选择套餐
+One plan per organization	每个组织一个套餐
+Could not update your name	无法更新你的名字
+Your name	你的名字
+Could not update your profile picture	无法更新你的头像
+Change organization picture	更改组织图片
+Adjust organization picture	调整组织图片
+Could not update the organization picture	无法更新组织图片
+Could not rename the organization	无法重命名组织
+Teammates see this on threads and reviews	队友会在线程和评审中看到此内容
+Shown on your threads and reviews	显示在你的线程和评审中
+What should we call you?	我们该怎么称呼你？
+Unlocks after your first full-price payment	首次全价付款后解锁
+Your credits are on the way	你的额度正在路上
+Added to your organization	已添加到你的组织
+From a friend's referral	来自朋友的推荐
+Could not create the organization	无法创建组织
+This invitation is no longer available	此邀请已不可用
+This organization is no longer available to join	此组织已无法加入
+Could not save sharing, change it in Settings → Organization	无法保存共享设置，请在设置 → 组织中更改
+Could not update the workspace	无法更新工作区
+Could not finish setup, try again	无法完成设置，请重试
+Your trial has started	你的试用已开始
+Setup complete without the trial offer	设置完成，未使用试用优惠
+This organization already used its intro offer, or the offer has no claims remaining	此组织已使用过介绍优惠，或优惠已无名额
+Capy Max added	已添加 Capy Max
+Credits are still processing	额度仍在处理中
+Setup complete without new promotional credits	设置完成，未获得新的促销额度
+This account or organization already claimed a promotion	此账户或组织已领取过促销
+Setup complete without promotional credits	设置完成，未获得促销额度
+This promotion has no claims remaining	此促销已无名额
+This organization already redeemed this promotion	此组织已兑换过此促销
+This promotion could not be redeemed	无法兑换此促销
+The destination organization is no longer eligible	目标组织不再符合条件
+This promotion belongs to another account	此促销属于另一个账户
+This promotion was already claimed	此促销已被领取
+Desktop options	桌面选项
+Trackpad mode	触控板模式
+Lock pointer	锁定指针
+Show stats	显示统计
+View only	仅查看
+Move desktop controls	移动桌面控件
+Type into the desktop	在桌面中输入
+Hide keyboard	隐藏键盘
+Show keyboard	显示键盘
+The desktop canvas is not mounted	桌面画布未挂载
+Could not turn on sound	无法开启声音
+Check that this browser can play sound, then try again	检查此浏览器是否可以播放声音，然后重试
+Could not paste into the desktop	无法粘贴到桌面
+Sound stopped	声音已停止
+Turn sound on again to retry	再次开启声音以重试
+The mint answered for another target	mint 响应了另一个目标
+Agent active	代理活跃
+Another task active	另一个任务活跃
+Input unconfirmed	输入未确认
+Another task is still controlling this Mac	另一个任务仍在控制此 Mac
+Computer use stopped	电脑使用已停止
+Viewing and agent input on this Mac stopped	此 Mac 上的查看和代理输入已停止
+Agent is active	代理活跃
+Agent resumed computer use on this Mac	代理已恢复此 Mac 上的电脑使用
+Machine state unavailable	机器状态不可用
+No machine yet	还没有机器
+Capy starts one when it runs a tool	Capy 在运行工具时会启动一台
+Machine stopped	机器已停止
+Machine is asleep	机器正在休眠
+Wake to start a fresh one, 5 minutes prepaid	唤醒以启动一台新机器，预付 5 分钟
+Wake to watch the desktop, 5 minutes prepaid	唤醒以观看桌面，预付 5 分钟
+Moving the pointer	移动指针
+Pressing a key	按键
+Selecting text	选择文本
+Taking a screenshot	截图
+Reading the window	读取窗口
+Close this tab and open Desktop again once Capy starts a new one	关闭此标签页，等 Capy 启动新机器后再打开桌面
+This machine is gone	此机器已不存在
+Computer use ended	电脑使用已结束
+The live view opens when computer use starts	电脑使用开始时打开实时视图
+Could not stream the screen	无法串流屏幕
+Could not stream this window	无法串流此窗口
+Minimize to picture in picture	最小化为画中画
+Relaunch Capy	重新启动 Capy
+Open settings again	再次打开设置
+Open Screen Recording settings	打开屏幕录制设置
+Could not stop computer use on this Mac	无法停止此 Mac 上的电脑使用
+Viewing stopped; another task is still controlling this Mac	查看已停止；另一个任务仍在控制此 Mac
+Live view failed	实时视图失败
+Machine not responding	机器无响应
+It isn't answering. If it stopped, Capy is restarting it.	它没有响应。如果它已停止，Capy 正在重启它。
+Desktop unavailable	桌面不可用
+The machine is asleep	机器正在休眠
+The machine isn't serving a desktop	机器未提供桌面
+The machine is asleep or runs no desktop	机器正在休眠或未运行桌面
+Click the model to pin a spot	点击模型以固定一个位置
+Comment on this spot	评论此位置
+Could not render the pinned views	无法渲染固定的视图
+Unreadable CAD file	无法读取 CAD 文件
+CAD worker failed	CAD 工作进程失败
+Unreadable Collada document	无法读取 Collada 文档
+No toolpath moves	没有刀具路径移动
+Model has no geometry	模型没有几何体
+No 2D context	没有 2D 上下文
+Could not encode the view	无法编码视图
+Could not read this model	无法读取此模型
+Reset view	重置视图
+Created organization	创建了组织
+Deleted organization	删除了组织
+Restored organization	恢复了组织
+Accepted invitation	接受了邀请
+Revoked invitation	撤销了邀请
+Added email domain	添加了邮箱域名
+Removed email domain	移除了邮箱域名
+Required single sign-on	要求单点登录
+Stopped requiring single sign-on	停止要求单点登录
+Verified email domain with DNS	通过 DNS 验证了邮箱域名
+Email domain lost DNS verification	邮箱域名失去 DNS 验证
+Connected single sign-on	连接了单点登录
+Removed single sign-on	移除了单点登录
+Turned off single sign-on	关闭了单点登录
+Turned on single sign-on	开启了单点登录
+Joined by email domain	通过邮箱域名加入
+Changed role	更改了角色
+Extended two-step deadline	延长了两步验证截止日期
+Removed two-step extension	移除了两步验证延期
+Made owner	设为所有者
+Removed owner	移除了所有者
+Created API key	创建了 API 密钥
+Renamed API key	重命名了 API 密钥
+Revoked API key	撤销了 API 密钥
+Revoked leaked API key	撤销了泄露的 API 密钥
+Renamed device	重命名了设备
+Changed device description	更改了设备描述
+Revoked device	撤销了设备
+Removed device	移除了设备
+Approved device code	批准了设备代码
+Denied device code	拒绝了设备代码
+Changed device access	更改了设备访问权限
+Granted device access	授予了设备访问权限
+Denied device access	拒绝了设备访问权限
+Revoked device access	撤销了设备访问权限
+Changed agent access	更改了代理访问权限
+Approved device plugin hooks	批准了设备插件 Hooks
+Revoked device plugin hooks	撤销了设备插件 Hooks
+Granted agent access	授予了代理访问权限
+Denied agent access	拒绝了代理访问权限
+Revoked agent access	撤销了代理访问权限
+Changed computer use access	更改了电脑使用访问权限
+Granted computer use	授予了电脑使用权限
+Denied computer use	拒绝了电脑使用权限
+Revoked computer use	撤销了电脑使用权限
+Decided device access	决定了设备访问权限
+Allowed to control apps on a teammate's device	允许控制队友设备上的应用
+Set project checkout	设置了项目检出
+Cleared project checkout	清除了项目检出
+Acted on pull request	对拉取请求执行了操作
+Created service user	创建了服务用户
+Updated service user	更新了服务用户
+Disabled service user	禁用了服务用户
+Restored service user	恢复了服务用户
+Granted feature	授予了功能
+Revoked feature	撤销了功能
+Set feature limit	设置了功能限制
+Enabled experiment	启用了实验
+Disabled experiment	禁用了实验
+Changed feature setting	更改了功能设置
+Changed member feature setting	更改了成员功能设置
+Enabled open source allowance	启用了开源额度
+Disabled open source allowance	禁用了开源额度
+Enabled paid continuation	启用了付费延续
+Disabled paid continuation	禁用了付费延续
+Set sponsored allowance	设置了赞助额度
+Removed sponsored allowance	移除了赞助额度
+Restored sponsored allowance	恢复了赞助额度
+Enabled paid fallthrough	启用了付费兜底
+Disabled paid fallthrough	禁用了付费兜底
+Enabled token fee	启用了令牌费用
+Disabled token fee	禁用了令牌费用
+Set token fee rate	设置了令牌费率
+Claimed promo credit	领取了促销额度
+Skipped part of a partner offer	跳过了部分合作伙伴优惠
+Granted credits	授予了额度
+Revoked credits	撤销了额度
+Reserved lifecycle credits	预留了生命周期额度
+Requested lifecycle credit revocation	请求撤销生命周期额度
+Attached enterprise plan	附加了企业套餐
+Detached enterprise plan	移除了企业套餐
+Comped a plan	赠送了套餐
+Revoked a plan comp	撤销了套餐赠送
+Restored a plan comp	恢复了套餐赠送
+Renamed organization	重命名了组织
+Changed organization logo	更改了组织标志
+Set default model	设置了默认模型
+Set title instructions	设置了标题指令
+Enabled personal threads	启用了个人线程
+Disabled personal threads	禁用了个人线程
+Required two-step verification	要求两步验证
+Stopped requiring two-step verification	停止要求两步验证
+Changed the MFA level	更改了 MFA 级别
+Changed when passkey sign-ins without the lock stop counting	更改了无锁通行密钥登录停止计数的时间
+Added a passkey	添加了通行密钥
+Trusted a passkey	信任了通行密钥
+Removed a passkey	移除了通行密钥
+Enabled pull request guides	启用了拉取请求指南
+Disabled pull request guides	禁用了拉取请求指南
+Changed sharing	更改了共享设置
+Set title triggers	设置了标题触发器
+Set subagent limits	设置了子代理限制
+Added model key	添加了模型密钥
+Updated model key	更新了模型密钥
+Removed model key	移除了模型密钥
+Added model connection	添加了模型连接
+Updated model connection	更新了模型连接
+Removed model connection	移除了模型连接
+Set connection models	设置了连接模型
+Reordered connections	重新排序了连接
+Moved connection to organization	将连接移至组织
+Set model fallback	设置了模型回退
+Set member keys	设置了成员密钥
+Set zero data retention models only	设置了仅零数据保留模型
+Changed model setting	更改了模型设置
+Set compaction	设置了压缩
+Reset compaction	重置了压缩
+Connected subscription	连接了订阅
+Replaced subscription	替换了订阅
+Disconnected subscription	断开了订阅
+Updated Slack settings	更新了 Slack 设置
+Connected Slack	连接了 Slack
+Disconnected Slack	断开了 Slack
+Connected Read Slack as you	连接了“以你的身份读取 Slack”
+Disconnected Read Slack as you	断开了“以你的身份读取 Slack”
+Changed Read Slack as you access	更改了“以你的身份读取 Slack”访问权限
+Allowed reading Slack as them	允许以他们的身份读取 Slack
+Denied reading Slack as them	拒绝以他们的身份读取 Slack
+Revoked reading Slack as them	撤销了以他们的身份读取 Slack
+Connected Linear	连接了 Linear
+Updated Linear settings	更新了 Linear 设置
+Disconnected Linear	断开了 Linear
+Connected personal Linear read access	连接了个人 Linear 读取访问
+Disconnected personal Linear read access	断开了个人 Linear 读取访问
+Connected personal Linear write access	连接了个人 Linear 写入访问
+Disconnected personal Linear write access	断开了个人 Linear 写入访问
+Attempted Linear issue priority edit	尝试编辑 Linear 问题优先级
+Finished Linear issue priority edit	完成了 Linear 问题优先级编辑
+Enabled Linear issue sync	启用了 Linear 问题同步
+Disabled Linear issue sync	禁用了 Linear 问题同步
+Enabled Linear priority edits for project team	为项目团队启用了 Linear 优先级编辑
+Disabled Linear priority edits for project team	为项目团队禁用了 Linear 优先级编辑
+Connected Tailscale	连接了 Tailscale
+Disconnected Tailscale	断开了 Tailscale
+Saved Modal credentials	保存了 Modal 凭据
+Removed Modal credentials	移除了 Modal 凭据
+Added cloud credentials	添加了云凭据
+Updated cloud credentials	更新了云凭据
+Removed cloud credentials	移除了云凭据
+Checked cloud credentials	检查了云凭据
+Connected Revyl	连接了 Revyl
+Requested Revyl approval	请求了 Revyl 批准
+Revyl approval declined	Revyl 批准被拒绝
+Revyl approval expired	Revyl 批准已过期
+Invited to Revyl dashboard	邀请到 Revyl 仪表板
+Turned mobile off	关闭了移动端
+Turned mobile on	开启了移动端
+Disconnected Revyl	断开了 Revyl
+Rotated Revyl credential	轮换了 Revyl 凭据
+Linked GitHub installation	关联了 GitHub 安装
+Unlinked GitHub installation	取消关联了 GitHub 安装
+Disconnected GitHub	断开了 GitHub
+Linked dependency reader	关联了依赖读取器
+Disconnected dependency reader	断开了依赖读取器
+Linked secondary GitHub app	关联了辅助 GitHub 应用
+Disconnected secondary GitHub app	断开了辅助 GitHub 应用
+Added MCP server	添加了 MCP 服务器
+Updated MCP server	更新了 MCP 服务器
+Deleted MCP server	删除了 MCP 服务器
+Enabled MCP server	启用了 MCP 服务器
+Disabled MCP server	禁用了 MCP 服务器
+Revealed MCP secret	显示了 MCP 密钥
+Disconnected MCP credential	断开了 MCP 凭据
+Added plugin	添加了插件
+Updated plugin	更新了插件
+Rolled back plugin	回滚了插件
+Enabled plugin	启用了插件
+Disabled plugin	禁用了插件
+Moved plugin	移动了插件
+Removed plugin	移除了插件
+Shared plugin with teammates	与队友共享了插件
+Stopped sharing plugin	停止了插件共享
+Turned plugin on for everyone	为所有人开启了插件
+Turned plugin off for everyone	为所有人关闭了插件
+Connected plugin server	连接了插件服务器
+Disconnected plugin server	断开了插件服务器
+Changed repository review settings	更改了仓库评审设置
+Changed the review approval policy	更改了评审批准策略
+Set review defaults	设置了评审默认值
+Changed review feedback	更改了评审反馈
+Set review author policy	设置了评审作者策略
+Changed own review setting	更改了自己的评审设置
+Set model allowance	设置了模型额度
+Removed model allowance	移除了模型额度
+Created review filter rule	创建了评审过滤规则
+Updated review filter rule	更新了评审过滤规则
+Deleted review filter rule	删除了评审过滤规则
+Added review ignore paths	添加了评审忽略路径
+Updated review ignore paths	更新了评审忽略路径
+Removed review ignore paths	移除了评审忽略路径
+Added review context	添加了评审上下文
+Updated review context	更新了评审上下文
+Deleted review context	删除了评审上下文
+Offered review billing	提供了评审账单
+Took over review billing	接管了评审账单
+Triaged review findings	分诊了评审发现的问题
+Set review route override	设置了评审路由覆盖
+Removed review route override	移除了评审路由覆盖
+Cancelled shadow eval job	取消了影子评估任务
+Generated shadow review comparison report	生成了影子评审对比报告
+Cancelled shadow review comparison report	取消了影子评审对比报告
+Created shadow eval schedule	创建了影子评估计划
+Updated shadow eval schedule	更新了影子评估计划
+Paused shadow eval schedule	暂停了影子评估计划
+Resumed shadow eval schedule	恢复了影子评估计划
+Stopped shadow eval schedule	停止了影子评估计划
+Set review subscription owner	设置了评审订阅所有者
+Created project	创建了项目
+Updated project	更新了项目
