@@ -1,0 +1,236 @@
+# English	Chinese (Simplified)
+Adds nothing to the app yet	尚未向应用添加任何内容
+Draft paused	草稿已暂停
+Only you see this, it updates as Capy edits	仅你可见，Capy 编辑时会更新
+Stopped running in this thread	已在此线程中停止运行
+Fix the errors in this draft, then save it	修复此草稿中的错误，然后保存
+Draft actions	草稿操作
+Delete draft	删除草稿
+Capy keeps this version after the thread ends, no repository needed	线程结束后 Capy 会保留此版本，无需仓库
+Visible only to you, change this any time from its page	仅你可见，可随时从其页面更改
+What it does	它的作用
+It closes here, the file stays in the workspace, ask Capy to preview it again to bring it back	它会在此关闭，文件保留在工作区，请 Capy 再次预览以将其带回
+Draft deleted	草稿已删除
+Could not save this draft	无法保存此草稿
+Images are not available here	此处无法使用图片
+The image could not load	图片无法加载
+Image could not be decoded	图片无法解码
+Open row	打开行
+It adds commands only. Run them from the command menu.	它仅添加命令。请从命令菜单运行它们。
+A component received props it cannot render	组件收到了无法渲染的 props
+Chart content must be used within a ChartContainer	图表内容必须在 ChartContainer 内使用
+Chart values, arrow keys move between points	图表值，方向键在点之间移动
+Dropped a preview guest answer	丢弃了预览访客回答
+Dropped a preview guest event	丢弃了预览访客事件
+Resize developer tools	调整开发者工具大小
+PreviewGuests is not mounted above this view	PreviewGuests 未挂载在此视图上方
+Edit setup	编辑设置
+Workload Identity Federation, no keys stored	工作负载身份联合，不存储密钥
+IAM roles with web identity, no keys stored	使用 Web 身份的 IAM 角色，不存储密钥
+HashiCorp Vault JWT auth, no keys stored	HashiCorp Vault JWT 身份验证，不存储密钥
+Entra workload identity federation, no keys stored	Entra 工作负载身份联合，不存储密钥
+turbo reads your Vercel team's Remote Cache, no keys stored	turbo 读取你 Vercel 团队的 Remote Cache，不存储密钥
+Any vendor that trusts a custom OIDC provider, no keys stored	任何信任自定义 OIDC 提供商的供应商，不存储密钥
+subject pattern	主题模式
+Example token	示例令牌
+Paper connected	Paper 已连接
+Paper connection canceled	Paper 连接已取消
+Could not start the Paper connection	无法启动 Paper 连接
+Connect Paper	连接 Paper
+Connect your Paper account and Capy can open, read, and edit your design files, with the canvas shown live in the thread as it works	连接你的 Paper 账户，Capy 可以打开、读取和编辑你的设计文件，并在工作时在线程中实时显示画布
+Paper is not configured in this environment	此环境中未配置 Paper
+Personal Paper account	个人 Paper 账户
+Paper account actions	Paper 账户操作
+Could not disconnect Paper	无法断开 Paper
+in Safari	在 Safari 中
+, then	，然后
+How to add	如何添加
+Enable on this device	在此设备上启用
+Push on this device	在此设备上推送
+Could not remove the device	无法移除设备
+Could not turn off push on this device	无法关闭此设备上的推送
+Could not turn on push on this device	无法开启此设备上的推送
+Allow notifications for this site to turn on push	允许此站点的通知以开启推送
+Pull request pushed	拉取请求已推送
+Workflow run	工作流运行
+Issue comment	问题评论
+Review comment	评审评论
+Review thread	评审线程
+Done pressed on the desktop	在桌面上按下了完成
+Capy stopped waiting on the desktop	Capy 停止在桌面上等待
+A member	成员
+The model isn't replying	模型未回复
+Request rejected	请求被拒绝
+Model unavailable	模型不可用
+Provider error	提供商错误
+Model error	模型错误
+Out of credits	额度不足
+Model not in plan	模型不在套餐中
+Machine couldn't start	机器无法启动
+Screen Recording	屏幕录制
+Set up computer use	设置电脑使用
+Lets Capy click and type in apps	允许 Capy 在应用中点击和输入
+Lets Capy show live windows and take screenshots	允许 Capy 显示实时窗口并截图
+Lets Capy show live windows and take screenshots, reopen Capy after allowing	允许 Capy 显示实时窗口并截图，允许后请重新打开 Capy
+Open on Mac	在 Mac 上打开
+Open computer use setup	打开电脑使用设置
+This link is incomplete	此链接不完整
+Open the link from the email again	请再次打开邮件中的链接
+Your account is locked	你的账户已锁定
+Capy support will contact you	Capy 支持会联系你
+If it wasn't you, we'll lock your account	如果不是你，我们会锁定你的账户
+Capy could not file this report, contact support	Capy 无法提交此报告，请联系支持
+This wasn't me	不是我
+If you added it, you can close this page	如果是你添加的，可以关闭此页面
+Retries hammer the API right after a deploy, can you cap the backoff and add jitter?	部署后重试会猛击 API，你能限制退避并添加抖动吗？
+38 passed	38 项通过
+Cap retry backoff	限制重试退避
+Billing page empty state	账单页面空状态
+Flaky reconnect test	不稳定的重连测试
+Bump Node to 24	将 Node 升级到 24
+Cap retry backoff after deploys	限制部署后的重试退避
+Ask for follow-up changes	请求后续更改
+Verification failed	验证失败
+The link is invalid or was already used, request a new one	链接无效或已被使用，请请求新链接
+Link expired	链接已过期
+The verification link has expired, request a new one	验证链接已过期，请请求新链接
+Different device	不同设备
+Open the link on the same device and browser you started from	在你开始使用的同一设备和浏览器上打开链接
+Return to sign up	返回注册
+Verifying your email	正在验证你的邮箱
+Open to view	打开以查看
+PDF document	PDF 文档
+Open to view pages	打开以查看页面
+3D model	3D 模型
+Word document	Word 文档
+Open to read	打开以阅读
+Open to play	打开以播放
+No preview for this file type	此文件类型没有预览
+This also deletes everything inside the selected folders	这也会删除所选文件夹内的所有内容
+This removes the selected files from Drive	这会从 Drive 中移除所选文件
+All kinds	所有类型
+From Captains	来自 Captain
+Clear date filter	清除日期过滤器
+Previous 7 days	过去 7 天
+Files deleted	文件已删除
+No longer shared	不再共享
+A draft until you save it	保存前为草稿
+Lives in its thread until you save it	保存前仅存在于其线程中
+Loading plugins and MCP servers	正在加载插件和 MCP 服务器
+Search plugins and MCP servers	搜索插件和 MCP 服务器
+Capy could not fetch that repository	Capy 无法获取该仓库
+Repository or subfolder URL, like github.com/org/repo/tree/main/plugin	仓库或子文件夹 URL，例如 github.com/org/repo/tree/main/plugin
+Close preview	关闭预览
+Previous item	上一项
+Next item	下一项
+Web default model saved	Web 默认模型已保存
+Set by your pick in the home composer	由你在主页输入框中的选择设置
+Could not save your web default model	无法保存你的 Web 默认模型
+Organization default model saved	组织默认模型已保存
+Could not save the organization default model	无法保存组织默认模型
+Used when nobody picks a model	无人选择模型时使用
+Web default	Web 默认
+Startup failed	启动失败
+Check results	检查结果
+Find in checks	在检查中查找
+Open thread panel	打开线程面板
+Failed to start thread	启动线程失败
+Chat with Capy about this pull request	就此拉取请求与 Capy 聊天
+Back to pull requests	返回拉取请求
+Pull request not synced yet	拉取请求尚未同步
+It will appear once Capy syncs it from GitHub	Capy 从 GitHub 同步后会显示
+Check your access and try again	检查你的访问权限并重试
+A password or email code alone signs you in again, and your authenticator app and recovery codes stop working	仅凭密码或邮箱验证码即可再次登录，你的身份验证器应用和恢复代码将停止工作
+Stop password and email code sign-ins for your account, and your authenticator app stops working	停止你账户的密码和邮箱验证码登录，你的身份验证器应用将停止工作
+Set up an authenticator app to turn this on	设置身份验证器应用以开启此功能
+Only passkeys will sign you in, in every organization and app, and if you lose every passkey only Capy support can restore your account	只有通行密钥可以登录，适用于每个组织和应用；如果你丢失所有通行密钥，只有 Capy 支持可以恢复你的账户
+Your password and email codes keep working, and you can require a passkey later on this page	你的密码和邮箱验证码继续有效，你可以稍后在此页面要求通行密钥
+Your password and email codes will sign you in to Capy again, and your recovery codes stop working	你的密码和邮箱验证码将再次用于登录 Capy，你的恢复代码将停止工作
+Passkey removed	通行密钥已移除
+Could not reach Capy, check your connection	无法连接 Capy，请检查连接
+Capy sent a response this app could not read	Capy 发送了此应用无法读取的响应
+Capy sent an empty response	Capy 发送了空响应
+This message could not be encoded for sending	此消息无法编码发送
+This request went to an invalid address	此请求发往了无效地址
+Your own keys are not enabled for this organization	你的组织未启用你自己的密钥
+Request a new link from	请求新链接自
+Checking your	正在检查你的
+Link this	关联此
+Messages it sends to Capy will run as you in	它发送给 Capy 的消息将以你的身份运行于
+, with your projects and connected accounts	，使用你的项目和已连接账户
+Continue only for your own	仅为你自己的账户继续
+Service user created	服务用户已创建
+Could not create service user	无法创建服务用户
+(disabled)	（已禁用）
+Could not create API key	无法创建 API 密钥
+Principal unavailable	主体不可用
+Imported key	已导入密钥
+VS Code	VS Code
+VS Code Insiders	VS Code Insiders
+IntelliJ IDEA	IntelliJ IDEA
+Sublime Text	Sublime Text
+Open in default app	在默认应用中打开
+Show in File Explorer	在文件资源管理器中显示
+your organization's key	你组织的密钥
+with the Responses API	使用 Responses API
+80% of context	上下文 80%
+openai compatible	OpenAI 兼容
+Capy could not load this data	Capy 无法加载此数据
+Store client unavailable	存储客户端不可用
+Plugin no longer available to you, request refused	插件已不再对你可用，请求被拒绝
+Could not send the request, try again	无法发送请求，请重试
+Plugin no longer available to you, MCP call refused	插件已不再对你可用，MCP 调用被拒绝
+Could not finish the MCP call, try again	无法完成 MCP 调用，请重试
+Remove icon	移除图标
+Update with current filters	使用当前过滤器更新
+Delete view	删除视图
+Save view	保存视图
+Last week	上周
+Last month	上个月
+Every project	所有项目
+Your instructions	你的指令
+Every thread you start, in every project	你启动的每个线程，在每个项目中
+Only you, only here	仅你，仅此处
+Threads read the first	线程首先读取
+Detect customer bug reports in Slack, investigate impact, and prepare a verified fix path	在 Slack 中检测客户错误报告，调查影响并准备经验证的修复路径
+Run when a customer reports a credible product bug, regression, crash, data issue, or broken workflow. Skip support questions, feature requests, status pings, and general feedback without a concrete failure.	当客户报告可信的产品错误、回归、崩溃、数据问题或工作流损坏时运行。跳过支持问题、功能请求、状态询问以及没有具体故障的一般反馈。
+Run for implementation-ready engineering issues with enough acceptance criteria to begin work.	用于具备足够验收标准、可以开始工作的工程问题。
+Run when the issue has enough stack trace or event context to investigate a product defect. Skip noisy low-severity events without actionable code context.	当问题有足够的堆栈跟踪或事件上下文以调查产品缺陷时运行。跳过没有可操作代码上下文的低严重性噪声事件。
+Run when the webhook payload represents an actionable incident, bug, support escalation, release signal, or engineering task. Skip heartbeats, acknowledgements, analytics noise, and malformed payloads.	当 Webhook 负载代表可操作的事件、错误、支持升级、发布信号或工程任务时运行。跳过心跳、确认、分析噪声和格式错误的负载。
+Thread title	线程标题
+Could not save the variables to the project	无法将变量保存到项目
+project variables failed	项目变量失败
+Thread created, but Slack linking failed	线程已创建，但 Slack 关联失败
+Keep on top	保持置顶
+Stop keeping on top	停止置顶
+Diagram not found	未找到图表
+Could not draw this diagram	无法绘制此图表
+Loading diagram	正在加载图表
+Every thread in the organization	组织中的每个线程
+Only your threads	仅你的线程
+This Captain and its crew	此 Captain 及其团队
+This automation's runs	此自动化的运行
+File count	文件数
+No matching states	没有匹配的状态
+No matching priorities	没有匹配的优先级
+No labels	没有标签
+Retry loading labels	重试加载标签
+Type a name to create a label	输入名称以创建标签
+Could not encode the frame	无法编码帧
+Start without a project	不选择项目直接开始
+Create a Captain	创建 Captain
+YC Bookface	YC Bookface
+This account already used a credit offer, so this adds Max only	此账户已使用过额度优惠，因此仅添加 Max
+Claim deal	领取优惠
+The deal belongs to one organization and cannot be moved	此优惠属于一个组织且无法移动
+Could not claim this offer	无法领取此优惠
+More selection actions	更多选择操作
+Selection actions	选择操作
+Capy's response	Capy 的回复
+Thread transcript	线程对话记录
+Quote from Capy	引用 Capy
+Slack access Capy asked for from this thread. Slack is read only	Capy 从此线程请求的 Slack 访问权限。Slack 为只读
+Stop this thread on	停止此线程于
+Future turns and machine time bill you	未来的轮次和机器时间将向你计费
+Capy runs on your model access, preferences, memory, and git identity	Capy 使用你的模型访问、偏好设置、记忆和 Git 身份运行
+Taking over	正在接管

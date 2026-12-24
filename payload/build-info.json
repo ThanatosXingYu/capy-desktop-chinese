@@ -3,7 +3,7 @@
   "supportedAppVersions": [
     "0.13.3"
   ],
-  "dictCount": 8267,
+  "dictCount": 8502,
   "ruleCount": 247,
   "mainCount": 203,
   "mainRuleCount": 40,
@@ -27,6 +27,7 @@
     "batch-17.tsv",
     "batch-18.tsv",
     "batch-19.tsv",
-    "batch-20.tsv"
+    "batch-20.tsv",
+    "batch-21.tsv"
   ]
 }
