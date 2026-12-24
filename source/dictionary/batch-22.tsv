@@ -1,0 +1,642 @@
+# English	Chinese (Simplified)
+Starting machine	正在启动机器
+Setting up machine	正在设置机器
+Keep awake 4h	保持唤醒 4 小时
+Realtime needs a store client that manages the socket	实时功能需要管理套接字的存储客户端
+Replace key	替换密钥
+Luna Reserve	Luna Reserve
+A mediaType must be 1-255 printable ASCII characters without whitespace	mediaType 必须是 1-255 个不含空白的可打印 ASCII 字符
+An upload declares at least one file	上传至少声明一个文件
+Invalid machine file range	无效的机器文件范围
+Capy Lite	Capy Lite
+Capy Pro	Capy Pro
+Your plan runs no cloud machines	你的套餐不包含云机器
+Under a minute	不到一分钟
+review credits	评审额度
+Under 1 left	剩余不足 1
+No machine minutes left, paid from your balance	机器分钟已用完，将从余额扣费
+Under 1 h	不足 1 小时
+Free with ads	免费（含广告）
+Paused at your cap	已达到上限并暂停
+Press Space to pick up. Use the arrow keys to move, Space to drop, Escape to cancel.	按空格键拾取。方向键移动，空格键放下，Esc 取消。
+SortableHandle renders inside SortableRowProvider	SortableHandle 必须在 SortableRowProvider 内渲染
+The free	免费的
+Extra high	超高
+Free on Capy	Capy 上免费
+Input and output per 1M tokens	每 100 万 token 的输入和输出
+Back to models	返回模型
+Input per 1M	每 100 万输入
+Output per 1M	每 100 万输出
+Add to favorites	添加到收藏
+Previous plan	上一个套餐
+By route	按路由
+By provider	按提供商
+Group by provider	按提供商分组
+Group by route	按路由分组
+Capy uses the first account in your order that has usage left	Capy 使用你排序中第一个仍有剩余用量的账户
+Out until	用尽至
+$1 first week	首周 $1
+Add credits or pick a plan	添加额度或选择套餐
+Put Capy to work	让 Capy 开始工作
+Your organization is out of machine minutes	你的组织机器分钟已用完
+Cloud machines need credits	云机器需要额度
+Pick a model with no usage charge, cloud machine time still needs credits or a plan	选择不收取用量费用的模型，云机器时间仍需额度或套餐
+Pick a model with no usage charge	选择不收取用量费用的模型
+Billing interval	计费周期
+Only owners and admins can change the plan, ask one of them to upgrade	只有所有者和管理员可以更改套餐，请他们之一升级
+No machine minutes on your own computer.	在你自己的电脑上没有机器分钟。
+Another purchase is still processing, try again in a minute	另一笔购买仍在处理中，请一分钟后再试
+Purchase already submitted, finish any open payment page then check back	购买已提交，请完成任何打开的支付页面后再查看
+Purchase already submitted, check your balance and invoices before buying again	购买已提交，再次购买前请检查余额和发票
+Starts when you finish setup, no card needed	完成设置后开始，无需银行卡
+Hours left	剩余小时
+Reviews left	剩余评审
+Paper Shaders: parent element must be an HTMLElement	Paper Shaders：父元素必须是 HTMLElement
+Paper Shaders: WebGL is not supported in this browser	Paper Shaders：此浏览器不支持 WebGL
+Tried to render before program or gl was initialized	在 program 或 gl 初始化之前尝试渲染
+Paper Shaders: WebGL error when uploading texture:	Paper Shaders：上传纹理时出现 WebGL 错误：
+An error occurred compiling the shaders:	编译着色器时出错：
+Unable to initialize the shader program:	无法初始化着色器程序：
+Unsupported color format	不支持的颜色格式
+Invalid hex color	无效的十六进制颜色
+in the last 30 days	在过去 30 天内
+Covers the	覆盖
+Covers all	覆盖全部
+Covers the review you ran	覆盖你运行的评审
+Covers about	约覆盖
+reviews at Medium effort	次中等强度评审
+On top of everything above, $	在上述所有内容之上，$
+On top of everything above	在上述所有内容之上
+Down from $	原价 $
+The full Max $	完整的 Max $
+allowance starts today: $	额度今天开始：$
+of model usage,	的模型用量，
+New Capy	新 Capy
+, starts today	，今天开始
+Nothing to pay today	今天无需付款
+Your billing date stays the same	你的账单日期保持不变
+, now including	，现在包含
+Every month,	每月，
+About this much less a month	每月大约少这么多
+, extra credits at $1 per 1,000	，额外额度每 1,000 为 $1
+How we worked this out	我们如何计算
+From your usage	根据你的用量
+Stay on	继续使用
+, nothing changes today	，今天不会有任何变化
+The new	新的
+review credits are yours from today	评审额度从今天起归你所有
+You stay on	你继续使用
+until then, and nothing changes today	直到那时，今天不会有任何变化
+Your credits carried over	你的额度已结转
+, same price	，价格不变
+in Billing before	之前在账单中
+Switch to new Capy	切换到新 Capy
+Free now includes	免费版现在包含
+an organization admin	组织管理员
+Payment failed, update your card	支付失败，请更新银行卡
+Could not start the card update	无法启动银行卡更新
+Your card was declined	你的银行卡被拒绝
+Try another card	尝试另一张卡
+Captains run swarms toward goals you approve, a calmer redesign, Find across chat, diffs, and terminals, and a faster web app	Captain 朝着你批准的目标运行团队，更沉稳的重新设计，在聊天、差异和终端中查找，以及更快的 Web 应用
+Swarms and Captain goals	团队与 Captain 目标
+Refreshed design system	焕新的设计系统
+Find and pasted keys	查找与粘贴的密钥
+Use **Find** with **Match case** in chat, diffs, and terminals, and store a pasted API key as a variable with **Store for this thread**	在聊天、差异和终端中使用带**区分大小写**的**查找**，并用**为此线程存储**将粘贴的 API 密钥存为变量
+A faster web app	更快的 Web 应用
+The web app loads about a third less code at startup, streaming replies render about twice as fast, and Review settings load in under 100 ms	Web 应用启动时加载的代码减少约三分之一，流式回复渲染速度约提升一倍，评审设置加载时间低于 100 毫秒
+Captains that work like a group chat, smoother scrolling and faster diffs, a faster agent and Drive, and Design Mode on desktop	像群聊一样工作的 Captain，更流畅的滚动和更快的差异，更快的代理和 Drive，以及桌面端的设计模式
+Captains v2	Captain v2
+Talk with your Captain and its crew in a group chat with reactions and replies, and answer every request in one **Needs you** card	在群聊中与你的 Captain 及其团队交流，支持表情回应和回复，并在一张**需要你**卡片中回答每个请求
+Smoother chat, faster diffs	更流畅的聊天，更快的差异
+Long threads scroll about twice as smoothly, large diffs open up to 5 times faster, and the app stays light with many tabs open	长线程滚动流畅度约提升一倍，大型差异打开速度最高提升 5 倍，打开多个标签页时应用依然轻快
+Faster agent and Capy Drive	更快的代理和 Capy Drive
+Capy runs independent commands in parallel and reads more of their output, and Capy Drive holds up to 1 TB with 30 days of history	Capy 并行运行独立命令并读取更多输出，Capy Drive 支持高达 1 TB 和 30 天历史记录
+Design Mode and computer use	设计模式与电脑使用
+Freeze a preview in the desktop app to pin notes on its elements, and the cloud browser and Mac window streaming are faster	在桌面应用中冻结预览以在其元素上固定注释，云浏览器和 Mac 窗口流式传输更快
+About 60% less built-in prompt per thread, one card for everything Capy needs from you, computer use on Mac and Linux, and clearer retries	每个线程的内置提示减少约 60%，一张卡片承载 Capy 需要你处理的所有事项，Mac 和 Linux 上的电脑使用，以及更清晰的重试
+Token efficiency	Token 效率
+An ordinary thread starts with about 60% less built-in prompt, and compaction on a ChatGPT or Codex subscription reuses the prompt cache more often	普通线程启动时的内置提示减少约 60%，ChatGPT 或 Codex 订阅上的压缩会更频繁地复用提示缓存
+One Needs you card	一张需要你卡片
+Every question, decision, and step Capy needs from you is in one card above the composer, and you can answer it from the keyboard	Capy 需要你处理的每个问题、决策和步骤都在输入框上方的一张卡片中，你可以用键盘回答
+Computer use on Mac and Linux	Mac 和 Linux 上的电脑使用
+Turn on **Computer use** for a paired Mac or Linux computer, and watch Capy work in its apps from a floating view	为配对的 Mac 或 Linux 电脑开启**电脑使用**，从浮动视图观看 Capy 在其应用中的工作
+Clearer retries, steadier app	更清晰的重试，更稳定的应用
+The **Thinking** row names a busy provider and how long Capy has been retrying, and pages stay still while they load	**思考**行会指明繁忙的提供商以及 Capy 已重试多久，页面在加载时保持稳定
+A board for your issues, Drive files you can edit in a thread, a faster app and threads, and more from Capy in Slack	问题看板，可在线程中编辑的 Drive 文件，更快的应用和线程，以及 Slack 中更多来自 Capy 的功能
+Issues board	问题看板
+See your issues in a column for each status, drag one or several to change their status, and save the filters you use as views	按状态分列查看你的问题，拖动一个或多个以更改状态，并将常用过滤器保存为视图
+Drive in the side pane	侧边栏中的 Drive
+Faster app and threads	更快的应用和线程
+The desktop app uses less memory, machines are ready sooner, and long threads open, stream, and scroll without freezing	桌面应用占用更少内存，机器更快就绪，长线程打开、流式传输和滚动不再卡顿
+More from Capy in Slack	Slack 中更多来自 Capy 的功能
+Capy can message you directly, wait for reactions, edit its own messages, and turn on auto-merge from a pull request card	Capy 可以直接给你发消息、等待表情回应、编辑自己的消息，并从拉取请求卡片开启自动合并
+Thread previews under project headings, two-step sign-in on desktop with Google and SSO, and threads that hold your place	项目标题下的线程预览，桌面端使用 Google 和 SSO 的两步登录，以及记住你位置的线程
+Previews under project headings	项目标题下的预览
+Threads hold your place	线程记住你的位置
+Captains and threads in one sidebar, threads grouped by project or folder, and a passkey as your second step at sign-in	Captain 和线程在同一侧边栏，线程按项目或文件夹分组，登录第二步可使用通行密钥
+Captains and threads together	Captain 和线程合一
+Group threads your way	按你的方式分组线程
+Passkeys for two-step sign-in	两步登录的通行密钥
+A sidebar that opens on your Captains, a model picker with favorites, threads that move between your computers, and SAML single sign-on	打开即显示 Captain 的侧边栏，带收藏的模型选择器，可在你的电脑之间移动的线程，以及 SAML 单点登录
+A Captains-first sidebar	Captain 优先的侧边栏
+The sidebar opens on your Captains and what each one needs from you, and **Threads** is one click away with **Working** and **Settled**	侧边栏打开即显示你的 Captain 以及每个 Captain 需要你处理的事项，**线程**一键可达，含**进行中**和**已结束**
+Favorite models	收藏模型
+Single sign-on and passkeys	单点登录与通行密钥
+Admins connect Okta, Microsoft Entra ID, or any SAML provider themselves, and you can require a passkey to sign in	管理员可自行连接 Okta、Microsoft Entra ID 或任何 SAML 提供商，你可以要求使用通行密钥登录
+Split panes, SSO and passkeys, and comments on images and videos	分屏、SSO 与通行密钥，以及图片和视频评论
+Split panes, single sign-on and passkeys for organizations, and comments on images and videos	分屏、组织的单点登录与通行密钥，以及图片和视频评论
+Split panes	分屏
+Admins connect Google Workspace on a verified domain and require two-step verification, and anyone can sign in with a passkey	管理员可在已验证域名上连接 Google Workspace 并要求两步验证，任何人都可以使用通行密钥登录
+Comments on images and videos	图片和视频评论
+Pin a spot or box an area on an image or a video frame, and send every note to Capy in one message	在图片或视频帧上固定一个点或框选区域，并将每条注释一次性发送给 Capy
+Dock CLI on Windows	Windows 上的 Dock CLI
+Captains and Issues for everyone, the Dock CLI for running threads on your own servers, a context breakdown, and better requests	面向所有人的 Captain 和问题，用于在你自己的服务器上运行线程的 Dock CLI，上下文明细，以及更好的请求
+Every organization gets Captains, which run a crew of threads, and **Issues**, with filters, full-text search, labels, and due dates	每个组织都获得 Captain（运行一组线程）和**问题**，支持过滤器、全文搜索、标签和截止日期
+Dock CLI	Dock CLI
+Run Capy headless on a Linux, macOS, or Windows machine with the capy dock command, and start threads on it from anywhere, with no desktop app	使用 capy dock 命令在 Linux、macOS 或 Windows 机器上无界面运行 Capy，并可从任何地方在其上启动线程，无需桌面应用
+Context breakdown	上下文明细
+See what a new thread loads and how much of the context window it uses, and edit it on the **Instructions** and **Skills** pages	查看新线程加载的内容及其占用的上下文窗口比例，并在**指令**和**技能**页面编辑
+Better requests	更好的请求
+When Capy needs something from you, it says exactly what, and the request stays open until you answer or dismiss it	当 Capy 需要你提供某些内容时，会明确说明，请求会保持打开直到你回答或关闭
+Explore for plugins, skills, and themes, themes that carry the whole look, and Drive files with versions and compare	探索插件、技能和主题，主题承载整体外观，以及带版本和比较的 Drive 文件
+Find plugins, skills, and themes on the **Explore** page, set one up in a project, and publish a theme of your own	在**探索**页面查找插件、技能和主题，在项目中设置，并发布你自己的主题
+A theme carries its colors, dashboard background, and effect, and your appearance follows you to every device	主题包含其颜色、仪表板背景和效果，你的外观会跟随你到每台设备
+Files and Drive	文件与 Drive
+Faster Drive	更快的 Drive
+Claude plan usage, OIDC cloud access, automations in private threads, and your own MCP accounts	Claude 套餐用量、OIDC 云访问、私有线程中的自动化，以及你自己的 MCP 账户
+Claude plan usage	Claude 套餐用量
+OIDC cloud access	OIDC 云访问
+Automations in private threads	私有线程中的自动化
+Run an automation inside a private thread, edit its description and trigger pattern, and keep its Slack posts quiet	在私有线程中运行自动化，编辑其描述和触发模式，并保持其 Slack 帖子静默
+Your own MCP accounts	你自己的 MCP 账户
+Spreadsheets and 3D files in the file viewer, folder projects on any paired machine, a Shared view in Drive, and labels on pull requests	文件查看器中的电子表格和 3D 文件，任何配对机器上的文件夹项目，Drive 中的共享视图，以及拉取请求标签
+Spreadsheets and 3D files	电子表格和 3D 文件
+CSV files and workbooks open as tables, and CAD files, 3D models, and G-code open in the 3D viewer	CSV 文件和工作簿以表格打开，CAD 文件、3D 模型和 G-code 在 3D 查看器中打开
+Projects from any machine	来自任何机器的项目
+Shared links in Drive	Drive 中的共享链接
+Labels and previews	标签和预览
+Private threads and projects, Compact at for each thread, faster long sessions on GPT models, and a new thread chat	私有线程和项目，每个线程的 Compact at，GPT 模型上更快的长会话，以及新的线程聊天
+Keep a thread or a project to the people you choose, and a teammate who opens it can ask for access	将线程或项目限制在你选择的人范围内，打开它的队友可以请求访问
+Compact at, per thread	每个线程的 Compact at
+Faster GPT sessions	更快的 GPT 会话
+A new thread chat	新的线程聊天
+Replies split into sections you can reply to, and a message you send while Capy works steers it	回复分为可回复的多个部分，你在 Capy 工作时发送的消息会引导它
+Connect your Paper account, and Capy reads and edits your design files in any thread	连接你的 Paper 账户，Capy 可在任何线程中读取和编辑你的设计文件
+The canvas beside the thread	线程旁的画布
+Plugins from the Capy marketplace, a guide on every reviewed pull request, and your own models on a provider key	来自 Capy 市场的插件，每个已评审拉取请求上的指南，以及使用提供商密钥的自定义模型
+Add a plugin from the **Marketplace**, and its MCP servers and skills are ready in every thread	从**市场**添加插件，其 MCP 服务器和技能在每个线程中都可用
+Guided review	引导式评审
+Custom models	自定义模型
+Threads without a project	无项目的线程
+Tasks are now subagents, the GPT-6 models get their full context on Codex, the desktop app starts faster, and Billing shows machine memory	任务现在称为子代理，GPT-6 模型在 Codex 上获得完整上下文，桌面应用启动更快，账单显示机器内存
+Full GPT-6 context on Codex	Codex 上的完整 GPT-6 上下文
+Faster startup	更快的启动
+Machine memory on Billing	账单中的机器内存
+Push notifications in your browser, free models on This Mac without a plan, threads that move back from the cloud, and fixes	浏览器中的推送通知，此 Mac 上无需套餐的免费模型，从云端移回的线程，以及修复
+Push notifications	推送通知
+Free models on This Mac	此 Mac 上的免费模型
+Return to your Mac	返回你的 Mac
+Linear automation triggers	Linear 自动化触发器
+Fixes for organization switching, phones, and the pull request tab, plus sidebar pull request status and thread menu shortcuts	修复组织切换、手机和拉取请求标签页，以及侧边栏拉取请求状态和线程菜单快捷键
+Organization switch stays put	组织切换保持稳定
+Pull request status in the sidebar	侧边栏中的拉取请求状态
+Thread menu shortcuts	线程菜单快捷键
+Phone layout fixes	手机布局修复
+Tables scroll sideways with the first column pinned, and list rows open their detail page on a phone	表格横向滚动时固定第一列，列表行在手机上打开其详情页
+Ordered model connections, reviews from the pull view, and filters in the command menu	有序模型连接、从拉取视图评审，以及命令菜单中的过滤器
+Model connections	模型连接
+Review pull requests in Capy	在 Capy 中评审拉取请求
+A **Review** button in the pull view comments, requests changes, or approves as you, and each file carries a **Reviewed** checkbox	拉取视图中的**评审**按钮以你的身份评论、请求更改或批准，每个文件都有**已评审**复选框
+Command menu filters	命令菜单过滤器
+Edit a sent message	编辑已发送的消息
+MCP server pages, background file transfers, and keep awake on Mac	MCP 服务器页面、后台文件传输，以及 Mac 上的保持唤醒
+MCP server pages	MCP 服务器页面
+The **MCP** page adds a server by URL or command and shows its tools, health, and owner	**MCP** 页面可通过 URL 或命令添加服务器，并显示其工具、健康状态和所有者
+Background file transfers	后台文件传输
+Keep awake on Mac	Mac 上的保持唤醒
+Desktop notifications for threads that finish or need you, and review actions on local pull requests	线程完成或需要你时的桌面通知，以及本地拉取请求上的评审操作
+Local pull request review	本地拉取请求评审
+A **Diff** tab and ready, draft, close, reopen, and merge actions on local pull requests	本地拉取请求上的**差异**标签页以及就绪、草稿、关闭、重新打开和合并操作
+Linux window fixes	Linux 窗口修复
+The Capy icon and name in the dock, and the window on Wayland	停靠栏中的 Capy 图标和名称，以及 Wayland 上的窗口
+Linux sign-in and updates	Linux 登录和更新
+The desktop app for macOS, Windows, and Linux, with threads that run in folders on your own machine	适用于 macOS、Windows 和 Linux 的桌面应用，线程在你自己的机器上的文件夹中运行
+Threads in local folders	本地文件夹中的线程
+Signed builds for macOS and Windows, and an AppImage and .deb for Linux on x64 and arm64	macOS 和 Windows 的签名构建，以及适用于 x64 和 arm64 Linux 的 AppImage 和 .deb
+One cloud machine per thread	每个线程一台云机器
+CI and review follow-up	CI 和评审跟进
+A thread wakes on CI results, review comments, and merges on its pull requests	线程会在其拉取请求的 CI 结果、评审评论和合并时唤醒
+Download the app	下载应用
+Runs on your machine	在你的机器上运行
+Seamless cloud handoff	无缝云端交接
+Import your Claude Code and Codex threads	导入你的 Claude Code 和 Codex 线程
+Welcome to Capy Desktop	欢迎使用 Capy Desktop
+Capy Desktop is available now!	Capy Desktop 现已可用！
+All releases	所有版本
+Dismiss announcement	关闭公告
+This offer is no longer available	此优惠已不再可用
+Could not switch your plan, try again in a moment	无法切换套餐，请稍后再试
+, open the offer	，打开优惠
+Save $	节省 $
+machine minutes, same price	机器分钟，价格不变
+About $	约 $
+Dismiss offer	关闭优惠
+, cancel anytime	，可随时取消
+Plans are unavailable right now, try again in a moment	套餐当前不可用，请稍后再试
+Reviews on every PR	每个 PR 上的评审
+Agent machines	代理机器
+Monthly credits, buy more anytime	每月额度，可随时购买更多
+Buy credits anytime	随时购买额度
+This is your current plan	这是你当前的套餐
+, past this machine time is paid from your credits	，超出此部分的机器时间从你的额度扣费
+Review effort	评审强度
+No charge preview	免费预览
+Plan change failed	套餐更改失败
+billed monthly	按月计费
+Card form unavailable, try again	银行卡表单不可用，请重试
+Capy Max monthly amount	Capy Max 每月金额
+Your comp already covers this tier	你的赠送已覆盖此层级
+Switch to new Capy Max	切换到新 Capy Max
+Current plan	当前套餐
+Included in comp	已包含在赠送中
+Switch to new Capy Lite	切换到新 Capy Lite
+The $1 first week is on monthly only	$1 首周仅限按月计费
+Switch to new Capy Pro	切换到新 Capy Pro
+Purchase status unknown, retry this amount or check invoices	购买状态未知，请重试此金额或检查发票
+Plans include monthly usage credits	套餐包含每月用量额度
+Plans include monthly usage, switch anytime	套餐包含每月用量，可随时切换
+Upgrade to a higher plan to start paid billing now and end your comp	升级到更高套餐以立即开始付费计费并结束赠送
+Credit purchase failed	额度购买失败
+Complete your purchase	完成购买
+Amount in dollars	金额（美元）
+Completing your purchase	正在完成购买
+Threshold must be at least $1	阈值至少为 $1
+Reload target must be at least the threshold	充值目标必须至少等于阈值
+Monthly cap must be at least the reload target	每月上限必须至少等于充值目标
+Could not save auto-reload settings	无法保存自动充值设置
+Could not turn off auto-reload	无法关闭自动充值
+Enable auto-reload	启用自动充值
+Charges your saved payment method when the balance runs low	余额不足时从已保存的支付方式扣款
+Add a payment method to enable auto-reload	添加支付方式以启用自动充值
+Could not save the receipt email	无法保存收据邮箱
+Your plan stays active until the end of the current cycle, then stops renewing	你的套餐在当前周期结束前保持有效，之后停止续订
+Your plan stays active until the end of the current cycle, then stops renewing, and single sign-on ends too	你的套餐在当前周期结束前保持有效，之后停止续订，单点登录也会结束
+Tell us more	告诉我们更多
+Cancel plan now	立即取消套餐
+Choose a reason	选择原因
+Purchase status unknown, try again or check your invoices in Billing	购买状态未知，请重试或在账单中检查发票
+Could not price single sign-on	无法计算单点登录价格
+Single sign-on added	单点登录已添加
+Payment needs another step, finish it from Billing	支付需要额外步骤，请在账单中完成
+Reveal in Finder	在访达中显示
+Show in Explorer	在资源管理器中显示
+Show in file manager	在文件管理器中显示
+Copy failed: PNG encode	复制失败：PNG 编码
+Copy failed: image decode	复制失败：图片解码
+Download failed: stalled	下载失败：已停滞
+Download failed: network error	下载失败：网络错误
+Range read failed: network error	范围读取失败：网络错误
+Range read aborted	范围读取已中止
+This name is already in the variables sheet	此名称已在变量表中
+Use a different name for each variable	为每个变量使用不同的名称
+Confirm overwrite	确认覆盖
+Store as variables	存储为变量
+Store as variable	存储为变量
+Check before pasting	粘贴前检查
+That looks like a secret	这看起来像密钥
+More ways to store	更多存储方式
+Store for this project	为此项目存储
+reasoning effort	推理强度
+ultrafast mode	极速模式
+Machine configuration	机器配置
+Thread configuration	线程配置
+Setup and snapshots	设置与快照
+As checked out on this	检出状态为此
+Search emoji	搜索表情
+Search or type a name	搜索或输入名称
+Could not open storage	无法打开存储
+Could not read storage	无法读取存储
+Could not read the image	无法读取图片
+Could not resize the image	无法调整图片大小
+Could not adjust the image	无法调整图片
+Images up to 32MB only	图片最大 32MB
+Pick an image or gif file	选择图片或 GIF 文件
+Crop aspect	裁剪比例
+Could not read this image	无法读取此图片
+Remove image	移除图片
+Choose a GIF, JPEG, PNG, or WebP image up to 10 MB	选择最大 10 MB 的 GIF、JPEG、PNG 或 WebP 图片
+from the private project	来自私有项目
+Add more	添加更多
+Could not undo change	无法撤销更改
+Subscribers see this in their sidebar and get its notifications	订阅者会在其侧边栏看到此内容并收到通知
+People you add see this in their sidebar and get its notifications	你添加的人会在其侧边栏看到此内容并收到通知
+People you share with see this Captain, its crew, and its drive	你共享的人可以看到此 Captain、其团队及其 Drive
+Suggested people	推荐的人
+Matching people	匹配的人
+Everyone is already here	所有人都已在此
+Could not load people	无法加载人员
+Loading people	正在加载人员
+Search for someone else	搜索其他人
+Choose who to hand it to	选择移交给谁
+No one with access	无人有访问权限
+Access list unavailable	访问列表不可用
+Checking who can see this thread	正在检查谁可以看到此线程
+Could not hand over	无法移交
+Can find and use this Captain	可以查找并使用此 Captain
+Can find and open this thread	可以查找并打开此线程
+Operators of	操作员：
+Could not share folder	无法共享文件夹
+You now own this folder	你现在拥有此文件夹
+Could not change folder access	无法更改文件夹访问权限
+Repositories and branches	仓库和分支
+· Fresh clone	· 全新克隆
+Cloning ·	正在克隆 ·
+Close color picker	关闭颜色选择器
+Color format	颜色格式
+Theme colors	主题颜色
+Added to crew	已添加到团队
+Could not add to crew	无法添加到团队
+Could not move to crew	无法移动到团队
+Removed from crew	已从团队移除
+Moved to crew	已移动到团队
+Choose a GIF, JPEG, PNG, or WebP up to 10 MB	选择最大 10 MB 的 GIF、JPEG、PNG 或 WebP
+Could not upload this image	无法上传此图片
+Shared images go up to 5 MB	共享图片最大 5 MB
+Shared images need a transparent background	共享图片需要透明背景
+Upload a private picture	上传私有图片
+Uploaded by	上传者
+No Captain uses it	没有 Captain 使用它
+Upload a shared image	上传共享图片
+Custom background	自定义背景
+already a Captain	已是 Captain
+Promote folder to Captain	将文件夹提升为 Captain
+Promoted to Captain	已提升为 Captain
+Could not promote to Captain	无法提升为 Captain
+Could not create Captain	无法创建 Captain
+Create Captain	创建 Captain
+Device unavailable	设备不可用
+It had no crew threads	它没有团队线程
+Could not save the sound	无法保存声音
+Could not read the sound	无法读取声音
+Banners for Capy are off in System Settings	系统设置中已关闭 Capy 的横幅
+Add Capy to your Home Screen to get notified	将 Capy 添加到主屏幕以接收通知
+Get notified when Capy finishes?	Capy 完成时通知你？
+Rings this device when a thread needs you or fails, even with Capy closed	当线程需要你或失败时让此设备响铃，即使 Capy 已关闭
+Could not add people	无法添加人员
+Could not file thread	无法归档线程
+Could not create folder	无法创建文件夹
+Could not rename folder	无法重命名文件夹
+Could not leave folder	无法离开文件夹
+Could not hide folder	无法隐藏文件夹
+Could not show folder	无法显示文件夹
+Could not move thread	无法移动线程
+Could not pin thread	无法固定线程
+Could not unpin thread	无法取消固定线程
+Could not unarchive	无法取消归档
+Could not restore threads	无法恢复线程
+No unread threads	没有未读线程
+Loading crew threads	正在加载团队线程
+View all threads	查看所有线程
+Share folder	共享文件夹
+Show in sidebar	在侧边栏显示
+Hide from sidebar	从侧边栏隐藏
+Leave folder	离开文件夹
+Folder options	文件夹选项
+Hide crew threads	隐藏团队线程
+Show crew threads	显示团队线程
+Remove from pinned	从固定中移除
+Remove from folder	从文件夹移除
+Could not settle	无法结束
+Could not un-settle	无法取消结束
+Title regenerated	标题已重新生成
+Title unchanged	标题未更改
+Title regeneration failed	标题重新生成失败
+Could not move this thread	无法移动此线程
+Could not update tags	无法更新标签
+Could not create tag	无法创建标签
+Unsent draft	未发送的草稿
+Rename failed	重命名失败
+Not in project	不在项目中
+You and 1 more	你和另外 1 人
+No folder	无文件夹
+Thread created, but could not organize it	线程已创建，但无法整理它
+Sign in with SSO to reconnect	使用 SSO 登录以重新连接
+Update required	需要更新
+Its project was deleted, so no thread can use it. Move it to All projects or another project	其项目已被删除，因此没有线程可以使用它。请将其移动到所有项目或其他项目
+Not shared	未共享
+List incomplete, type the path	列表不完整，请输入路径
+Files and folders on the device	设备上的文件和文件夹
+Files and folders in the repos	仓库中的文件和文件夹
+The file is no longer available, attach it again	文件已不可用，请重新附加
+Could not save the default project	无法保存默认项目
+Choose a project or open an existing thread to store a variable	选择项目或打开现有线程以存储变量
+Remove the pasted variable before reusing its name	重用名称前请移除粘贴的变量
+Duplicate variable name	变量名重复
+Charged to Capy credits, not your key or subscription	从 Capy 额度扣费，而非你的密钥或订阅
+Could not add member	无法添加成员
+You now own this project	你现在拥有此项目
+Project access updated	项目访问权限已更新
+People you add see every thread, repository, and setting in this project	你添加的人可以看到此项目中的每个线程、仓库和设置
+replace failed	替换失败
+GitHub installation canceled	GitHub 安装已取消
+GitHub connected	GitHub 已连接
+Update the Capy app on that device to link folders	更新该设备上的 Capy 应用以关联文件夹
+Could not link the folder	无法关联文件夹
+Failed to load Clerk JS	加载 Clerk JS 失败
+Failed to load Clerk UI	加载 Clerk UI 失败
+Failed to hydrate latest Clerk JS	水合最新 Clerk JS 失败
+Failed to download latest ClerkJS. Contact support@clerk.com.	下载最新 ClerkJS 失败。请联系 support@clerk.com。
+Failed to download latest Clerk UI. Contact support@clerk.com.	下载最新 Clerk UI 失败。请联系 support@clerk.com。
+Sign in with Metamask	使用 Metamask 登录
+Clerk state not ready	Clerk 状态未就绪
+Clerk client not ready	Clerk 客户端未就绪
+Clerk checkout not ready	Clerk 结账未就绪
+Too many devices enrolled recently: try again later	最近注册的设备过多：请稍后再试
+This organization requires single sign-on	此组织要求单点登录
+This organization requires a passkey	此组织要求通行密钥
+Your account requires a passkey sign-in	你的账户要求使用通行密钥登录
+You do not have permission for this	你无权执行此操作
+This organization requires two-step verification	此组织要求两步验证
+This account is suspended	此账户已被暂停
+This sign-in has no Capy account	此登录没有对应的 Capy 账户
+Time zone must be an IANA name	时区必须是 IANA 名称
+Crop must fit within the image	裁剪必须位于图片范围内
+Secret sets are never encoded	密钥集永远不会被编码
+Project emoji must fit in 64 bytes	项目表情符号必须在 64 字节以内
+Project emoji must be a single glyph	项目表情符号必须是单个字形
+Project emoji must be an emoji	项目表情符号必须是表情符号
+Value cannot be represented as JSON	值无法表示为 JSON
+Expected valid UTF-8	需要有效的 UTF-8
+Expected a valid JSON line, got an unterminated final line	需要有效的 JSON 行，但最后一行未终止
+Expected a valid JSON line	需要有效的 JSON 行
+Invalid regexp expression in "	无效的正则表达式："
+Multipart is not supported in response	响应中不支持 Multipart
+StreamSse is response-only and cannot be used as a payload	StreamSse 仅用于响应，不能用作负载
+Multiple streaming payloads are not supported	不支持多个流式负载
+Streaming schemas are not supported in error responses	错误响应中不支持流式模式
+Upgrade schemas are not supported in error responses	错误响应中不支持升级模式
+Cannot declare more than one upgrade	不能声明多个升级
+HEAD endpoints cannot declare an upgrade	HEAD 端点不能声明升级
+Upgrade endpoints cannot declare a streaming payload	升级端点不能声明流式负载
+Cannot combine an upgrade with another success response for status: 101	不能将升级与状态 101 的其他成功响应组合
+Cannot combine an upgrade with a streaming success response	不能将升级与流式成功响应组合
+Multiple streaming success responses are not supported	不支持多个流式成功响应
+HEAD endpoints cannot declare streaming success responses	HEAD 端点不能声明流式成功响应
+encodeToWithHeaders cannot wrap an upgrade	encodeToWithHeaders 不能包装升级
+Capy repository Setup	Capy 仓库设置
+One repository's Setup, committed at .capy/setup.json on the branch the project works from. Capy reads it on every push to that branch and saves it as the repository's Setup entry.	单个仓库的设置，提交在项目工作分支的 .capy/setup.json。Capy 在每次推送到该分支时读取它，并将其保存为仓库的设置条目。
+A size name from the machine's provider; see machine_list.	来自机器提供商的大小名称；参见 machine_list。
+Shell script that prepares a fresh filesystem, such as installing dependencies and warming caches. Runs once on a fresh clone and in a snapshot build; the snapshot captures its result. Null to run nothing.	准备全新文件系统的 Shell 脚本，例如安装依赖和预热缓存。在全新克隆和快照构建时运行一次；快照会捕获其结果。为 null 则不运行。
+Shell script that brings a checkout current after its HEAD moved, such as reinstalling changed dependencies. Runs only when the checked-out commit differs from the one the snapshot captured. Null to run nothing.	在 HEAD 移动后使检出保持最新的 Shell 脚本，例如重新安装已更改的依赖。仅当检出的提交与快照捕获的提交不同时运行。为 null 则不运行。
+Seconds to allow the initialize script, from 60 to 3600. Defaults to 900.	初始化脚本允许的秒数，60 到 3600。默认 900。
+Seconds to allow the refresh script, from 60 to 3600. Defaults to 300.	刷新脚本允许的秒数，60 到 3600。默认 300。
+Short name the entry is launched by, such as `test`, `api`, or `db`. Unique within its list, case-insensitive.	启动条目使用的短名称，例如 `test`、`api` 或 `db`。在其列表中唯一，不区分大小写。
+Shell script the entry runs, from the repository directory with the project's environment variables, in its own terminal session.	条目运行的 Shell 脚本，从仓库目录使用项目的环境变量，在其自己的终端会话中运行。
+Icon shown on the entry's row: a named icon such as `console`, `code`, or `task`, or one emoji. Defaults to `console`.	条目行上显示的图标：命名图标如 `console`、`code` 或 `task`，或一个表情符号。默认 `console`。
+TCP port the command listens on, when it starts a server. A startup entry with a port is ready once the port listens, and the port is published as a preview.	命令启动服务器时监听的 TCP 端口。带端口的启动条目在端口开始监听后就绪，该端口会作为预览发布。
+Seconds a startup entry may take to become ready, from 1 to 3600. Defaults to 300. A process that never exits and listens on no port sets a few seconds so the next entry starts at once. Ignored for commands.	启动条目就绪可用的秒数，1 到 3600。默认 300。永不退出且不监听端口的进程可设置几秒钟，以便下一个条目立即启动。对命令忽略。
+Repository this configuration applies to, in owner/repo form.	此配置适用的仓库，格式为 owner/repo。
+Base branch checked out on a fresh machine, such as `main`.	全新机器上检出的基础分支，例如 `main`。
+Entries a person or an agent launches on demand by name, each in its own terminal session: tests, lint, builds, migrations, and anything a contributor runs by hand. Empty for none.	人员或代理按名称按需启动的条目，每个在其自己的终端会话中运行：测试、lint、构建、迁移以及贡献者手动运行的任何内容。为空表示没有。
+Shell commands to run for this hook, in order.	此钩子按顺序运行的 Shell 命令。
+Agent types this hook applies to. Omit to apply it to every agent that runs the tool.	此钩子适用的代理类型。省略则应用于运行该工具的每个代理。
+Hooks that run before a tool executes, keyed by tool name such as `bash`, `edit`, or `write`.	工具执行前运行的钩子，以工具名称（如 `bash`、`edit` 或 `write`）为键。
+Hooks that run after a tool executes, keyed by tool name.	工具执行后运行的钩子，以工具名称为键。
+One ordered Setup edit. Repositories are keyed by owner/repo, commands by name within a repository, startup lists by repository, hooks by phase and tool, and scripts and timeouts by repository and phase.	一次有序的设置编辑。仓库以 owner/repo 为键，命令以仓库内的名称为键，启动列表以仓库为键，钩子以阶段和工具为键，脚本和超时以仓库和阶段为键。
+URL of the JSON Schema this file follows; editors use it for completion.	此文件遵循的 JSON Schema 的 URL；编辑器用它进行补全。
+The file format version. Always 1.	文件格式版本。始终为 1。
+Entries that run on every boot after the phases, in order, each in its own terminal session. Empty for none.	每次启动后在阶段之后按顺序运行的条目，每个在其自己的终端会话中运行。为空表示没有。
+Entries a person or an agent launches on demand by name, each in its own terminal session. Empty for none.	人员或代理按名称按需启动的条目，每个在其自己的终端会话中运行。为空表示没有。
+True when the same request with `confirmAccess: true` accepts the access change the message names.	当同一请求使用 `confirmAccess: true` 接受消息所指的访问更改时为 true。
+A non-null finite JSON scalar; string, number, and boolean grouping values remain distinct.	非 null 的有限 JSON 标量；字符串、数字和布尔分组值保持区分。
+Strict RFC6901 JSON pointer into the parsed body, up to 1024 characters. Empty selects the root. The selected value must be a non-null finite scalar of at most 1024 UTF-8 bytes when JSON encoded.	指向解析后正文的严格 RFC6901 JSON 指针，最多 1024 个字符。空表示选择根。所选值必须是非 null 的有限标量，JSON 编码后最多 1024 个 UTF-8 字节。
+a JSON-serializable request body	可 JSON 序列化的请求体
+Set when the reaction answers no waiting message: is_final was not true, two or more messages wait, or a later one does.	当表情回应未回答任何等待消息时设置：is_final 不为 true、有两条或更多消息在等待，或之后有消息在等待。
+Transcript handoff refetch failed, keeping the live turn	对话记录交接重新获取失败，保留实时轮次
+Tool failed; see the settled program result	工具失败；请查看已结束的程序结果
+Thread read failed, the turn stays open	线程读取失败，轮次保持打开
+Stale turn refetch failed, the transcript holds the failure	过期轮次重新获取失败，对话记录保留该失败
+ambiguous target	目标不明确
+needs the foreground	需要前台
+screenshot failed	截图失败
+couldn't read the window	无法读取窗口
+Pro mode	Pro 模式
+for Capy credits	使用 Capy 额度
+on a turned-off connection	在已关闭的连接上
+on a signed-out subscription	在已退出的订阅上
+by organization model policy	受组织模型策略限制
+because this model is turned off	因为此模型已关闭
+At reset	重置时
+In 1 hour	1 小时后
+Tomorrow morning	明天早上
+Your subscription	你的订阅
+The provider did not give a reset time	提供商未提供重置时间
+Workspace setup	工作区设置
+Reviewing push	正在评审推送
+Review requested at	评审请求于
+Always allowed	始终允许
+Couldn't run the script	无法运行脚本
+Script failed	脚本失败
+Looked up tool docs	查阅了工具文档
+Read Capy	阅读 Capy
+control characters are not allowed in strings	字符串中不允许控制字符
+invalid non-hex character in unicode escape	Unicode 转义中包含无效的非十六进制字符
+invalid unicode escape	无效的 Unicode 转义
+unrecognized escape sequence	无法识别的转义序列
+invalid escape: only line-ending whitespace may be escaped	无效转义：只能转义行尾空白
+unfinished string	未结束的字符串
+leading zeroes are not allowed	不允许前导零
+invalid number	无效数字
+integer value cannot be represented losslessly	整数值无法无损表示
+control characters are not allowed in comments	注释中不允许控制字符
+document contains excessively nested structures. aborting.	文档包含过度嵌套的结构。已中止。
+expected comma or end of structure	需要逗号或结构结束
+unexpected character encountered	遇到意外字符
+incomplete key-value declaration: no value specified	不完整的键值声明：未指定值
+incomplete key-value: cannot find end of key	不完整的键值：找不到键的结尾
+multiline strings are not allowed in keys	键中不允许多行字符串
+newlines are not allowed in keys	键中不允许换行
+found extra tokens after the string part	字符串部分之后发现多余 token
+only letter, numbers, dashes and underscores are allowed in keys	键中只允许字母、数字、短横线和下划线
+expected value, found comma	需要值，却遇到逗号
+trying to redefine an already defined value	尝试重新定义已定义的值
+unfinished table encountered	遇到未结束的表
+unfinished array encountered	遇到未结束的数组
+expected end of table declaration	需要表声明结束
+trying to redefine an already defined table or value	尝试重新定义已定义的表或值
+each key-value declaration must be followed by an end-of-line	每个键值声明后必须跟行尾
+pull request overview	拉取请求概览
+pr walkthrough	PR 导览
+branch conversation	分支对话
+upload attachment	上传附件
+review changes	评审更改
+search terminal	搜索终端
+search messages	搜索消息
+search changes	搜索更改
+previous panel	上一个面板
+unread captain	未读 Captain
+issue attention	需要关注的问题
+switch organization	切换组织
+create organization	创建组织
+join organization	加入组织
+create project	创建项目
+new automation	新建自动化
+create automation	创建自动化
+create captain	创建 Captain
+invite members	邀请成员
+invite teammates	邀请队友
+slack workspace	Slack 工作区
+linear workspace	Linear 工作区
+appearance palette tint	外观调色板色调
+archive thread	归档线程
+regenerate title	重新生成标题
+Expected table cell to be inside of table row.	表格单元格应位于表格行内。
+Expected table cell to be inside of table.	表格单元格应位于表格内。
+Expected TableNode.	需要 TableNode。
+Cell not found in table.	表格中未找到单元格。
+Cell not found at cords.	在坐标处未找到单元格。
+Node at cords not TableCellNode.	坐标处的节点不是 TableCellNode。
+paragraph plain	段落 纯文本
+title h1	标题 h1
+subtitle h2	副标题 h2
+Akhil Gupta took over the thread from Maya Chen	Akhil Gupta 从 Maya Chen 接管了线程
+Allowed on Maya's MacBook Pro	已在 Maya 的 MacBook Pro 上允许
+Update lines: an external event arriving mid-work, one line, the source mark carrying the outcome	更新行：工作中途到达的外部事件，一行，来源标记承载结果
+Without link targets: the same lines where no children read and no PR list have resolved	无链接目标：没有子项读取且未解析 PR 列表时的相同行
+Rebuilt the dropped-event panel from ledger rows, totals match the events table	从账本行重建了丢弃事件面板，总计与事件表一致
+The migration never applied, the local MySQL refused the enum change	迁移从未应用，本地 MySQL 拒绝了枚举更改
+Stopped before the suite finished	在测试套件完成前停止
+Ran the core test suite	运行了核心测试套件
+Built the desktop app	构建了桌面应用
+Subagent 2 needs direction: should the fallback keep the old column or drop it?	子代理 2 需要指示：回退应保留旧列还是删除它？
+CI finished on PR #217, every check green	PR #217 的 CI 已完成，所有检查通过
+octocat commented on your pull request scrapybara/capy#217: Looks good	octocat 评论了你的拉取请求 scrapybara/capy#217：Looks good
+octocat approved your pull request scrapybara/capy#217.	octocat 批准了你的拉取请求 scrapybara/capy#217。
+The user saved packages/web/src/features/thread/update-row.tsx	用户保存了 packages/web/src/features/thread/update-row.tsx
+The user saved /home/user/.capy/work/joke.md	用户保存了 /home/user/.capy/work/joke.md
+The bot vercel[bot] commented on your pull request scrapybara/capy#217: Deployed	机器人 vercel[bot] 评论了你的拉取请求 scrapybara/capy#217：Deployed
+The bot dependabot[bot] reviewed your pull request scrapybara/capy#217.	机器人 dependabot[bot] 评审了你的拉取请求 scrapybara/capy#217。
+Bust copied 1 file from /home/user/.capy/work/freestyle/token.json into SCO-51398	Bust 将 1 个文件从 /home/user/.capy/work/freestyle/token.json 复制到 SCO-51398
+Bust copied 3 files from SCO-51397 into /home/user/.capy/work/freestyle	Bust 将 3 个文件从 SCO-51397 复制到 /home/user/.capy/work/freestyle
+Your pull request scrapybara/capy#217 was merged.	你的拉取请求 scrapybara/capy#217 已合并。
+Pull request scrapybara/capy#217 (Menu rows) on capy/menu now conflicts with its base branch develop.	capy/menu 上的拉取请求 scrapybara/capy#217（Menu rows）现在与其基础分支 develop 冲突。
+The review of scrapybara/capy#217 failed before finishing: no machine checkout was available.	scrapybara/capy#217 的评审在完成前失败：没有可用的机器检出。
+workflow_run in scrapybara/capy: Deploy staging on develop concluded failure.	scrapybara/capy 中的 workflow_run：develop 上的 Deploy staging 结论为 failure。
+Deploy staging	部署预发布环境
+Webhook request for your watch "deploy finished", operation op_1.	你的监视“deploy finished”的 Webhook 请求，操作 op_1。
+deploy finished	部署完成
+Merge order	合并顺序
+Typed rows (SCO-63067) moved it to in review on FAN-550 "Untyped wake rows".	Typed rows (SCO-63067) 将其在 FAN-550“Untyped wake rows”上移动到评审中。
+Untyped wake rows	无类型唤醒行
+Typed rows (SCO-63067)	Typed rows (SCO-63067)
+CI is incomplete on your pull request scrapybara/capy#217 at 9c1e7f2 after 45 minutes	你的拉取请求 scrapybara/capy#217 在 9c1e7f2 上的 CI 在 45 分钟后仍不完整
+Berlin offsite, November	柏林团建，十一月
+PR checklist blocks merge	PR 检查清单阻止合并
+Orbit Logs	Orbit Logs
+Geist Mono	Geist Mono
+Stack trace not available. Enable "THREE.Node.captureStackTrace" to capture stack traces.	堆栈跟踪不可用。启用 "THREE.Node.captureStackTrace" 以捕获堆栈跟踪。
+Material Name:	材质名称：
+Material Type:	材质类型：
+Program Info Log:	程序信息日志：
+has no shadow.	没有阴影。
+texture units while this GPU supports only	个纹理单元，而此 GPU 仅支持
