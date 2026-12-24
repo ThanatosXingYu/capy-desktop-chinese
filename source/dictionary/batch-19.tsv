@@ -1,0 +1,861 @@
+# English	Chinese (Simplified)
+Open audio	打开音频
+Audio address copied	音频地址已复制
+Not kept across reload	刷新后不保留
+, not sent	，未发送
+Show one at a time	一次显示一个
+View all asks	查看所有请求
+Previous ask	上一个请求
+Next ask	下一个请求
+The model	模型
+The provider	提供商
+Suggested from Explore	来自探索的建议
+Codex isn't at its limit anymore, no reset used	Codex 已不再达到限制，未使用重置
+No banked resets left on this ChatGPT account	此 ChatGPT 账户没有已存储的重置次数
+A reset covers the main Codex limit, not this model's own, no reset used	重置覆盖 Codex 主限制，不覆盖此模型自身的限制，未使用重置
+ChatGPT didn't confirm the reset, trying again can't spend a second one	ChatGPT 未确认重置，再次尝试不会消耗第二次
+Only the owner of this ChatGPT account can use its resets	只有此 ChatGPT 账户的所有者可以使用其重置
+1 banked reset left	剩余 1 次已存储重置
+Using a reset	正在使用重置
+Primary machine	主机器
+Subagent machine	子代理机器
+No machines attached	未附加机器
+Could not send the variables	无法发送变量
+On this thread	在此线程上
+Sent to this thread's machines now	已立即发送到此线程的机器
+Saved to the project for every thread and sent here now	已保存到项目供每个线程使用，并立即发送到这里
+Open in Setup	在设置中打开
+You wrote	你写了
+Permission request	权限请求
+Could not deny access	无法拒绝访问
+Could not allow access	无法允许访问
+Let Capy read Slack on your behalf in this thread?	允许 Capy 在此线程中代表你读取 Slack？
+Access request	访问请求
+Could not withdraw the request	无法撤回请求
+The preview omits	预览省略了
+Only this thread	仅此线程
+Covers crew threads that start later too	也涵盖之后启动的团队线程
+Everyone who can see this thread	所有能看到此线程的人
+For 15 minutes	15 分钟内
+This thread, then asks again	此线程，之后会再次询问
+Also waiting:	同时等待：
+You can revoke their access in	你可以在以下位置撤销他们的访问权限：
+. Declining discards any message they have waiting for	。拒绝会丢弃他们等待中的任何消息
+, but they can ask again	，但他们可以再次请求
+Capy will retry this action if you allow it	如果你允许，Capy 会重试此操作
+What Capy wants to run	Capy 想要运行的内容
+Capy retries this once you allow	你允许后 Capy 会重试此操作
+Access decision did not settle	访问决定未完成
+Reload or update Capy to answer this request	重新加载或更新 Capy 以回答此请求
+No response from Capy, try again	Capy 没有响应，请重试
+Couldn't allow, try again	无法允许，请重试
+Couldn't close, try again	无法关闭，请重试
+checks running	检查运行中
+Collapse activity details	折叠活动详情
+Stopped watching	已停止监视
+Could not stop watching	无法停止监视
+Answer a question	回答问题
+Run a command in the terminal	在终端中运行命令
+Do a step on the desktop	在桌面上执行一步
+Connect an MCP server	连接 MCP 服务器
+Choose how to continue	选择如何继续
+Send feedback to the Capy team	向 Capy 团队发送反馈
+Add a suggested item	添加建议的项目
+Allow a message on your computer	允许在你的电脑上发消息
+Allow Capy to use your computer	允许 Capy 使用你的电脑
+Allow Capy to control applications	允许 Capy 控制应用
+Let Capy read Slack as you	允许 Capy 以你的身份读取 Slack
+Desktop step	桌面步骤
+App control	应用控制
+checks failing	检查失败
+This ask can no longer be reopened	此请求无法再重新打开
+Reopen a dismissed ask	重新打开已关闭的请求
+The ask was not reopened	请求未重新打开
+Open what needs you	打开需要你处理的内容
+Type a reply	输入回复
+Or type your own answer	或输入你自己的答案
+Or tell Capy you can't, or how to do it another way	或告诉 Capy 你无法做到，或如何用其他方式完成
+Or tell Capy what to change	或告诉 Capy 要更改什么
+Type an answer	输入答案
+The reply did not send	回复未发送
+This ask changed, pick again	此请求已更改，请重新选择
+The answers did not send	答案未发送
+The ask was not dismissed	请求未关闭
+Send answers	发送答案
+Send 1 answer	发送 1 个答案
+Send answer	发送答案
+Send this one now	立即发送此答案
+Add to answer	添加到答案
+The answer box is not open	答案框未打开
+Finish what is open in the composer, then add again	先完成输入框中打开的内容，然后再次添加
+Answer one by one	逐个回答
+Every ask	所有请求
+Answered ask	已回答的请求
+Could not unarchive the thread	无法取消归档线程
+Use a reset and switch back	使用重置并切换回来
+Forked from	分叉自
+Retry backoff for the webhook lane	Webhook 通道的重试退避
+Side thread of	侧边线程属于
+Forked with a summary from	分叉并附带摘要自
+Handed off to cloud	已交接给云端
+Device offline, handed off to cloud	设备离线，已交接给云端
+Capy moved the workspace to cloud	Capy 将工作区移至云端
+Reviewing push e33254e	正在评审推送 e33254e
+Promoted to Captain as Platform	已提升为 Captain：Platform
+Joined the crew of	加入了团队：
+Machine reconnected	机器已重新连接
+Daily OSS allowance used	每日 OSS 额度已用完
+Sponsored allowance used	赞助额度已用完
+Files from this turn were not saved	此轮的文件未保存
+Check the endpoint or pick another model	检查端点或选择其他模型
+Try again later or pick another model	稍后重试或选择其他模型
+Check the key's access or pick another model	检查密钥的访问权限或选择其他模型
+Reconnect it or pick another model	重新连接或选择其他模型
+Update the key or pick another model	更新密钥或选择其他模型
+The thread stays there unless you pick another model	除非你选择其他模型，否则线程会停留在那里
+The model declined to respond	模型拒绝响应
+Your endpoint failed	你的端点失败
+Try it now	立即尝试
+Retried until the budget was exhausted	已重试直到预算耗尽
+- try	- 尝试
+Could not try this connection again	无法再次尝试此连接
+Retry time	重试时间
+Wait until then	等到那时
+Manage models	管理模型
+Open billing settings	打开账单设置
+Ask an organization admin to continue on paid credits	请组织管理员继续使用付费额度
+Your organization is out of cloud machine time	你的组织云机器时间已用完
+See options	查看选项
+Contact Capy support for a larger budget	联系 Capy 支持以获取更大预算
+Take over to use your key	接管以使用你的密钥
+Take over to use your subscriptions	接管以使用你的订阅
+Could not take over thread	无法接管线程
+You own this thread now	你现在拥有此线程
+The connected plan doesn't include Ultrafast	已连接的套餐不包含 Ultrafast
+The connected plan doesn't include this model	已连接的套餐不包含此模型
+Turn Ultrafast off, or move the model off the subscription to run it on Capy credits	关闭 Ultrafast，或将模型移出订阅以使用 Capy 额度运行
+Upgrade the subscription or choose another model	升级订阅或选择其他模型
+Could not record your answer	无法记录你的答案
+Connect Codex	连接 Codex
+Model requires a connection that does not exist yet: openai/gpt-5.3-codex-spark	模型需要尚不存在的连接：openai/gpt-5.3-codex-spark
+Copilot disconnected, reconnect it in Settings	Copilot 已断开，请在设置中重新连接
+SuperGrok disconnected, reconnect it in Settings	SuperGrok 已断开，请在设置中重新连接
+Codex declined the request: cyber_policy: This content was flagged for possible cybersecurity risk. If this seems wrong, try rephrasing your request.	Codex 拒绝了请求：cyber_policy：此内容被标记为可能存在网络安全风险。如果这看起来不对，请尝试改写请求。
+Your OpenAI key's endpoint is unreachable: getaddrinfo ENOTFOUND mac-mini.ts.net	你的 OpenAI 密钥端点无法访问：getaddrinfo ENOTFOUND mac-mini.ts.net
+Your Codex connection needs reconnecting: young@example.com, Self Serve Business Prolite plan	你的 Codex 连接需要重新连接：young@example.com，Self Serve Business Prolite 套餐
+mch_fixture_primary stopped responding while the suite was running	mch_fixture_primary 在测试套件运行时停止响应
+The subscription serving this model is out of usage.	为此模型提供服务的订阅用量已耗尽。
+The connected subscription plan does not include this model.	已连接的订阅套餐不包含此模型。
+2 files (3.4 GB) in the captain-marine drive are not saved to Capy Drive because each is over the 1 GB per-file limit: renders/launch-cut.mov, renders/launch-raw.mov	captain-marine 驱动器中的 2 个文件（3.4 GB）未保存到 Capy Drive，因为每个文件都超过 1 GB 的单文件限制：renders/launch-cut.mov、renders/launch-raw.mov
+Credentials missing on this machine	此机器缺少凭据
+Capy keeps retrying	Capy 会继续重试
+Commands that need them may fail until they're back	需要它们的命令在恢复之前可能会失败
+A cloud access token is missing on this machine	此机器缺少云访问令牌
+The Vercel team's access policy doesn't allow this project yet	Vercel 团队的访问策略尚不允许此项目
+A Vercel team admin can update it	Vercel 团队管理员可以更新
+2 files didn't reach Slack	2 个文件未到达 Slack
+The reply reached Slack without them	回复已到达 Slack，但不含这些文件
+They're still in this thread	它们仍在此线程中
+Could not retry every crew thread	无法重试每个团队线程
+Could not switch every crew thread	无法切换每个团队线程
+Save to project	保存到项目
+Save all	全部保存
+Values go to the machines, never the chat	值会发送到机器，绝不会进入聊天
+Retry loading instructions	重试加载指令
+Could not send Done	无法发送“完成”
+Machine asleep, open the desktop and select Wake	机器休眠，请打开桌面并选择“唤醒”
+Machine stopped, open the desktop to start a new session	机器已停止，请打开桌面以启动新会话
+Paired computer, finish the step on that computer	已配对的电脑，请在那台电脑上完成步骤
+Desktop access is off, contact the dock operator	桌面访问已关闭，请联系 Dock 操作员
+Desktop unavailable here, ask Capy for a new cloud session	此处桌面不可用，请向 Capy 请求新的云会话
+Open in tab	在标签页中打开
+Waking Capy	正在唤醒 Capy
+Switch model	切换模型
+Bills this thread to your organization's Capy credits, as it would if the owner chose it	将此线程计入你组织的 Capy 额度，就像所有者选择它一样
+Turn off unsupported modes	关闭不支持的模式
+Switch all	全部切换
+Try all now	立即全部尝试
+The command is no longer running on the machine	命令已不再在机器上运行
+Includes your name and a link to this thread	包含你的姓名和此线程的链接
+Couldn't send, try again	无法发送，请重试
+Couldn't dismiss, try again	无法关闭，请重试
+Send this feedback to the Capy team?	将此反馈发送给 Capy 团队？
+Workspace move to cloud fails after restore	恢复后工作区移至云端失败
+The deploy script needs your Google Cloud login; sign in here and Capy picks up once the command exits	部署脚本需要你的 Google Cloud 登录；在此登录，命令退出后 Capy 会继续
+Sign in to npm and enter the one-time code from your authenticator	登录 npm 并输入身份验证器的一次性代码
+Turned off	已关闭
+Needs setup	需要设置
+Needs update	需要更新
+Not moved	未移动
+Not updated	未更新
+Setup changed	设置已更改
+Chosen when you review	审查时选择
+The model wrote this value; it is shown in full	模型写入了此值；完整显示
+Available in	可用于
+Kept as it is, no key to enter	保持原样，无需输入密钥
+Thread machines	线程机器
+No authentication	无身份验证
+Connection details	连接详情
+Current setup	当前设置
+Review MCP settings	审查 MCP 设置
+Review and connect	审查并连接
+View MCP settings	查看 MCP 设置
+View server	查看服务器
+Finishing setup	正在完成设置
+Remote server	远程服务器
+The Linear MCP server lets Capy read and update issues from this thread	Linear MCP 服务器允许 Capy 从此线程读取和更新问题
+The organization's account	组织的账户
+Repository root	仓库根目录
+Not applicable	不适用
+Automatic discovery	自动发现
+Not required	不需要
+The model wrote this value; replace it to change it	模型写入了此值；替换以更改
+Every member can use it	每个成员都可以使用
+Review the server and add required secure values	审查服务器并添加所需的安全值
+Review the requested changes before updating	更新前审查请求的更改
+Review the server and choose how to connect	审查服务器并选择连接方式
+Update server	更新服务器
+Add server	添加服务器
+Referenced values	引用的值
+Read where the server runs; nothing to enter here	读取服务器运行位置；此处无需输入
+Sent with every request, whatever the authentication method	无论身份验证方式如何，每次请求都会发送
+Used to authenticate this shared server connection	用于验证此共享服务器连接
+Sealed on save and passed to this process on thread machines	保存时密封，并在线程机器上传递给此进程
+This server belongs to the organization	此服务器属于组织
+This server belongs to you	此服务器属于你
+Machine and file references need a server you own	机器和文件引用需要你拥有的服务器
+Secrets are sealed on save and passed as plaintext only to this process	密钥在保存时密封，仅以明文传递给此进程
+Secure values are encrypted and sent only while using this server	安全值会加密，仅在使用此服务器时发送
+MCP guide	MCP 指南
+another project	另一个项目
+Could not close MCP setup	无法关闭 MCP 设置
+Could not complete MCP setup	无法完成 MCP 设置
+Could not retry MCP setup	无法重试 MCP 设置
+Tools and skills are listed when you review	审查时会列出工具和技能
+No MCP servers	没有 MCP 服务器
+View plugin	查看插件
+A newer version,	较新版本，
+, was published; you review that one	，已发布；请审查该版本
+Plugin from the marketplace	来自市场的插件
+This plugin is no longer in the marketplace	此插件已不在市场中
+Only the thread's creator can add a plugin proposed for them	只有线程创建者可以添加为其提议的插件
+Could not close the plugin proposal	无法关闭插件提议
+PostHog's plugin lets Capy read your product analytics and check feature flags from this thread	PostHog 插件允许 Capy 从此线程读取产品分析并检查功能标志
+The release-tools plugin carries the team's release checklist as skills	release-tools 插件以技能形式携带团队的发布清单
+Web app	Web 应用
+The skill-creator plugin teaches Capy to write and test new skills for this team	skill-creator 插件教会 Capy 为此团队编写和测试新技能
+Changed since it was proposed	自提议后已更改
+Could not load this request	无法加载此请求
+This request has expired	此请求已过期
+This setup is private	此设置为私有
+This request is not available	此请求不可用
+Could not dismiss the request	无法关闭请求
+Could not restore the request	无法恢复请求
+View full diff	查看完整差异
+status unavailable	状态不可用
+machine asleep	机器休眠
+(no output)	（无输出）
+Simulator app	模拟器应用
+Device archive	设备归档
+App bundle	应用包
+Archive and upload	归档并上传
+Remote build	远程构建
+Installed on	安装于
+Install failed	安装失败
+Removed phone	已移除手机
+couldn't start	无法启动
+No text	没有文本
+The dock could not start this thread's sandbox	Dock 无法启动此线程的沙盒
+Capy could not reach the machine for this call	Capy 无法为此调用连接机器
+No output	没有输出
+Retry now	立即重试
+It usually starts within a minute	通常在一分钟内启动
+Status unavailable	状态不可用
+Transfer progress	传输进度
+This client's hello did not list the audio feature	此客户端的 hello 未列出音频功能
+The server's hello did not list the audio feature	服务器的 hello 未列出音频功能
+Socket closed during a clipboard read	读取剪贴板时套接字关闭
+A clipboard read is already in flight	已有剪贴板读取正在进行
+Socket is not ready for a clipboard read	套接字尚未准备好读取剪贴板
+Clipboard controller disposed	剪贴板控制器已释放
+Clipboard write	写入剪贴板
+Canvas already holds a different rendering context	画布已持有不同的渲染上下文
+Paste text under 1 MiB	粘贴小于 1 MiB 的文本
+Wait for the desktop to connect, then paste again	等待桌面连接，然后再次粘贴
+The desktop did not confirm the paste, try again	桌面未确认粘贴，请重试
+Desktop session ended	桌面会话已结束
+The desktop did not answer after 6 attempts	桌面在 6 次尝试后未响应
+Desktop admission refused	桌面准入被拒绝
+Another viewer took over this stream	另一个查看者接管了此流
+This Mac is streaming as many windows as it can	此 Mac 正在串流尽可能多的窗口
+Wait for the desktop to connect, then turn sound on	等待桌面连接，然后开启声音
+This computer is already streaming as much as it can. Close another view of it to make room	此电脑已在尽可能多地串流。关闭它的另一个视图以腾出空间
+The desktop answered out of protocol	桌面响应不符合协议
+The connection failed	连接失败
+Could not relaunch Capy	无法重新启动 Capy
+Capy is no longer using this window	Capy 已不再使用此窗口
+You do not have access to this live view	你无权访问此实时视图
+The stream was not admitted	流未被准入
+Screen Recording is off	屏幕录制已关闭
+Update Capy to stream	更新 Capy 以串流
+Hide picture in picture	隐藏画中画
+Bright page	浅色页面
+Dark page	深色页面
+Two windows	两个窗口
+subagents archived	个子代理已归档
+CI update	CI 更新
+CI updates	CI 更新
+PR update	PR 更新
+PR updates	PR 更新
+subagent finished	个子代理已完成
+subagents finished	个子代理已完成
+subagent failed	个子代理失败
+subagents failed	个子代理失败
+subagent stopped	个子代理已停止
+subagents stopped	个子代理已停止
+background command finished	个后台命令已完成
+background commands finished	个后台命令已完成
+background command failed	个后台命令失败
+background commands failed	个后台命令失败
+Only opens inside Capy	仅在 Capy 内打开
+Organization members can open with Capy sign-in	组织成员可通过 Capy 登录打开
+People in this thread can open with Capy sign-in	此线程中的人可通过 Capy 登录打开
+Anyone with the link can open without signing in	任何拥有链接的人无需登录即可打开
+Preview is not active on this port	此端口上的预览未激活
+Preview sharing is unavailable right now	目前无法共享预览
+Loading sharing	正在加载共享设置
+Preview access	预览访问权限
+Link duration	链接有效期
+Public link duration	公开链接有效期
+Revert to	恢复为
+Fallback access mode	回退访问模式
+Wake sleeping machine on visit	访问时唤醒休眠机器
+Revoke public link	撤销公开链接
+Share preview	共享预览
+Shared with organization	已与组织共享
+Shared with people in thread	已与此线程中的人共享
+Public preview link	公开预览链接
+Could not update preview sharing	无法更新预览共享
+Public link revoked	公开链接已撤销
+Preview sharing unavailable	预览共享不可用
+Search or enter a URL	搜索或输入 URL
+Viewport width	视口宽度
+Viewport height	视口高度
+Can't open this preview in the desktop app	无法在桌面应用中打开此预览
+Page failed to load	页面加载失败
+This page can't be shown here	此页面无法在此显示
+The page refuses to render inside a frame	页面拒绝在框架内渲染
+Annotate in the desktop app	在桌面应用中标注
+Open in the desktop app to annotate	在桌面应用中打开以标注
+Stop annotating	停止标注
+Open shell	打开终端
+Close developer tools	关闭开发者工具
+Developer tools	开发者工具
+The browser blocked the preview tab	浏览器阻止了预览标签页
+Could not open preview	无法打开预览
+This app only listens on localhost	此应用仅监听 localhost
+Make the server listen on 0.0.0.0 (for Vite, add --host)	让服务器监听 0.0.0.0（对于 Vite，添加 --host）
+Not enough credits to wake the machine	额度不足，无法唤醒机器
+This preview is in a thread you can't open	此预览位于你无法打开的线程中
+This preview belongs to another organization, switch to it to start the machine	此预览属于另一个组织，切换到该组织以启动机器
+Take screenshot	截图
+Could not capture the page	无法捕获页面
+Screenshot attached	截图已附加
+Clear browsing history	清除浏览历史
+Browsing history cleared	浏览历史已清除
+Clear cookies	清除 Cookie
+Clear cache	清除缓存
+Type a URL, pick a port, or search	输入 URL、选择端口或搜索
+Wake to open the preview, 5 minutes prepaid	唤醒以打开预览，预付 5 分钟
+Cache cleared	缓存已清除
+Cookies cleared	Cookie 已清除
+URL copied	URL 已复制
+Preview URL copied	预览 URL 已复制
+set up an automation that runs in this thread	设置在此线程中运行的自动化
+saved the Setup	保存了设置
+started a snapshot build	启动了快照构建
+enabled snapshots	启用了快照
+disabled snapshots	禁用了快照
+Appearance unchanged	外观未更改
+Device appearance restored	设备外观已恢复
+Appearance restored	外观已恢复
+Device appearance updated	设备外观已更新
+Appearance updated	外观已更新
+Your previous appearance is back	你之前的外观已恢复
+Only the browser you last messaged from	仅你上次发消息的浏览器
+Synced across your devices	已同步到你的设备
+Before undo	撤销前
+No changes applied	未应用任何更改
+Only this browser's appearance changes	仅此浏览器的外观更改
+Only your appearance changes	仅你的外观更改
+Diff layout	差异布局
+Blue and orange	蓝色和橙色
+Red and green	红色和绿色
+Code size	代码大小
+Wrap diffs	自动换行差异
+Custom theme	自定义主题
+Light colors	浅色颜色
+Dark colors	深色颜色
+Follows appearance	跟随外观
+Theme restored	主题已恢复
+Theme created	主题已创建
+Theme edited	主题已编辑
+Undo is not available for this update	此更新无法撤销
+Only the original owner can undo	只有原始所有者可以撤销
+Could not restore appearance	无法恢复外观
+Test build	测试构建
+Snapshot build	快照构建
+older messages not searched	未搜索较早的消息
+User message	用户消息
+Message not found	未找到消息
+Thread settings saved	线程设置已保存
+Your default saved	你的默认值已保存
+Applies to this thread only	仅适用于此线程
+Save as your default for threads you own	保存为你拥有的线程的默认值
+Save as my default	保存为我的默认值
+Could not clear this thread's compact at	无法清除此线程的压缩阈值
+System prompt	系统提示词
+Native tools	原生工具
+Codemode catalog	Codemode 目录
+Context used	已用上下文
+Your plans & keys	你的套餐和密钥
+No model usage	没有模型用量
+This Captain	此 Captain
+Capy token fee	Capy 令牌费用
+Captain tokens	Captain 令牌
+Captain charged	Captain 计费
+Charged by Capy	由 Capy 计费
+Usage view	用量视图
+crew threads omitted while crew totals are unavailable	团队总计不可用时省略团队线程
+No itemized Captain usage to display	没有可显示的 Captain 明细用量
+No direct Captain usage recorded	未记录直接的 Captain 用量
+Token types	令牌类型
+Captain own usage (crew unavailable)	Captain 自身用量（团队不可用）
+One question	一个问题
+Or type an answer	或输入答案
+Changed project repositories	更改了项目仓库
+Restored project	恢复了项目
+Saved setup	保存了设置
+Set environment variables	设置了环境变量
+Removed environment variable	移除了环境变量
+Revealed environment variable	显示了环境变量
+Changed snapshot settings	更改了快照设置
+Changed dependency repositories	更改了依赖仓库
+Changed project owner	更改了项目所有者
+Changed project access	更改了项目访问权限
+Created tag	创建了标签
+Updated tag	更新了标签
+Deleted tag	删除了标签
+Restored tag	恢复了标签
+Shared folder	共享了文件夹
+Unshared folder	取消共享了文件夹
+Left folder	离开了文件夹
+Changed folder access	更改了文件夹访问权限
+Changed folder owner	更改了文件夹所有者
+Deleted folder	删除了文件夹
+Deleted thread	删除了线程
+Restored thread	恢复了线程
+Permanently deleted thread	永久删除了线程
+Changed thread access	更改了线程访问权限
+Transferred thread	转移了线程
+Demoted Captain	降级了 Captain
+Shared Captain template	共享了 Captain 模板
+Unpublished Captain template	取消发布了 Captain 模板
+Edited drive files	编辑了驱动器文件
+Restored drive version	恢复了驱动器版本
+Archived drive	归档了驱动器
+Unarchived drive	取消归档了驱动器
+Confirmed held drive deletions	确认了暂缓的驱动器删除
+Deleted more than 20 drive files from a device	从设备删除了超过 20 个驱动器文件
+Purged a deleted drive file name	清除了已删除的驱动器文件名
+Changed auto-reload	更改了自动重新加载
+Changed receipt emails	更改了收据邮件
+Created automation	创建了自动化
+Updated automation	更新了自动化
+Enabled automation	启用了自动化
+Disabled automation	禁用了自动化
+Deleted automation	删除了自动化
+Restored automation	恢复了自动化
+Rotated webhook URL	轮换了 Webhook URL
+Ran customer debug read	运行了客户调试读取
+Ran a staff debug read	运行了员工调试读取
+Banned a user for free-model abuse	因免费模型滥用封禁了用户
+Unbanned a user banned for free-model abuse	解封了因免费模型滥用被封禁的用户
+Proposed a free-model abuse ban	提议了免费模型滥用封禁
+Dismissed a proposed free-model abuse ban	驳回了提议的免费模型滥用封禁
+Switched off free models for automated use	关闭了自动化使用的免费模型
+Restored free models	恢复了免费模型
+Scheduled the end of a banned user's paid plans	安排了被封禁用户付费套餐的结束
+Was refused a free-model abuse action	免费模型滥用操作被拒绝
+Added dock	添加了 Dock
+Rotated dock token	轮换了 Dock 令牌
+Revoked dock	撤销了 Dock
+Paused dock	暂停了 Dock
+Unpaused dock	恢复了 Dock
+Deleted dock sandboxes	删除了 Dock 沙盒
+Removed dock	移除了 Dock
+Updated dock policy	更新了 Dock 策略
+Updated dock pool	更新了 Dock 池
+Changed default dock	更改了默认 Dock
+Changed infrastructure restriction	更改了基础设施限制
+Changed dock placement	更改了 Dock 放置
+Accepted dock consent	接受了 Dock 同意
+Withdrew dock consent	撤回了 Dock 同意
+Edited scope instructions from a dock	从 Dock 编辑了范围指令
+Members and access	成员和访问
+API keys and service users	API 密钥和服务用户
+Models and keys	模型和密钥
+Billing and credits	账单和额度
+Tags and folders	标签和文件夹
+Drive FUSE	Drive FUSE
+Nesting depth	嵌套深度
+Member override	成员覆盖
+Member keys	成员密钥
+Org key only	仅组织密钥
+Smaller tiers	较小层级
+New work	新工作
+Receipt emails	收据邮件
+Revyl organization	Revyl 组织
+Found at	发现于
+Board placement	看板放置
+Slack impersonation	Slack 模拟
+Thread mode	线程模式
+Standing thread	长期线程
+Subscription owner	订阅所有者
+OAuth scopes	OAuth 范围
+Disabled tools	禁用的工具
+Agent hint	代理提示
+Request header	请求头
+Credential header	凭据请求头
+Default branches	默认分支
+Team projects	团队项目
+Project prompt muted	项目提示已静音
+Thread links	线程链接
+Posting threshold	发布阈值
+Post investigate findings	发布调查发现
+Post notes	发布备注
+Post status check	发布状态检查
+Memory selection	记忆选择
+Review fork PRs	评审分叉 PR
+Conflict handling	冲突处理
+Conflict max thread age	冲突最大线程时长
+CI mode	CI 模式
+Title prompt	标题提示词
+Title triggers	标题触发器
+Token fee rate	令牌费率
+Credits fallback	额度回退
+Members can override fallback	成员可以覆盖回退
+Member credentials	成员凭据
+Model managed by Capy	模型由 Capy 管理
+Reviews own pulls	评审自己的拉取请求
+Tailscale DNS	Tailscale DNS
+Snapshot repositories	快照仓库
+Auto reload	自动重新加载
+Reload threshold	重新加载阈值
+MCP setup update is too large for secure review	MCP 设置更新过大，无法进行安全审查
+Going back	正在后退
+Going forward	正在前进
+Went back	已后退
+Went forward	已前进
+Filling the form	正在填写表单
+Filled the form	已填写表单
+Typing text	正在输入文本
+Typed text	已输入文本
+Switching tabs	正在切换标签页
+Switched tabs	已切换标签页
+Pressed a key	已按键
+Going home	正在回到主页
+Went home	已回到主页
+Opening a menu	正在打开菜单
+Opened a menu	已打开菜单
+Moved the pointer	已移动指针
+Setting a field	正在设置字段
+Set a field	已设置字段
+Selected text	已选择文本
+Choosing an option	正在选择选项
+Chose an option	已选择选项
+Toggling a checkbox	正在切换复选框
+Toggled a checkbox	已切换复选框
+Uploading a file	正在上传文件
+Uploaded a file	已上传文件
+Answering a dialog	正在回答对话框
+Answered a dialog	已回答对话框
+Resizing the page	正在调整页面大小
+Resized the page	已调整页面大小
+Checking the console	正在检查控制台
+Checked the console	已检查控制台
+Checking network requests	正在检查网络请求
+Checked network requests	已检查网络请求
+Forward Delete	前向删除
+Page Up	向上翻页
+Page Down	向下翻页
+Listing open apps	正在列出打开的应用
+Listed open apps	已列出打开的应用
+Listing windows	正在列出窗口
+Listed windows	已列出窗口
+Listing app windows	正在列出应用窗口
+Listed app windows	已列出应用窗口
+Quitting an app	正在退出应用
+Quit an app	已退出应用
+Using the computer	正在使用电脑
+Used the computer	已使用电脑
+Took a screenshot	已截图
+Reading the screen	正在读取屏幕
+Read the screen	已读取屏幕
+Starting file transfer	正在开始文件传输
+running command	正在运行命令
+running bash command	正在运行 bash 命令
+executing command	正在执行命令
+Searching Captains	正在搜索 Captain
+Searched Captains	已搜索 Captain
+Searching Sentry for	正在 Sentry 中搜索
+Searched Sentry for	已在 Sentry 中搜索
+Reacted in	已在以下位置回应
+Editing a message in	正在编辑消息于
+Edited a message in	已编辑消息于
+Deleting a message in	正在删除消息于
+Deleted a message in	已删除消息于
+Running commands	正在运行命令
+Ran commands	已运行命令
+Listing subagents	正在列出子代理
+Listed subagents	已列出子代理
+Searching the web	正在搜索网页
+Searched the web	已搜索网页
+Listing operations	正在列出操作
+Listed operations	已列出操作
+Commenting on	正在评论
+Commented on	已评论
+Uploading asset for	正在上传资源用于
+Uploaded asset for	已上传资源用于
+Updating findings on	正在更新发现于
+Updated findings on	已更新发现于
+Updating review thread on	正在更新评审线程于
+Updated review thread on	已更新评审线程于
+Shared · Project	共享 · 项目
+Personal · This project	个人 · 此项目
+Personal · Across projects	个人 · 跨项目
+Memory topic	记忆主题
+Message from	消息来自
+This visual could not be shown	无法显示此可视化
+Part of this visual hit an error	此可视化的一部分出错
+Open visual	打开可视化
+Transcript read failed	读取对话记录失败
+Disable line wrapping	禁用自动换行
+Wrap lines	自动换行
+Over the 250 MB file limit	超过 250 MB 文件限制
+Upload unavailable	上传不可用
+Thread unavailable	线程不可用
+Image copied	图片已复制
+Copy video address	复制视频地址
+Video address copied	视频地址已复制
+Over $1	超过 $1
+Over $1 total	总计超过 $1
+voice capture warm-up failed	语音捕获预热失败
+voice session failed	语音会话失败
+Cancel voice input	取消语音输入
+Voice input failed, retry	语音输入失败，请重试
+Describe a task	描述任务
+Cancel send and keep text	取消发送并保留文本
+Discard recording	丢弃录音
+Stop recording and keep text	停止录音并保留文本
+Processing voice input	正在处理语音输入
+Pasted as text	已作为文本粘贴
+Ask Capy about this	就此询问 Capy
+Leave a review	留下评审
+Add to prompt	添加到提示词
+Send to	发送到
+Send to Capy	发送给 Capy
+The audio track could not be decoded	无法解码音轨
+The audio tracks could not be read	无法读取音轨
+The file is too large to read its audio	文件过大，无法读取其音频
+The audio is longer than 10 minutes	音频超过 10 分钟
+· Track	· 轨道
+Back to the video	返回视频
+Open the audio tracks	打开音轨
+Audio view	音频视图
+Audio tracks of	音轨属于
+Reading audio	正在读取音频
+Decoding audio	正在解码音频
+Unmute track	取消静音轨道
+Mute track	静音轨道
+over 2 MB	超过 2 MB
+format not supported	格式不支持
+Copy as Markdown	复制为 Markdown
+Allow pop-ups to open the diagram in a new window	允许弹出窗口以在新窗口中打开图表
+Could not open a new window	无法打开新窗口
+Sequence diagram	时序图
+Class diagram	类图
+State diagram	状态图
+ER diagram	ER 图
+Gantt chart	甘特图
+Pie chart	饼图
+User journey	用户旅程
+Git graph	Git 图
+Quadrant chart	象限图
+Mermaid diagram	Mermaid 图表
+Copy Mermaid source	复制 Mermaid 源码
+Could not find this file in the linked folder	在链接文件夹中找不到此文件
+No organization is selected	未选择组织
+PR #	PR #
+Review of	评审：
+requested changes on	请求更改于
+Done pressed on	已按下完成于
+Running a script	正在运行脚本
+Ran a script	已运行脚本
+Posting to	正在发布到
+Posted to	已发布到
+Reacting in	正在回应于
+Paid 256 GB machine size for threads, subagents, and automations	为线程、子代理和自动化提供付费 256 GB 机器大小
+Revyl cloud devices: the mobile tools, session endpoints, and Mobile pane	Revyl 云设备：移动工具、会话端点和移动面板
+Revyl cloud Macs attached beside a thread's machine: the mac tool and the revyl-mac provider	附加在线程机器旁的 Revyl 云 Mac：mac 工具和 revyl-mac 提供商
+Modal Windows Server 2025 VMs attached beside a thread's machine: the windows tool and the modal-windows provider	附加在线程机器旁的 Modal Windows Server 2025 VM：windows 工具和 modal-windows 提供商
+Modal cloud GPU VMs attached beside a thread's machine: the gpu tool and the modal-gpu provider	附加在线程机器旁的 Modal 云 GPU VM：gpu 工具和 modal-gpu 提供商
+Waive credit limits and charges for this organization	为此组织免除额度限制和费用
+Priority support and Slack Connect	优先支持和 Slack Connect
+Running machine memory the organization may hold at once, in GB	组织可同时持有的运行机器内存，单位 GB
+Running machine memory one service user may hold, in GB	一个服务用户可持有的运行机器内存，单位 GB
+The largest machine size the organization may start	组织可启动的最大机器大小
+Distinct file bytes the organization's drives may hold, and the most one drive may hold, in GB	组织驱动器可持有的不同文件字节数，以及单个驱动器可持有的最大值，单位 GB
+Days a replaced drive version stays restorable: every version for one day, then the 20 newest and one per day. The version before a delete of more than 20 paths stays 30 days, or this many when longer	被替换的驱动器版本可恢复的天数：所有版本保留一天，然后保留最新的 20 个和每天一个。删除超过 20 个路径之前的版本保留 30 天，若此值更长则按此值
+GB that only drive history may hold; over it the oldest daily versions go first	仅驱动器历史可持有的 GB 数；超出时最旧的每日版本先被移除
+Memory of the machine each pull request review boots, in GB: 4, 8, 16, 32, 64, or 128	每个拉取请求评审启动的机器内存，单位 GB：4、8、16、32、64 或 128
+New cloud machines run on CapySandbox KVM microVMs via capysandbox-api and capysandbox-ingress	新云机器通过 capysandbox-api 和 capysandbox-ingress 在 CapySandbox KVM 微虚拟机上运行
+On staging, route new CapySandbox machines and snapshots for this organization to capysandbox-prod with env_id=staging, disjoint staging KMS keys, and stg- portal slugs on oncapy.net	在预发布环境中，将此组织的新 CapySandbox 机器和快照路由到 capysandbox-prod，使用 env_id=staging、独立的预发布 KMS 密钥和 oncapy.net 上的 stg- 门户 slug
+The DeepSeek V4.1 Flash and GLM-5.3-Flash models that Gravity serves free with ads appear in the model picker, and runs on them are admitted	Gravity 通过广告免费提供的 DeepSeek V4.1 Flash 和 GLM-5.3-Flash 模型会出现在模型选择器中，并允许在其上运行
+Unlocks Morph abliterated models in the model picker when the organization also has an active Capy-managed Morph API key	当组织还有活跃的 Capy 管理的 Morph API 密钥时，在模型选择器中解锁 Morph abliterated 模型
+Cloud machines fetch from Cloudflare instead of AWS when the environment switch is on. Pushes and GitHub CLI requests stay on AWS. Changes take effect at the next credential refresh	环境开关开启时，云机器从 Cloudflare 而不是 AWS 获取。推送和 GitHub CLI 请求仍使用 AWS。更改在下次凭据刷新时生效
+Lets this organization load UI plugins, call plugin UI endpoints, and give agents the plugin UI check and preview tools	允许此组织加载 UI 插件、调用插件 UI 端点，并为代理提供插件 UI 检查和预览工具
+The device gateway accepts engine publishes; off answers each publish with an error and the engine keeps its edits until publishing is back on	设备网关接受引擎发布；关闭时每次发布都会返回错误，引擎会保留其编辑直到发布重新开启
+Memory mounts, prompt injection, and saves on eligible jams	在符合条件的 jam 上挂载记忆、注入提示词并保存
+Review rounds read live telemetry through the organization's read-only MCP servers and record a production-impact note	评审轮次通过组织的只读 MCP 服务器读取实时遥测，并记录生产影响说明
+PR filter rules can be saved with a Repository condition, and the rule editor offers it; off refuses new repository conditions while stored ones keep filtering	PR 过滤规则可以保存 Repository 条件，规则编辑器会提供该条件；关闭时拒绝新的仓库条件，已保存的条件继续过滤
+Superadmins can add and change Explore listings; off refuses every new admin proposal while the review queue keeps deciding the ones already submitted	超级管理员可以添加和更改探索列表；关闭时拒绝所有新的管理员提议，审核队列继续决定已提交的提议
+Asleep E2B pull request review machines delete after 24 hours instead of the deployment's general retention window; off or killed stops the review retention pass without a deploy	休眠的 E2B 拉取请求评审机器在 24 小时后删除，而不是部署的通用保留窗口；关闭或终止会在不部署的情况下停止评审保留处理
+The November 2026 pricing menu split: each new organization gets the control or lead menu, inherited from its creator	2026 年 11 月定价菜单拆分：每个新组织获得 control 或 lead 菜单，继承自其创建者
+The thread list and sidebar read from a database replica unless the reader wrote in the last 3 seconds or the replicas lag; off reads the primary	线程列表和侧边栏从数据库副本读取，除非读取者在最近 3 秒内写入或副本滞后；关闭时读取主库
+The Captain list reads from a database replica unless the reader wrote in the last 3 seconds or the replicas lag; off reads the primary	Captain 列表从数据库副本读取，除非读取者在最近 3 秒内写入或副本滞后；关闭时读取主库
+The thread page's thread read comes from a database replica unless the reader wrote in the last 3 seconds or the replicas lag; off reads the primary	线程页面的线程读取来自数据库副本，除非读取者在最近 3 秒内写入或副本滞后；关闭时读取主库
+The issue list reads from a database replica unless the reader wrote in the last 3 seconds or the replicas lag; off reads the primary	问题列表从数据库副本读取，除非读取者在最近 3 秒内写入或副本滞后；关闭时读取主库
+The pull request list reads from a database replica unless the reader wrote in the last 3 seconds or the replicas lag; off reads the primary	拉取请求列表从数据库副本读取，除非读取者在最近 3 秒内写入或副本滞后；关闭时读取主库
+Gates Linear issue sync for this organization, starting with read-only coverage counts for verified Linear Issue webhooks; off changes nothing	为此组织控制 Linear 问题同步，从已验证 Linear Issue Webhook 的只读覆盖计数开始；关闭时不更改任何内容
+similarity index	相似度索引
+similarity index 100%	相似度索引 100%
+Add comment	添加评论
+Expand down	向下展开
+Expand up	向上展开
+Text content truncated:	文本内容已截断：
+Text content unavailable:	文本内容不可用：
+Patch incomplete, full diff unavailable	补丁不完整，完整差异不可用
+Full diff unavailable	完整差异不可用
+Could not load lines, click to retry	无法加载行，点击重试
+Show remaining lines	显示剩余行
+Show unmodified lines	显示未修改的行
+Expand all lines	展开所有行
+Unsupported patch format, showing raw text	不支持的补丁格式，显示原始文本
+Expand file	展开文件
+Collapse file	折叠文件
+Import progress	导入进度
+Choose project	选择项目
+Create new project	创建新项目
+Deselect session	取消选择会话
+Select session	选择会话
+Import failed	导入失败
+Unavailable project	不可用的项目
+Import results	导入结果
+Previously imported here	之前已导入此处
+Existing project	现有项目
+Loading project creation	正在加载项目创建
+Imported sessions	已导入会话
+Import needs attention	导入需要处理
+Import complete	导入完成
+Retry failed	重试失败
+Choose a project to continue	选择项目以继续
+Map projects	映射项目
+of 2	/ 2
+Could not record your choice, sign in and try again	无法记录你的选择，请登录后重试
+Could not revoke access, try again	无法撤销访问权限，请重试
+Preview truncated	预览已截断
+Markdown did not load	Markdown 未加载
+Rendered preview is unavailable	渲染预览不可用
+Image did not load	图片未加载
+Image preview is unavailable	图片预览不可用
+Image is too large to preview	图片过大，无法预览
+Platform not installed	平台未安装
+File did not load	文件未加载
+File is too large to preview	文件过大，无法预览
+Preview is unavailable	预览不可用
+Organization name saved	组织名称已保存
+Organization image updated	组织图片已更新
+Organization image removed	组织图片已移除
+Organization deleted	组织已删除
+Set the image used for this organization	设置此组织使用的图片
+Immediately cancels active subscriptions and disables the organization, its projects, credentials, invitations, and member access; restoration recovers access but leaves subscriptions canceled	立即取消活跃订阅并禁用组织、其项目、凭据、邀请和成员访问；恢复会恢复访问权限，但订阅保持取消状态
+Could not delete organization	无法删除组织
+Could not remove organization image	无法移除组织图片
+Could not update organization image	无法更新组织图片
+Could not rename organization	无法重命名组织
+Up to 8 letters before each issue number, blank for the default	每个问题编号前最多 8 个字母，留空使用默认值
+Issue prefix restored	问题前缀已恢复
+Issue prefix saved	问题前缀已保存
+Could not save the issue prefix	无法保存问题前缀
+Sharing saved	共享设置已保存
+Preselected for everyone who has not picked their own default	为所有未选择自己默认值的人预选
+Could not change sharing	无法更改共享设置
+Could not change your default	无法更改你的默认值
+This plugin is not available	此插件不可用
+Built in a Capy thread, not reviewed by Capy	在 Capy 线程中构建，未经 Capy 审核
+Capy proposed this for everyone, and only an admin can turn on a plugin with hooks or UI for everyone	Capy 为所有人提议了此插件，只有管理员可以为所有人开启带 Hooks 或 UI 的插件
+Capy proposed this for everyone, and only an admin can turn on a plugin with organization API keys for everyone	Capy 为所有人提议了此插件，只有管理员可以为所有人开启带组织 API 密钥的插件
+Visible only to you, share it later from its page	仅你可见，之后可从其页面共享
+Ask an admin to add this plugin	请管理员添加此插件
+This plugin is shared in	此插件共享于
+This plugin is no longer shared	此插件已不再共享
+Admin actions	管理员操作
+An admin turned it on for every member, there is nothing to add	管理员已为所有成员开启，无需添加
+You share this plugin	你共享了此插件
+No teammate has added it yet	还没有队友添加它
+Add for me	为我添加
+Loading plugins	正在加载插件
+Could not load shared plugins	无法加载共享插件
+No plugins shared yet	还没有共享的插件
+Set Access to Teammates can add it on a plugin of yours and it shows up here	将你的插件访问权限设置为“队友可以添加”，它就会显示在这里
+Shared by	共享者
+Could not search shared plugins	无法搜索共享插件
+shell commands	shell 命令
+pull request changes	拉取请求更改
+every tool Capy runs	Capy 运行的每个工具
+Capy opens or edits a pull request	Capy 打开或编辑拉取请求
+when Capy finishes a turn	当 Capy 完成一轮时
+before Capy compacts a long thread	在 Capy 压缩长线程之前
+adds context for Capy	为 Capy 添加上下文
+can block it or add context	可以阻止它或添加上下文
+adds a note for Capy	为 Capy 添加备注
+can send it back to work	可以将其送回继续工作
+Only me	仅我
+Teammates can add it	队友可以添加
+, teammates who added it in this project move to this one, and copies in other projects stay as they are and stop updating	，在此项目中添加它的队友会迁移到此项目，其他项目中的副本保持不变并停止更新
+New versions	新版本
+You review	你审查
+Visible only to you	仅你可见
+Listed under Shared by teammates, each person reviews it before adding	列在“队友共享”下，每个人在添加前都会审查
+On for every member, admins manage it	对所有成员开启，由管理员管理
+On for every member	对所有成员开启
+Review it before subscribing	订阅前请检查
+Could not complete checkout	无法完成结账
+The subscription belongs to one organization	订阅属于一个组织
+Continue to checkout	继续结账
+, then $	，然后 $
+Completing your subscription	正在完成订阅
+Complete purchase	完成购买
+This offer isn't available here	此优惠在此不可用
+This card or organization already used an intro offer, or the offer ran out	此卡或组织已使用过介绍优惠，或优惠已用完
+Could not start checkout	无法开始结账
+Could not add the promotion's credits	无法添加促销额度
+Could not check this organization's plan, try again shortly	无法检查此组织的套餐，请稍后重试
+already has a plan, so this offer needs an organization without one	已有套餐，因此此优惠需要一个没有套餐的组织
+Starting trial	正在开始试用
+Starting checkout	正在开始结账
+Your current plan stays until the end of the cycle	你当前的套餐会保留到周期结束
+Subscribed at the regular price	已按正常价格订阅
+Review it before claiming	领取前请检查
+Could not claim this promotion	无法领取此促销
