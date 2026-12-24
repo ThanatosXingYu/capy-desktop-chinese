@@ -1,0 +1,555 @@
+# English	Chinese (Simplified)
+Cannot initialize the same private elements twice on an object	无法在同一对象上两次初始化相同的私有元素
+Private element is not present on this object	此对象上不存在该私有元素
+maxBase64Length must be a non-negative safe integer	maxBase64Length 必须是非负安全整数
+Expected a stream source.	需要流源。
+Framed response cancelled	分帧响应已取消
+Too many raw streams	原始流过多
+Invalid raw stream ID	无效的原始流 ID
+Incomplete frame	不完整的帧
+Incomplete raw stream	不完整的原始流
+Invalid frame	无效的帧
+Raw stream already ended	原始流已结束
+FormData is not supported with GET requests	GET 请求不支持 FormData
+No response body for framed response	分帧响应没有响应体
+Stream ended before first object	流在首个对象之前结束
+Stream schemas require at least one content type	流模式至少需要一种内容类型
+WithHeaders schemas cannot be nested	WithHeaders 模式不能嵌套
+WithHeaders cannot wrap an upgrade	WithHeaders 不能包装升级
+GPC opt-out markers cannot carry signal data	GPC 退出标记不能携带信号数据
+Expected browser-observed timestamped touches or a GPC opt-out marker	需要浏览器观察到的时间戳触点或 GPC 退出标记
+Option `regexConstructor` is not provided	未提供 `regexConstructor` 选项
+Named callout argument must be a number	命名标注参数必须是数字
+Undefined callout name	未定义的标注名称
+Unexpected named callout kind	意外的命名标注类型
+Group name not defined to the left	左侧未定义组名
+Invalid code point out of range in JS	JS 中代码点超出范围
+KaTeX parse error:	KaTeX 解析错误：
+at end of input:	在输入末尾：
+Turn on strict / LaTeX faithfulness mode, which throws an error if the input uses features that are not supported by LaTeX.	开启严格 / LaTeX 忠实模式，当输入使用 LaTeX 不支持的功能时抛出错误。
+Trust the input, enabling all HTML features such as \url.	信任输入，启用所有 HTML 功能，例如 \url。
+Limit the number of macro expansions to the specified number, to prevent e.g. infinite macro loops. If set to Infinity, the macro expander will try to fully expand as in LaTeX.	将宏展开次数限制为指定数量，以防止例如无限宏循环。如果设为 Infinity，宏展开器会像 LaTeX 一样尝试完全展开。
+Unexpected schema type; settings must declare an explicit default.	意外的模式类型；设置必须声明显式默认值。
+unrecognized '	无法识别 '
+Invalid unit: '	无效单位：'
+The gantt chart takes too much work to schedule.	甘特图调度工作量过大。
+Invalid date:	无效日期：
+Failed to find a valid date that was not excluded by `excludes` after 10,000 iterations.	经过 10,000 次迭代后仍未找到未被 `excludes` 排除的有效日期。
+It is not possible to have actors with the same id, even if one is destroyed before the next is created. Use 'AS' aliases to simulate the behavior	不可能有相同 id 的参与者，即使一个在下一个创建之前被销毁。请使用 'AS' 别名来模拟该行为
+a string, a number, a name, or an opening bracket	字符串、数字、名称或左括号
+a terminal, a name, or an opening bracket	终结符、名称或左括号
+a literal, a name, a dot, or an opening parenthesis	字面量、名称、点或左圆括号
+token of type ')'	类型为 ')' 的 token
+No railroad diagram keyword found.	未找到铁路图关键字。
+Incorrect usage of "merge". Cannot merge a branch to itself	“merge”用法错误。不能将分支合并到自身
+Incorrect usage of "merge". Both branches have same head	“merge”用法错误。两个分支具有相同的 head
+Incorrect usage of "cherryPick". Source commit id should exist and provided	“cherryPick”用法错误。源提交 ID 应存在且已提供
+Invalid operation: The specified parent commit is not an immediate parent of the cherry-picked commit.	无效操作：指定的父提交不是被拣选提交的直接父提交。
+Incorrect usage of cherry-pick: If the source commit is a merge commit, an immediate parent commit must be specified.	cherry-pick 用法错误：如果源提交是合并提交，必须指定直接父提交。
+Incorrect usage of "cherryPick". Source commit is already on current branch	“cherryPick”用法错误。源提交已在当前分支上
+a statement, a title, or a line break	语句、标题或换行
+Functional Requirement	功能需求
+Interface Requirement	接口需求
+Performance Requirement	性能需求
+Physical Requirement	物理需求
+Design Constraint	设计约束
+Requirement diagram applies too many style declarations.	需求图应用了过多样式声明。
+Doc Ref	文档引用
+a domain, a transition, a title, or a line break	领域、转换、标题或换行
+Emergent Practices	涌现实践
+Good Practices	良好实践
+Best Practices	最佳实践
+Novel Practices	新颖实践
+The segmenter passed must have a granularity of "word"	传入的分段器粒度必须为 "word"
+newlineIsToken may not be used with patch-generation functions, only with diffing functions	newlineIsToken 不能与补丁生成函数一起使用，只能与差异比较函数一起使用
+\ No newline at end of file	\ 文件末尾没有换行
+Cannot omit file headers on a multi-file patch. (The result would be unparseable; how would a tool trying to apply the patch know which changes are to which file?)	多文件补丁不能省略文件头。（结果将无法解析；尝试应用补丁的工具如何知道哪些更改属于哪个文件？）
+oldFileName must be specified for Git patches	Git 补丁必须指定 oldFileName
+newFileName must be specified for Git patches	Git 补丁必须指定 newFileName
+unexpected EOF	意外的 EOF
+invalid distance	无效距离
+stream finished	流已结束
+invalid UTF-8 data	无效的 UTF-8 数据
+date not in range 1980-2099	日期不在 1980-2099 范围内
+stream finishing	流正在结束
+unknown compression type	未知压缩类型
+Cycle detected	检测到循环
+expected quote	需要引号
+unterminated string	未终止的字符串
+expected attribute value	需要属性值
+expected id after "#"	“#”后需要 id
+expected attribute name after "["	“[”后需要属性名
+expected "]"	需要“]”
+expected "," (selector lists are the only supported combinator)	需要“,”（仅支持选择器列表组合器）
+Invariant Violation	不变量违规
+Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types	`prop-types` 包不支持直接调用 PropTypes 验证器。请使用 PropTypes.checkPropTypes() 调用它们。详情见 http://fb.me/use-check-prop-types
+Invalid prop `stripe` supplied to `Elements`. We recommend using the `loadStripe` utility from `@stripe/stripe-js`. See https://stripe.com/docs/stripe-js/react#elements-props-stripe for details.	传给 `Elements` 的 `stripe` 属性无效。建议使用 `@stripe/stripe-js` 中的 `loadStripe` 工具。详情见 https://stripe.com/docs/stripe-js/react#elements-props-stripe。
+Unsupported prop change on Elements: You cannot change the `stripe` prop after setting it.	Elements 上不支持的属性更改：设置后不能更改 `stripe` 属性。
+calls useElements()	调用 useElements()
+Invalid options.mode. mode must be 'billing' or 'shipping'.	无效的 options.mode。mode 必须是 'billing' 或 'shipping'。
+You must supply options.mode. mode must be 'billing' or 'shipping'.	必须提供 options.mode。mode 必须是 'billing' 或 'shipping'。
+calls useStripe()	调用 useStripe()
+Revenue by region	按地区收入
+Compound growth	复合增长
+Latency by region	按地区延迟
+Seat pricing	席位定价
+Pull request merge rate	拉取请求合并率
+Sandboxing stacks: runc, gVisor, Kata, Firecracker, Cloud Hypervisor	沙箱技术栈：runc、gVisor、Kata、Firecracker、Cloud Hypervisor
+Expected element "Order total" to contain "$42.00", found "$46.00"	预期元素“Order total”包含“$42.00”，实际为“$46.00”
+Timed out after 30s waiting for the 3DS frame	等待 3DS 帧 30 秒后超时
+Reconnect drops events admitted during a disconnect	重连会丢弃断开期间接纳的事件
+Event store window read walks the wrong way	事件存储窗口读取方向错误
+New Tab	新标签页
+Message #launch	消息 #launch
+Draft for the launch thread	发布线程的草稿
+Fanning out the host probes	正在分发主机探测
+3 failing specs	3 个失败的测试规格
+Linting the event store	正在检查事件存储
+Running the reconnect probe	正在运行重连探测
+Exit code 1: 2 of 14 reconnect cases failed	退出码 1：14 个重连用例中 2 个失败
+Checking the working tree	正在检查工作树
+Watching CI on PR 218	正在监视 PR 218 的 CI
+Waiting for CI on PR 218	正在等待 PR 218 的 CI
+Rebase onto develop	变基到 develop
+Reading the fix branch log	正在读取修复分支日志
+Compare with current file	与当前文件比较
+tool crashed: Error: boom	工具崩溃：Error: boom
+Checking the reconnect window	正在检查重连窗口
+Checking the KVM test log	正在检查 KVM 测试日志
+test result: ok. 214 passed	测试结果：ok。214 项通过
+The jailer build needs static musl	jailer 构建需要静态 musl
+Patching the linker flags	正在修补链接器标志
+Waiting on the proof run	正在等待验证运行
+Transferred 1 file	已传输 1 个文件
+Done in 4.2s	4.2 秒内完成
+Work group, flat	工作组，平铺
+Collapsed by default	默认折叠
+Shell body	Shell 正文
+Task 1	任务 1
+Running the core suite	正在运行核心测试套件
+Message body	消息正文
+Diff body	差异正文
+Work group with folded batches	带折叠批次的工作组
+Computer use and browser steps	电脑使用和浏览器步骤
+Message delivered.	消息已送达。
+Running the event store suite	正在运行事件存储测试套件
+Vite preview	Vite 预览
+Suite is green, writing it up.	测试套件通过，正在撰写报告。
+Walkthrough after the fix	修复后的导览
+Message delivered with 1 file.	消息已送达，含 1 个文件。
+Rebasing onto the release branch	正在变基到发布分支
+Keep it a draft	保持为草稿
+Mark it ready for review	标记为可供评审
+Which suites should run there?	应在那里运行哪些测试套件？
+Only the event-store tests	仅事件存储测试
+The full package suite	完整包测试套件
+Try again?	重试？
+Running the reconnect suite	正在运行重连测试套件
+Send me the image check page	把图片检查页面发给我
+Message delivered with 3 files.	消息已送达，含 3 个文件。
+Turn ended.	轮次已结束。
+Watching run 13c.	正在监视运行 13c。
+Checking run 13c status	正在检查运行 13c 状态
+Reading the restart journal	正在读取重启日志
+Checking the ops worktree	正在检查运维工作树
+Reading recent ops commits	正在读取最近的运维提交
+Counting stops against errors.	正在统计停止与错误。
+Counting stops and errors	统计停止与错误
+Running 48 tests using 4 workers	使用 4 个 worker 运行 48 项测试
+Checking the worktree first.	先检查工作树。
+Checking the worktree	正在检查工作树
+Running the core test suite	正在运行核心测试套件
+Building the desktop app	正在构建桌面应用
+Seeding the local database	正在填充本地数据库
+Running the browser e2e suite	正在运行浏览器端到端测试套件
+The full CI gate runs last.	完整 CI 门禁最后运行。
+Running the full CI gate	正在运行完整 CI 门禁
+Replaying the migration dry run	正在重放迁移演练
+Profiling the web bundle	正在分析 Web 包
+Command timed out after 600.0s.	命令在 600.0 秒后超时。
+Comparing regions by percentile.	按百分位比较地区。
+Drawing it.	正在绘制。
+Now chart churn by signup cohort	现在按注册群组绘制流失图
+Charting churn by cohort.	正在按群组绘制流失图。
+Churn by cohort	按群组流失
+the exporter rollout	导出器推广
+issue keyboard navigation	问题键盘导航
+the release checklist	发布检查清单
+stacking tokens	堆叠 token
+Finding the group header	正在查找群组标题
+Building the iOS target	正在构建 iOS 目标
+Pushing the branch	正在推送分支
+Booting a fresh machine	正在启动全新机器
+Reading the boot trace	正在读取启动跟踪
+Timing the snapshot restore	正在计时快照恢复
+Finding the backoff	正在查找退避
+Running the billing suite	正在运行账单测试套件
+And on iOS?	那 iOS 呢？
+Build the group look on iOS	在 iOS 上构建群组外观
+Cold start trace	冷启动跟踪
+Retry backoff in the scheduler	调度器中的重试退避
+Billing suite	账单测试套件
+The 0.4 launch week	0.4 发布周
+The composer rail and its chips	输入框栏及其标签
+Investigate slow cold starts	调查缓慢的冷启动
+Wire OTLP exporter into workers	将 OTLP 导出器接入 worker
+looks good, merge it	看起来不错，合并吧
+Agent tools for issues	问题的代理工具
+Issues v1	问题 v1
+Pick A or B for the sidebar row	为侧边栏行选择 A 或 B
+is the toast fix on staging yet?	Toast 修复已在预发布环境了吗？
+Morning standup digest	早间站会摘要
+Message delivered	消息已送达
+Report delivered	报告已送达
+Nothing needs you today.	今天没有需要你处理的事项。
+And the rest of the crew	以及团队其余成员
+Inspecting the recording	正在检查录音
+Reviewing recent changes	正在评审最近更改
+Running the auth tests	正在运行认证测试
+Checking types	正在检查类型
+Waiting for the crew	正在等待团队
+Crew sweep	团队巡检
+What still needs me today?	今天还有什么需要我处理？
+Run the replay test with it	用它运行重放测试
+Skip the test	跳过测试
+Ship without the replay test	不带重放测试发布
+Pick the retry cap	选择重试上限
+Keeps the current cap	保持当前上限
+Raises the cap to 5	将上限提高到 5
+Running the report total tests	正在运行报告总计测试
+Message delivered with 1 file	消息已送达，含 1 个文件
+Exit code 0	退出码 0
+Not yet	尚未
+Leaves it open	保持打开
+Pick the release window	选择发布窗口
+Ships with the 18:00 deploy	随 18:00 部署发布
+Waits for the weekly train	等待每周发布列车
+Pick a day for the credits retry	选择额度重试的日期
+Runs it this afternoon	今天下午运行
+Runs it Monday morning	周一早上运行
+Keep it	保留它
+Checking the ring fix	正在检查环形修复
+You picked Merge	你选择了合并
+You picked Thursday	你选择了周四
+Tooltips stay inside split panes	提示框保持在分屏内
+whatever the ticket says	按工单所说
+Otogi standing triggers	Otogi 常设触发器
+Daily standup digest	每日站会摘要
+is the staging deploy done?	预发布部署完成了吗？
+where are we on the iOS build?	iOS 构建进展如何？
+Decide on the ring fix	决定环形修复
+Three things before it ships:	发布前有三件事：
+Growth crew	增长团队
+Here is what the audit found.	以下是审计发现。
+Checked by hand	已手动检查
+The tool was released in	该工具发布于
+Slowest passing screen	最慢的通过屏幕
+Playthrough passed	通关测试通过
+Playthrough not run yet	尚未运行通关测试
+Screens passing	通过的屏幕
+Drive nightly systems verified	Drive 夜间系统已验证
+About 3 screens	约 3 个屏幕
+All 6 screens	全部 6 个屏幕
+All 6 plus mobile	全部 6 个加移动端
+About 2 more findings	约再多 2 个发现
+Finishes wave 4	完成第 4 波
+Waves 4 and 5	第 4 和第 5 波
+The rule stays in CREW.md	规则保留在 CREW.md 中
+Signing in to AWS	正在登录 AWS
+Installing Capy 0.9.4	正在安装 Capy 0.9.4
+Build the Windows installer	构建 Windows 安装程序
+Fix the reconnect race	修复重连竞态
+Notarize the Mac build	公证 Mac 构建
+Tighten the settings rows	收紧设置行
+Check the installer upgrade path	检查安装程序升级路径
+Signing in to GitHub	正在登录 GitHub
+Running the staging migration	正在运行预发布迁移
+Loading the deploy key	正在加载部署密钥
+Signing in to npm	正在登录 npm
+Done pressed in the terminal	在终端中按下了完成
+Ledger backfill for last quarter	上季度账本回填
+Listing crew PRs	正在列出团队 PR
+is the tooltip fix merged?	提示框修复合并了吗？
+and a list that runs past 9?	以及超过 9 项的列表？
+Signing in to GitHub and npm	正在登录 GitHub 和 npm
+Checks green, review clean	检查通过，评审干净
+is the ring fix ready?	环形修复准备好了吗？
+Dispatching the desktop build	正在分派桌面构建
+Reading the thread now	正在读取线程
+Pulling the seat numbers	正在拉取席位数据
+TestFlight build 213 is green	TestFlight 构建 213 已通过
+staging deploy is through	预发布部署已完成
+and settings in both themes?	以及两种主题下的设置？
+The thread matrix renders too	线程矩阵也能渲染
+and every screen I checked	以及我检查的每个屏幕
+the last two are the worst	最后两个最差
+same on mine, only in landscape	我的也一样，仅横屏时
+On it	正在处理
+can the backfill run before 6?	回填能在 6 点前运行吗？
+Approve the Block Party goal	批准 Block Party 目标
+Raise the budget for unit-01	提高 unit-01 的预算
+Raise the crew size for wave 4	提高第 4 波的团队规模
+Allow Gemini 4 Neon for unit-01	允许 unit-01 使用 Gemini 4 Neon
+Keep the new crew rule	保留新团队规则
+Settings row, three states	设置行，三种状态
+Every sidebar state at 1440	1440 宽度下的每种侧边栏状态
+Pull view, before and after	拉取视图，前后对比
+Voiceover on its own	单独配音
+Voiceover in mono	单声道配音
+Interview with four tracks	四轨访谈
+Running the visual suite	正在运行视觉测试套件
+Message delivered with 2 files	消息已送达，含 2 个文件
+Message delivered to the user.	消息已送达用户。
+ok how do we fix this	好，我们怎么修复这个
+Updating incident and coverage	正在更新事件和覆盖范围
+Verifying the fix	正在验证修复
+Shipping and reviewing the PR	正在发布并评审 PR
+Verifying the generic fix	正在验证通用修复
+No matches found	未找到匹配项
+Running full repository checks	正在运行完整仓库检查
+Mapping VM capability behaviors	正在映射 VM 能力行为
+Extending compatibility coverage	正在扩展兼容性覆盖
+Verifying expanded policy	正在验证扩展策略
+Updating and reviewing the PR	正在更新并评审 PR
+Awaiting VM snapshot approval	正在等待 VM 快照批准
+Tracing merged incident history	正在追踪已合并的事件历史
+Sent messages to 1 of 1 tasks	已向 1/1 个任务发送消息
+optional VM capability	可选 VM 能力
+settings list tables	设置列表表格
+Finding height reads	正在查找高度读取
+Reading recent commits	正在读取最近提交
+Running the toast suite	正在运行 Toast 测试套件
+Start from the failing suite.	从失败的测试套件开始。
+Checking which toast cases fail	正在检查哪些 Toast 用例失败
+Exit code 1	退出码 1
+Finding toast height reads	正在查找 Toast 高度读取
+Refresh the toast snapshots	刷新 Toast 快照
+Started Subagent 1.	已启动子代理 1。
+Subagent 1 completed.	子代理 1 已完成。
+Rebasing on the stacking branch	正在堆叠分支上变基
+Successfully rebased.	变基成功。
+Push it and wait for CI.	推送并等待 CI。
+Bump the web package version.	提升 Web 包版本。
+Bumping the web package	正在提升 Web 包版本
+Reading the branch history	正在读取分支历史
+Now update the changelog entry.	现在更新更新日志条目。
+Session started on iPhone 15	会话在 iPhone 15 上开始
+Get started button	开始按钮
+Email field	邮箱字段
+Continue button	继续按钮
+Session stopped after 5 minutes	会话在 5 分钟后停止
+Session started on Pixel 9	会话在 Pixel 9 上开始
+Settings tab	设置标签页
+Appearance row	外观行
+Pixel 9 added to this thread	Pixel 9 已添加到此线程
+Remote build started	远程构建已开始
+Club Capy	Club Capy
+Reading the release calendar	正在读取发布日历
+Draft the 0.5.0 release notes	起草 0.5.0 发布说明
+send me the REL-41 report	把 REL-41 报告发给我
+Security Threat Model	安全威胁模型
+No such tool available: read	没有可用工具：read
+Checking deploy	正在检查部署
+Waiting on a 900s timer.	正在等待 900 秒计时器。
+Request log	请求日志
+Metrics only	仅指标
+A counter per key, no log lines	每个键一个计数器，无日志行
+Pick who sees the 429 dashboard	选择谁可以查看 429 仪表板
+Rate limit trace	速率限制跟踪
+Staging only	仅预发布
+Leaves the flag off everywhere	在所有地方关闭该标志
+Pick when the GA note goes out	选择 GA 通知的发送时间
+With the merge	随合并
+Next Tuesday	下周二
+Halves free plan throughput	将免费套餐吞吐量减半
+Keeps one limit for every plan	所有套餐保持同一限制
+Pick the Redis window size	选择 Redis 窗口大小
+Smooths bursts, 6 times the keys	平滑突发，键数量 6 倍
+Flag config	标志配置
+Edited in the flags dashboard	在标志仪表板中编辑
+Reviewed like any other change	像其他更改一样评审
+Pick who gets the Acme heads-up	选择谁收到 Acme 提醒
+I email their on-call directly	我直接给他们的值班人员发邮件
+Rate limits page	速率限制页面
+A new page under API reference	API 参考下的新页面
+Errors page	错误页面
+A section under the 429 error	429 错误下的章节
+After GA	GA 之后
+Deletes it in this PR	在此 PR 中删除它
+Running the rate limit tests	正在运行速率限制测试
+pass 14, fail 0	通过 14，失败 0
+You picked 120 a minute	你选择了每分钟 120 次
+You picked Request log	你选择了请求日志
+One pasted image, six lines	一张粘贴的图片，六行
+Five attachments	五个附件
+Phone 390, five attachments	手机 390，五个附件
+Another round	再来一轮
+Pick the usage page treatment	选择用量页面处理方式
+Near the limit	接近限制
+Over the limit	超出限制
+Keys only	仅密钥
+Composer footer	输入框页脚
+Ship it	发布它
+Merge the footer line as shown	按所示合并页脚行
+Names only	仅名称
+All eight	全部八个
+First four	前四个
+Pick the attach flow to build	选择要构建的附件流程
+Tray at 1440	1440 宽度下的托盘
+Chip strip	标签条
+Tray walkthrough	托盘导览
+Fallback frame	回退帧
+Ship both	两者都发布
+Still only	仅静态图
+The card shows the still	卡片显示静态图
+Hand this thread to Akhil Gupta?	将此线程移交给 Akhil Gupta？
+You stay the owner	你仍是所有者
+Turns the flag on this afternoon	今天下午开启标志
+Waits for the weekly release	等待每周发布
+Our own org	我们自己的组织
+Every organization moves at once	所有组织同时迁移
+Roll out the new billing page	推出新账单页面
+Workers Builds: capy-site	Workers 构建：capy-site
+API contract	API 契约
+Schema migrations	模式迁移
+Release smoke	发布冒烟测试
+Unit tests	单元测试
+Pricing table refresh	定价表刷新
+Marketing site OTLP status page	营销站点 OTLP 状态页
+Port capy stacking token prune	移植 capy 堆叠 token 清理
+Site header stacking cleanup	站点页头堆叠清理
+Machine spec catalog dedupe	机器规格目录去重
+Envs wrapper re-exec guard	Envs 包装器重新执行保护
+Legacy sidebar cleanup	旧侧边栏清理
+Backport diff lane fixes	回溯差异通道修复
+Open Cloudflare	打开 Cloudflare
+Open AWS Billing	打开 AWS 账单
+You wrote same as the ticket	你写了与工单相同
+Prune the dark theme tokens too	同时清理深色主题 token
+Prune both themes	清理两种主题
+Light theme only	仅浅色主题
+Which tokens go first	哪些 token 先清理
+How to handle the old resolver	如何处理旧解析器
+Leaves it open for now	暂时保持打开
+Where the eval numbers go	评估数字放在哪里
+The g6 run finishes overnight	g6 运行会在夜间完成
+Prune the dead stacking tokens	清理无用的堆叠 token
+You picked Prune both themes	你选择了清理两种主题
+Checking the web types	正在检查 Web 类型
+Done in 41.2s	41.2 秒内完成
+Base of the native stack	原生栈的基础
+Onboarding checklist copy pass	引导检查清单文案润色
+Retry Revyl uploads on 502	在 502 时重试 Revyl 上传
+Flaky e2e on the threads page	线程页面上的不稳定端到端测试
+Pricing table on mobile Safari	移动端 Safari 上的定价表
+Sidebar keyboard jump hints	侧边栏键盘跳转提示
+Bump Effect to 4.0.0-rc.112	将 Effect 升级到 4.0.0-rc.112
+Bump effect to rc.112	将 effect 升级到 rc.112
+Drop the old pull mirror tables	删除旧的拉取镜像表
+Draft the Q4 incident review	起草 Q4 事件回顾
+Upgrade Node in the VM template	升级 VM 模板中的 Node
+Nightly dependency audit	夜间依赖审计
+Weekly flaky test sweep	每周不稳定测试巡检
+Triage new Sentry issues	分诊新的 Sentry 问题
+Rotate staging API keys	轮换预发布 API 密钥
+Rotate the staging API keys	轮换预发布 API 密钥
+Sync Linear labels to GitHub	将 Linear 标签同步到 GitHub
+Connect the Stripe MCP server	连接 Stripe MCP 服务器
+Claude Max is used up	Claude Max 已用尽
+Claude Max	Claude Max
+Reading the importer layout	正在读取导入器布局
+Claude is out of usage	Claude 用量已用尽
+Cache the machine boot image	缓存机器启动镜像
+Codex is used up	Codex 已用尽
+Anthropic team key	Anthropic 团队密钥
+Git connection failed	Git 连接失败
+Importer split is up for review.	导入器拆分已提交评审。
+Exported the article as a PDF	已将文章导出为 PDF
+Cloud phones v2	云手机 v2
+Running the digest tests	正在运行摘要测试
+Drive viewer file tree	Drive 查看器文件树
+Sidebar unread dots	侧边栏未读圆点
+Unread dots clear on open	打开时清除未读圆点
+The pager moves between asks	分页器在请求之间移动
+Cold start restore	冷启动恢复
+Layer index cached per backing	按后备缓存层索引
+Composer paste of images	输入框粘贴图片
+Pasted images upload once	粘贴的图片只上传一次
+Pull request checks rollup	拉取请求检查汇总
+Model picker defaults	模型选择器默认值
+A picked model is never reset	已选模型永不重置
+Usage page bars	用量页面条形图
+Bars share one axis	条形共享同一坐标轴
+Thread pane tabs	线程面板标签页
+Tabs keep their scroll	标签页保持滚动位置
+Slack reply threading	Slack 回复线程
+Replies stay in the Slack thread	回复留在 Slack 线程中
+Machine snapshot builds	机器快照构建
+Review findings triage	评审发现分诊
+Onboarding plan step	引导计划步骤
+Desktop tray menu	桌面托盘菜单
+The tray lists working threads	托盘列出进行中的线程
+Automation schedule editor	自动化计划编辑器
+Settings search	设置搜索
+Captain digest shape	Captain 摘要结构
+Issue labels	问题标签
+Terminal request card	终端请求卡片
+Realtime reconnect	实时重连
+No migration in this change.	此更改中没有迁移。
+Nothing on the hot path changed.	热路径上没有任何变化。
+Fix flaky machine reconnect test	修复不稳定的机器重连测试
+Automations digest email copy	自动化摘要邮件文案
+Command palette skeleton	命令面板骨架
+PR review checklist automation	PR 评审检查清单自动化
+Comp cycle planning	薪酬周期规划
+Q3 payroll review	Q3 薪资审查
+Severance terms, EU contractors	遣散条款，欧盟承包商
+Set them today	今天设置它们
+Ship without a preview	不带预览发布
+Approve the 0.6.0 release notes	批准 0.6.0 发布说明
+Activity line transitions	活动行过渡
+Crew round-ups, 500 events	团队汇总，500 个事件
+Reconnect bench fixture	重连基准夹具
+Tool labels from real calls	来自真实调用的工具标签
+Program output beside its calls	程序输出位于其调用旁
+Visuals drawn with the kit	使用套件绘制的视觉元素
+Lightbox render sets	灯箱渲染集
+Media shapes	媒体形状
+Reconnect flake by model	按模型的重连不稳定
+Field atlas	字段图集
+Field atlas bundle	字段图集包
+Core conventions	核心约定
+Message delivered with 4 files.	消息已送达，含 4 个文件。
+Relaunching Nightly	正在重新启动 Nightly
+Google returned HTTP 503	Google 返回 HTTP 503
+Claude Opus 5.5	Claude Opus 5.5
+Continue this on my Mac Studio.	在我的 Mac Studio 上继续。
+Publish the CLI 0.6.0 release	发布 CLI 0.6.0
+Report the failed git connection	报告失败的 Git 连接
+Large lanes still open	仍开放的大型通道
+Fix red CI on dispatch-web	修复 dispatch-web 上的红色 CI
+Keiki MCP proposal declined	Keiki MCP 提案被拒绝
+Add a dark mode toggle	添加深色模式切换
+Run the settings page tests	运行设置页面测试
+Tidy the settings copy	整理设置文案
+Speed up the settings page	加速设置页面
+Rate limit the public API	对公共 API 限速
+Composer attachment directions	输入框附件方向
+Roll out the billing page	推出账单页面
+Asks time-lapse	请求延时摄影
+Match the forest photo	匹配森林照片
+Find the phones article files	查找手机文章文件
+Send the image check page	发送图片检查页面
+Fix the R-42 report total	修复 R-42 报告总计
+Totals fix and date-fns bump	总计修复和 date-fns 升级
+CI failure fixer	CI 失败修复器
+Any new failures since 10am?	上午 10 点以来有新的失败吗？
+Backfill the flake dashboard	回填不稳定仪表板
+Run the reconnect suite on Linux	在 Linux 上运行重连测试套件
+Bump date-fns to 4.1	将 date-fns 升级到 4.1
+List every caller of formatMoney	列出 formatMoney 的每个调用者
+Full CI suite with coverage	带覆盖率的完整 CI 测试套件
+Vite dev server on port 5173	端口 5173 上的 Vite 开发服务器
+List the merge words outstanding	列出尚未给出的合并许可
+Watching the desktop release run	正在监视桌面发布运行
+Delete the unused z-index tokens	删除未使用的 z-index token
