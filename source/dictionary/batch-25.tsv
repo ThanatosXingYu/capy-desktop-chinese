@@ -1,0 +1,627 @@
+# English	Chinese (Simplified)
+Deep links	深度链接
+Failed to fetch dynamically imported module	无法获取动态导入的模块
+error loading dynamically imported module	加载动态导入模块时出错
+Importing a module script failed	导入模块脚本失败
+Async validation not supported	不支持异步验证
+A Promise was thrown	抛出了 Promise
+Too many redirects	重定向次数过多
+Hide Error	隐藏错误
+Show Error	显示错误
+Fixture transport unavailable	Fixture 传输不可用
+Expected a client outcome	需要客户端结果
+Expected a valid UTC timestamp	需要有效的 UTC 时间戳
+Expected an external referrer domain	需要外部来源域名
+Signup snapshot exceeds 6 KiB	注册快照超过 6 KiB
+Expected a captured touch	需要捕获的触点
+First touch must precede last touch	首次触点必须早于最后触点
+Browser capture cannot supply deferred link IDs	浏览器捕获无法提供延迟链接 ID
+Signup acquisition read failed	注册获取读取失败
+Clerk redirect sanitization failed	Clerk 重定向清理失败
+Acquisition handoff failed	获取交接失败
+Signup acquisition capture failed	注册获取捕获失败
+Desktop acquisition synchronization failed	桌面获取同步失败
+Signup acquisition clearing failed	注册获取清除失败
+Desktop acquisition clearing failed	桌面获取清除失败
+Verify on capy.ai, then retry this change here	在 capy.ai 上验证，然后在此重试此更改
+Email links verify in the browser on desktop	桌面端请在浏览器中验证邮件链接
+Sign in again to continue	请重新登录以继续
+A visitor experiment names its site path, and only a visitor experiment does	访客实验会指定其站点路径，且仅访客实验如此
+An outcome windowDays is a whole number of at least 1	结果 windowDays 是至少为 1 的整数
+An experiment declares at most three guardrails	一个实验最多声明三个护栏
+Leading with the paid plans raises checkouts without lowering sign-ups	优先展示付费套餐可提高结账率而不降低注册量
+Scrapybara Basic	Scrapybara Basic
+Scrapybara Pro	Scrapybara Pro
+Too expensive	太贵
+Not using it enough	用得不够多
+Missing a feature	缺少功能
+Output quality	输出质量
+Switched to another tool	换用了其他工具
+Project ended or temporary	项目结束或临时使用
+Drive is full, files from this turn were not saved	Drive 已满，本轮的文件未保存
+Files not saved to Drive	文件未保存到 Drive
+Machine kept for unsynced Drive files	为未同步的 Drive 文件保留机器
+Unsynced Drive changes lost	未同步的 Drive 更改已丢失
+Files found before Drive mounted	在 Drive 挂载前找到的文件
+Drive not on this machine	此机器上没有 Drive
+Drive unreachable	Drive 无法访问
+Capy tries again the next time the machine wakes	Capy 会在机器下次唤醒时重试
+Drive not mounted	Drive 未挂载
+Drive deletions on hold	Drive 删除已暂停
+Drive changes not saved	Drive 更改未保存
+not transferred	未传输
+Times New Roman	Times New Roman
+a well-formed Unicode string	格式正确的 Unicode 字符串
+a valid Base64 string	有效的 Base64 字符串
+a string matching template literal parts	匹配模板字面量各部分的字符串
+JSON value	JSON 值
+Sync adapter can only throw schema errors	同步适配器只能抛出模式错误
+No literal or unique symbol found	未找到字面量或唯一符号
+a string that will be decoded as a Date	将被解码为 Date 的字符串
+a valid Date	有效的 Date
+a base64 encoded string that will be decoded as Uint8Array	将被解码为 Uint8Array 的 base64 编码字符串
+A due date must be a real calendar date as YYYY-MM-DD	截止日期必须是 YYYY-MM-DD 格式的真实日历日期
+Store session changed	存储会话已更改
+Transcript repair did not advance	对话记录修复未推进
+Older page did not advance	较早页面未推进
+Unauthorized store session	未授权的存储会话
+IndexedDB request failed	IndexedDB 请求失败
+IndexedDB transaction failed	IndexedDB 事务失败
+IndexedDB transaction aborted	IndexedDB 事务已中止
+This WASM build cannot set scrollback in lines	此 WASM 构建无法按行设置回滚
+Theme colors must be 24-bit RGB values with exactly 16 palette entries	主题颜色必须是 24 位 RGB 值，且恰好包含 16 个调色板条目
+This WASM build cannot change its scrollback	此 WASM 构建无法更改其回滚
+Could not allocate the scrollback	无法分配回滚缓冲区
+Its owner	其所有者
+Unknown stretchy delimiter.	未知的可拉伸定界符。
+Expected MathDomNode with toText, got	需要带 toText 的 MathDomNode，得到
+Value expected	需要值
+Numbered backrefs	编号反向引用
+Must invoke loadWasm first.	必须先调用 loadWasm。
+Shiki instance has been disposed	Shiki 实例已释放
+Invalid grammar state	无效的语法状态
+Plain language does not have grammar state	纯文本语言没有语法状态
+ANSI language does not have grammar state	ANSI 语言没有语法状态
+No Error Stack	无错误堆栈
+Details copied	详情已复制
+Dismiss notification	关闭通知
+additions text	新增文本
+Nothing to report	无可报告内容
+This window holds no crash record.	此窗口没有崩溃记录。
+No crash is recorded for this window	此窗口未记录崩溃
+Logs exported	日志已导出
+Try again, or use Copy report instead	请重试，或改用复制报告
+a string that will be decoded as JSON	将被解码为 JSON 的字符串
+Cannot serialize Redacted	无法序列化 Redacted
+Take the retry shape from @stream.ts and follow @render-component, but never touch @ANTHROPIC_API_KEY	从 @stream.ts 获取重试结构并遵循 @render-component，但绝不要触碰 @ANTHROPIC_API_KEY
+Here's the failing run plus the repro shot	这是失败的运行以及复现截图
+Quick standup: the reconnect fix is in review, CI is green on the retry branch, and I still need someone to check the staging deploy before we promote. Can you pick up the flaky websocket test after lunch?	快速站会：重连修复正在评审中，重试分支的 CI 已通过，在推广前仍需要有人检查预发布部署。你能在午饭后接手不稳定的 WebSocket 测试吗？
+Never mind, I'll take it from here	没关系，我来接手
+I'm picking this up while you're out, the log is attached	你不在时我来接手，日志已附上
+Couldn't check current spend	无法检查当前支出
+I started the rebase, but the release branch moved again while I was checking the new head	我开始了变基，但在我检查新 head 时发布分支又移动了
+Here's the trace and the before/after graph	这是跟踪记录以及前后对比图
+Here's the voice note from the incident call	这是事件电话的语音备忘
+Incident call, 14:02	事件电话，14:02
+LogUtils requires an error message argument	LogUtils 需要错误消息参数
+Minified exception occurred; use the non-minified dev environment for the full error message and additional helpful warnings.	发生了压缩版异常；请使用非压缩的开发环境获取完整错误消息和更多有用警告。
+The aspect(%s) must be greater than zero.	aspect(%s) 必须大于零。
+Invalid argument:	无效参数：
+Exponent out of range:	指数超出范围：
+Division by zero	除以零
+LN10 precision limit exceeded	超出 LN10 精度限制
+Object expected	需要对象
+invalid format:	无效格式：
+Invariant failed	不变量检查失败
+No node provided	未提供节点
+Looks like you have a radio button with a name attribute containing invalid CSS selector characters and need the CSS.escape polyfill: %s	你的单选按钮 name 属性似乎包含无效的 CSS 选择器字符，需要 CSS.escape polyfill：%s
+expected all items to be functions, instead received the following types:	所有项都应为函数，但收到了以下类型：
+createSelector expects all input-selectors to be functions, but received the following types:	createSelector 要求所有 input-selectors 都是函数，但收到了以下类型：
+Missing arguments	缺少参数
+how did this happen?	这是怎么发生的？
+Not supported!	不支持！
+This method should only be called if the source is a string	仅当源为字符串时才应调用此方法
+Unexpected match for standard token type!	标准 token 类型出现意外匹配！
+`engine` option is required for synchronous mode	同步模式需要 `engine` 选项
+`engine` option is required. Use `createOnigurumaEngine` or `createJavaScriptRegexEngine` to create an engine.	需要 `engine` 选项。请使用 `createOnigurumaEngine` 或 `createJavaScriptRegexEngine` 创建引擎。
+Expected node, not `	需要节点，而不是 `
+Cannot compile unknown node `	无法编译未知节点 `
+Invalid quote `	无效引号 `
+`, expected `'` or `"`	`，需要 `'` 或 `"`
+When using `defaultColor: "light-dark()"`, you must provide both `light` and `dark` themes	使用 `defaultColor: "light-dark()"` 时，必须同时提供 `light` 和 `dark` 主题
+`themes` option must not be empty	`themes` 选项不能为空
+Invalid options, either `theme` or `themes` must be provided	无效选项，必须提供 `theme` 或 `themes`
+missing enum type on enum object	枚举对象缺少枚举类型
+invalid varint	无效的 varint
+invalid state, fork stack empty	无效状态，分叉栈为空
+map fields are not allowed to be extensions	映射字段不能作为扩展
+invalid base64 string.	无效的 base64 字符串。
+No console available for logging	没有可用于日志的控制台
+You must supply a name when creating a logger.	创建日志记录器时必须提供名称。
+Object is not iterable.	对象不可迭代。
+Possible EventEmitter memory leak detected.	检测到可能的 EventEmitter 内存泄漏。
+is deprecated, please use	已弃用，请使用
+There are more than one sender or receiver for the track.	该轨道有多个发送器或接收器。
+There is no sender or receiver for the track.	该轨道没有发送器或接收器。
+Track already exists.	轨道已存在。
+Sender was not created by this connection.	发送器不是由此连接创建的。
+getDisplayMedia without video constraints is undefined	不带视频约束的 getDisplayMedia 未定义
+Invalid RID value provided.	提供的 RID 值无效。
+Chrome shim is not included in this adapter release.	此适配器版本不包含 Chrome shim。
+Chrome shim can not determine version, not shimming.	Chrome shim 无法确定版本，不进行 shim。
+Firefox shim is not included in this adapter release.	此适配器版本不包含 Firefox shim。
+Safari shim is not included in this adapter release.	此适配器版本不包含 Safari shim。
+device is unsupported	设备不受支持
+unsupported server	不支持的服务器
+unexpected connection state	意外的连接状态
+Error trying to auto-resume audio context	尝试自动恢复音频上下文时出错
+Could not get empty media stream video track	无法获取空媒体流视频轨道
+Could not get empty media stream audio track	无法获取空媒体流音频轨道
+could not unwrap constraint	无法解包约束
+tried to setup end-to-end encryption on an unsupported browser	尝试在不支持的浏览器上设置端到端加密
+setting up e2ee	正在设置端到端加密
+initializing worker	正在初始化 worker
+expected room to be present on signal connect	信号连接时应存在房间
+could not encrypt data, worker is missing	无法加密数据，缺少 worker
+could not handle encrypted data, worker is missing	无法处理加密数据，缺少 worker
+could not ratchet key, worker is missing	无法更新密钥棘轮，缺少 worker
+could not set key, worker is missing	无法设置密钥，缺少 worker
+failed to enable e2ee, worker is not ready	启用端到端加密失败，worker 未就绪
+could not post rtp map, worker is missing	无法发送 RTP 映射，缺少 worker
+could not post rtp map, local participant identity is missing	无法发送 RTP 映射，缺少本地参与者身份
+could not post SIF trailer, worker is missing	无法发送 SIF 尾部，缺少 worker
+MimeType missing from trackInfo, cannot set up E2EE cryptor	trackInfo 缺少 MimeType，无法设置端到端加密器
+local identity needs to be known in order to set up encrypted sender	需要知道本地身份才能设置加密发送器
+initialize script transform	初始化脚本转换
+initialize encoded streams	初始化编码流
+awaiting getUserMedia promise	正在等待 getUserMedia Promise
+error waiting for media permissons	等待媒体权限时出错
+could not reliably determine default device	无法可靠确定默认设备
+Encountered unspecified websocket error without a timely close event	遇到未指定的 WebSocket 错误且没有及时关闭事件
+attempted to reconnect without signal options being set, ignoring	未设置信号选项就尝试重连，已忽略
+Abort handler called	已调用中止处理程序
+websocket closed	WebSocket 已关闭
+Unexpected WS error	意外的 WS 错误
+no message received as first message	首条消息未收到任何内容
+Close method called on signal client	已对信号客户端调用关闭方法
+websocket error while closing	关闭时发生 WebSocket 错误
+sending answer	正在发送应答
+sending ice candidate	正在发送 ICE 候选
+error sending signal message	发送信号消息时出错
+received unsupported message	收到不支持的消息
+unsupported message	不支持的消息
+websocket error	WebSocket 错误
+ping interval duration not set	未设置 ping 间隔时长
+clearing ping interval	正在清除 ping 间隔
+declaring signal reconnected without reconnect response received	未收到重连响应就声明信号已重连
+Unexpected first message	意外的首条消息
+server was not reachable	服务器不可达
+restarting ICE	正在重启 ICE
+could not createOffer with closed peer connection	对等连接已关闭，无法 createOffer
+starting to negotiate	开始协商
+original offer	原始 offer
+latestOfferId mismatch	latestOfferId 不匹配
+PC closed, cannot add track	PC 已关闭，无法添加轨道
+PC closed, cannot configure	PC 已关闭，无法配置
+received server offer	收到服务器 offer
+negotiation required, start negotiating	需要协商，开始协商
+negotiation timed out	协商超时
+negotiation aborted	协商已中止
+abort transport connection	中止传输连接
+room connection has been cancelled	房间连接已取消
+could not establish pc connection	无法建立 PC 连接
+Region fetching was aborted	区域获取已中止
+token is not valid, cancelling auto region refresh	令牌无效，取消自动区域刷新
+auto refetching of region settings failed	自动重新获取区域设置失败
+stopping region refetch after disconnect delay	断开延迟后停止区域重新获取
+region availability is only supported for LiveKit Cloud domains	仅 LiveKit Cloud 域名支持区域可用性
+Application error in method handler	方法处理程序中出现应用错误
+Connection timeout	连接超时
+Response timeout	响应超时
+Recipient disconnected	接收者已断开
+Response payload too large	响应负载过大
+Failed to send	发送失败
+Method not supported at destination	目标不支持该方法
+Recipient not found	未找到接收者
+Request payload too large	请求负载过大
+RPC not supported by server	服务器不支持 RPC
+Unsupported RPC version	不支持的 RPC 版本
+MediaRecorder is not available in this environment	此环境中无法使用 MediaRecorder
+no data available!	没有可用数据！
+track mute bounce got cancelled by an unmute event	轨道静音反弹被取消静音事件取消
+restarting processor	正在重启处理器
+cannot set processor on track of unknown kind	无法在未知类型的轨道上设置处理器
+Assertion failed.	断言失败。
+Invalid exponential-Golomb code.	无效的指数哥伦布码。
+Argument must be an iterable or async iterable.	参数必须是可迭代或异步可迭代对象。
+Retry delay must be a non-negative finite number.	重试延迟必须是非负有限数字。
+Invalid base64 string.	无效的 base64 字符串。
+Invalid log level. Use one of the values of the LogLevel enum.	无效的日志级别。请使用 LogLevel 枚举中的值。
+data must be a Uint8Array.	data 必须是 Uint8Array。
+mimeType must be a string.	mimeType 必须是字符串。
+tags must be an object.	tags 必须是对象。
+Each image in tags.images must be an object.	tags.images 中的每个 image 必须是对象。
+Each image.data must be a Uint8Array.	每个 image.data 必须是 Uint8Array。
+Each image.mimeType must be a string.	每个 image.mimeType 必须是字符串。
+Each image.name, when provided, must be a string.	每个 image.name 在提供时必须是字符串。
+Each image.description, when provided, must be a string.	每个 image.description 在提供时必须是字符串。
+disposition must be an object.	disposition 必须是对象。
+Bitstream is not byte-aligned.	比特流未按字节对齐。
+AAC description must be at least 2 bytes long.	AAC 描述必须至少 2 字节长。
+Setup header is too short.	Setup 头过短。
+Wrong packet type in Setup header.	Setup 头中的包类型错误。
+Invalid packet signature in Setup header.	Setup 头中的包签名无效。
+WebVTT preamble incorrect.	WebVTT 前导不正确。
+No WebVTT preamble provided.	未提供 WebVTT 前导。
+Expected match.	需要匹配。
+options must be an object.	options 必须是对象。
+Object expected.	需要对象。
+Object not disposable.	对象不可释放。
+An error was suppressed during disposal.	释放期间抑制了一个错误。
+init must be an object.	init 必须是对象。
+Each entry in init.layout must be an object.	init.layout 中的每个条目必须是对象。
+data must not be a closed VideoFrame.	data 不能是已关闭的 VideoFrame。
+Could not determine dimensions.	无法确定尺寸。
+VideoSample is closed.	VideoSample 已关闭。
+Cannot get allocation size when format is null.	format 为 null 时无法获取分配大小。
+destination must be an ArrayBuffer or an ArrayBuffer view.	destination 必须是 ArrayBuffer 或 ArrayBuffer 视图。
+Cannot copy video sample data when format is null.	format 为 null 时无法复制视频样本数据。
+Source buffer OOB read.	源缓冲区越界读取。
+Destination buffer OOB write.	目标缓冲区越界写入。
+Cannot convert a VideoSampleResource-backed VideoSample to VideoFrame if format is null.	format 为 null 时无法将基于 VideoSampleResource 的 VideoSample 转换为 VideoFrame。
+context must be a CanvasRenderingContext2D or OffscreenCanvasRenderingContext2D.	context 必须是 CanvasRenderingContext2D 或 OffscreenCanvasRenderingContext2D。
+sx must be a number.	sx 必须是数字。
+sy must be a number.	sy 必须是数字。
+sWidth must be a non-negative number.	sWidth 必须是非负数字。
+sHeight must be a non-negative number.	sHeight 必须是非负数字。
+dx must be a number.	dx 必须是数字。
+dy must be a number.	dy 必须是数字。
+dWidth must be a non-negative number.	dWidth 必须是非负数字。
+dHeight must be a non-negative number.	dHeight 必须是非负数字。
+newRotation must be 0, 90, 180, or 270.	newRotation 必须是 0、90、180 或 270。
+newFlip must be a boolean.	newFlip 必须是布尔值。
+newTimestamp must be a number.	newTimestamp 必须是数字。
+newDuration must be a non-negative number.	newDuration 必须是非负数字。
+newEncodeOptions must be an object.	newEncodeOptions 必须是对象。
+Each entry in options.layout must be an object.	options.layout 中的每个条目必须是对象。
+visibleRect dimensions cannot be zero.	visibleRect 尺寸不能为零。
+visibleRect exceeds codedWidth.	visibleRect 超出 codedWidth。
+visibleRect exceeds codedHeight.	visibleRect 超出 codedHeight。
+visibleRect alignment is invalid for the format.	visibleRect 对齐方式对该格式无效。
+Allocation size exceeds limit.	分配大小超出限制。
+Planes overlap.	平面重叠。
+AudioData with null format is not supported.	不支持 format 为 null 的 AudioData。
+planeIndex must be a non-negative integer.	planeIndex 必须是非负整数。
+Invalid format.	无效格式。
+frameOffset must be a non-negative integer.	frameOffset 必须是非负整数。
+frameCount must be a non-negative integer.	frameCount 必须是非负整数。
+AudioSample is closed.	AudioSample 已关闭。
+frameOffset out of range	frameOffset 超出范围
+frameCount out of range	frameCount 超出范围
+planeIndex out of range	planeIndex 超出范围
+Destination format not determined	未确定目标格式
+Destination buffer is too small	目标缓冲区太小
+startFrame must be a non-negative integer.	startFrame 必须是非负整数。
+endFrame must be a non-negative integer.	endFrame 必须是非负整数。
+startFrame out of range.	startFrame 超出范围。
+endFrame out of range.	endFrame 超出范围。
+endFrame must not be less than startFrame.	endFrame 不能小于 startFrame。
+audioBuffer must be an AudioBuffer.	audioBuffer 必须是 AudioBuffer。
+Unknown AudioSampleFormat	未知的 AudioSampleFormat
+Encoding config must be an object.	编码配置必须是对象。
+Encoding options must be an object.	编码选项必须是对象。
+At least one of options.bitrate or options.quantizer must be set.	必须至少设置 options.bitrate 或 options.quantizer 之一。
+width must be a positive integer.	width 必须是正整数。
+height must be a positive integer.	height 必须是正整数。
+quality and bitrate cannot both be provided.	quality 和 bitrate 不能同时提供。
+bitrate must be a positive integer or a quality.	bitrate 必须是正整数或质量值。
+numberOfChannels must be a positive integer.	numberOfChannels 必须是正整数。
+sampleRate must be a positive integer.	sampleRate 必须是正整数。
+bitrate must be a positive integer.	bitrate 必须是正整数。
+Video decoder already registered.	视频解码器已注册。
+Audio decoder already registered.	音频解码器已注册。
+Decoder must be a CustomVideoDecoder or CustomAudioDecoder.	解码器必须是 CustomVideoDecoder 或 CustomAudioDecoder。
+Video encoder already registered.	视频编码器已注册。
+Audio encoder already registered.	音频编码器已注册。
+Encoder must be a CustomVideoEncoder or CustomAudioEncoder.	编码器必须是 CustomVideoEncoder 或 CustomAudioEncoder。
+timestamp must be a number.	timestamp 必须是数字。
+duration must be a non-negative number.	duration 必须是非负数字。
+sequenceNumber must be a number.	sequenceNumber 必须是数字。
+byteLength must be a non-negative integer.	byteLength 必须是非负整数。
+EncodedVideoChunk is not available in this environment.	此环境中无法使用 EncodedVideoChunk。
+unrecognized character	无法识别的字符
+CFB file size	CFB 文件大小
+DIFAT chain shorter than expected	DIFAT 链比预期短
+Root Entry	根条目
+inconsistent CFB structure	CFB 结构不一致
+zlib does not expose bytesRead	zlib 未暴露 bytesRead
+Unsupported ZIP encryption	不支持的 ZIP 加密
+Unsupported ZIP Compression method	不支持的 ZIP 压缩方法
+Unsupported Content-Transfer-Encoding	不支持的 Content-Transfer-Encoding
+Unsupported MAD header	不支持的 MAD 头
+MAD cannot find boundary	MAD 找不到边界
+Unsupported encoding	不支持的编码
+Cannot access file	无法访问文件
+Cannot find file	找不到文件
+Unrecognized type	无法识别的类型
+Cannot rewrite rId	无法重写 rId
+This OpenDocument is not a spreadsheet	此 OpenDocument 不是电子表格
+Unsupported ODS Encryption	不支持的 ODS 加密
+Named Ranges	命名区域
+DBF Terminator not found	未找到 DBF 终止符
+DBF Unexpected MEMO for type	DBF 类型出现意外的 MEMO
+DBF Unsupported data type	DBF 不支持的数据类型
+DBF EOF Marker missing	缺少 DBF EOF 标记
+Cannot write DBF to JS string	无法将 DBF 写入 JS 字符串
+DBF Invalid column name	DBF 无效列名
+DBF Unsupported codepage	DBF 不支持的代码页
+SYLK bad record	SYLK 记录错误
+SYLK shared formula cannot have own formula	SYLK 共享公式不能有自己的公式
+SYLK shared formula cannot find base	SYLK 共享公式找不到基准
+Office Theme	Office 主题
+Excel does not support ODS format token	Excel 不支持 ODS 格式标记
+Unsupported value type	不支持的值类型
+Unsupported ODS Style Map exported.  Using first branch of	导出了不支持的 ODS 样式映射。使用第一个分支：
+in ODF format	在 ODF 格式中
+Could not find numeric part of	找不到数字部分：
+Unrecognized sheet type	无法识别的工作表类型
+NUMBERS file parsing requires Uint8Array support	解析 NUMBERS 文件需要 Uint8Array 支持
+Unsupported NUMBERS file	不支持的 NUMBERS 文件
+Unsupported NUMBERS 08 file	不支持的 NUMBERS 08 文件
+Unsupported NUMBERS 09 file	不支持的 NUMBERS 09 文件
+Unsupported ZIP file	不支持的 ZIP 文件
+Could not find workbook	找不到工作簿
+File is password-protected	文件受密码保护
+Codepage tables are not loaded.  Non-ASCII characters may not give expected results	未加载代码页表。非 ASCII 字符可能无法得到预期结果
+TIFF Image File is not a spreadsheet	TIFF 图像文件不是电子表格
+PNG Image File is not a spreadsheet	PNG 图像文件不是电子表格
+Unsupported Multiplan 1.x file!	不支持的 Multiplan 1.x 文件！
+Unsupported Multiplan 2.x file!	不支持的 Multiplan 2.x 文件！
+Unsupported Multiplan 3.x file!	不支持的 Multiplan 3.x 文件！
+unrecognized type	无法识别的类型
+Invalid base64 input, it looks like a data url.	无效的 base64 输入，它看起来像 data URL。
+Invalid base64 input, bad content length.	无效的 base64 输入，内容长度错误。
+STORE compression	STORE 压缩
+STORE decompression	STORE 解压
+is not a valid compression method !	不是有效的压缩方法！
+Nodejs stream input adapter for	Nodejs 流输入适配器，用于
+No output type specified.	未指定输出类型。
+ConvertWorker to	ConvertWorker 到
+DataLengthProbe for	DataLengthProbe，用于
+is not supported by this method	此方法不支持
+is not supported by this platform	此平台不支持
+records in central dir, got	中央目录中的记录数，实际得到
+Encrypted zip are not supported	不支持加密的 zip
+Cannot resolve promise with itself	无法用自身解析 Promise
+must be non-object	必须是非对象
+invalid distance code	无效的距离码
+incorrect header check	头检查不正确
+unknown compression method	未知的压缩方法
+unknown header flags set	设置了未知的头标志
+invalid stored block lengths	无效的存储块长度
+too many length or distance symbols	长度或距离符号过多
+invalid code lengths set	无效的代码长度集
+invalid bit length repeat	无效的位长度重复
+invalid distances set	无效的距离集
+incorrect data check	数据检查不正确
+incorrect length check	长度检查不正确
+need dictionary	需要字典
+insufficient memory	内存不足
+incompatible version	不兼容的版本
+. Build with -sASSERTIONS for more info.	。使用 -sASSERTIONS 构建以获取更多信息。
+both async and sync fetching of the wasm failed	WASM 的异步和同步获取均失败
+falling back to ArrayBuffer instantiation	回退到 ArrayBuffer 实例化
+Arguments to path.resolve must be strings	path.resolve 的参数必须是字符串
+Unsupported data type	不支持的数据类型
+Lazy loading should have been performed (contents set) in createLazyFile, but it was not. Lazy loading only works in web workers. Use --embed-file or --preload-file in emcc on the main thread.	createLazyFile 中应已执行延迟加载（设置内容），但并未执行。延迟加载仅在 Web Worker 中有效。在主线程上请使用 emcc 的 --embed-file 或 --preload-file。
+. Status:	。状态：
+invalid range (	无效范围（
+) or no bytes requested!	）或未请求任何字节！
+bytes available! programmer error!	字节可用！程序员错误！
+doXHR failed!	doXHR 失败！
+LazyFiles on gzip forces download of the whole file when length is accessed	gzip 上的 LazyFiles 在访问长度时会强制下载整个文件
+Cannot do synchronous binary XHRs outside webworkers in modern browsers. Use --embed-file or --preload-file in emcc	现代浏览器中无法在 Web Worker 外执行同步二进制 XHR。请使用 emcc 的 --embed-file 或 --preload-file
+Invalid flags passed to unlinkat	传递给 unlinkat 的标志无效
+Mismatched type converter count	类型转换器数量不匹配
+Cannot use deleted val. handle =	无法使用已删除的值。handle =
+Replacing nonexistent public symbol	替换不存在的公共符号
+Cannot pass non-string to std::string	无法将非字符串传递给 std::string
+String has UTF-16 code units that do not fit in 8 bits	字符串包含无法放入 8 位的 UTF-16 代码单元
+exceeded max address mappings of 65535	超过最大地址映射数 65535
+Toggle theme	切换主题
+On a card	在卡片上
+On the window	在窗口上
+On the panel	在面板上
+On an overlay	在遮罩层上
+Painted intents	绘制的意图
+Remove key	移除密钥
+Icon buttons	图标按钮
+Tabs are buttons	标签页是按钮
+Segmented track	分段轨道
+Billing interval specimen	计费周期示例
+Highlighted row	高亮行
+Status label	状态标签
+Changing to Pro	正在切换到 Pro
+Status glyph	状态字形
+Daybreak Blue	Daybreak Blue
+Status sizes	状态尺寸
+Showing 12 threads	显示 12 个线程
+Thread marks	线程标记
+A rounded square, never a circle	圆角方形，绝不是圆形
+Choice tiles	选择磁贴
+GitHub App not installed	未安装 GitHub App
+Machine failed to start	机器启动失败
+Workspace setup degraded	工作区设置降级
+Maintenance window	维护窗口
+View checks	查看检查
+Default branch	默认分支
+New threads branch from here	新线程从此分支创建
+Start threads from Slack	从 Slack 启动线程
+Build machine	构建机器
+Footer triggers	页脚触发器
+Field family	字段家族
+With icon	带图标
+Extra small	超小
+Disabled color	禁用颜色
+Paragraph textarea	段落文本域
+Paste a configuration	粘贴配置
+Card as the field	卡片作为字段
+Blank textarea	空白文本域
+Small copy field	小复制字段
+Secret copy field	密钥复制字段
+A value in a row, copy beside it	行中的值，复制按钮在旁边
+Copy text, middle cut	复制文本，中间截断
+A URL or path keeps its end	URL 或路径保留末尾
+Copies something not shown	复制未显示的内容
+Monospace textarea	等宽文本域
+Chip menu	标签菜单
+Labeled input	带标签输入框
+OTP filled	OTP 已填写
+OTP invalid	OTP 无效
+invalid paints the danger border	无效时绘制危险边框
+Form fields	表单字段
+OTP disabled	OTP 已禁用
+Automatic titles	自动标题
+Sound on completion	完成时播放声音
+Usage alerts	用量提醒
+Requires a billing admin	需要账单管理员
+Run checks before push	推送前运行检查
+Delete branch after merge	合并后删除分支
+Switch and checkbox	开关和复选框
+Allow force push	允许强制推送
+Locked by workspace policy	被工作区策略锁定
+My Anthropic key	我的 Anthropic 密钥
+Always last	始终最后
+Sortable list	可排序列表
+Middle cut	中间截断
+A file name keeps its extension	文件名保留扩展名
+Text cuts	文本截断
+Bare glyphs	裸字形
+Shortcut hints inline with text	快捷键提示内联在文本中
+On a filled button	在填充按钮上
+Turn on review	开启评审
+On hover	悬停时
+Thread settings	线程设置
+With shortcut	带快捷键
+A Kbd chip rides after the label	Kbd 标签跟在标签之后
+Preview card	预览卡片
+Open viewer	打开查看器
+Delete a thread	删除线程
+Media scrim	媒体遮罩
+Relaxed dialog	宽松对话框
+Relaxed body spacing	宽松正文间距
+Large title dialog	大标题对话框
+Large title	大标题
+Paged dialog	分页对话框
+Sub pages	子页面
+Fire a toast	触发 Toast
+Thread created	线程已创建
+Stateful download	有状态下载
+Failed to regenerate title	重新生成标题失败
+The thread is still running	线程仍在运行
+You have made 4 edits	你已进行 4 次编辑
+Save changes	保存更改
+Run in background	在后台运行
+Dot grid	点阵网格
+Progress edge	进度边缘
+Progress ring	进度环
+Shimmer text	微光文本
+The streaming affordance	流式传输提示
+Generating a title	正在生成标题
+Pane waiting state	面板等待状态
+File loading	文件加载中
+Animated number	动画数字
+Digits roll through place values	数字在各数位上滚动
+Skeleton group	骨架组
+Skeleton card rows	骨架卡片行
+Loading rows	加载行
+Settings rows skeleton	设置行骨架
+Loading settings rows	加载设置行
+Loading list	加载列表
+Shape skeleton	形状骨架
+Inline size	内联尺寸
+Connect wait	连接等待
+Waiting for Codex	正在等待 Codex
+Provider card	提供商卡片
+Bulk bar	批量操作栏
+Page column	页面列
+Right panel	右侧面板
+Tree connector	树连接线
+Issue pane	问题面板
+Issue page	问题页面
+First child	第一个子项
+Last child	最后一个子项
+Idle timeout after 15 minutes	15 分钟后空闲超时
+Base branch main, kept in sync	基础分支 main，保持同步
+CI owns the full suite	CI 拥有完整测试套件
+Scroll fade	滚动渐隐
+Custom row, chevron off	自定义行，箭头关闭
+Branch details	分支详情
+Muted tone, secondary disclosure	柔和色调，次要披露
+Recently updated	最近更新
+Show archived	显示已归档
+Launch week	发布周
+Default row	默认行
+Disabled row	禁用行
+Checked row	已勾选行
+Unchecked row	未勾选行
+Danger row	危险行
+Danger row, highlighted	危险行，高亮
+Deep reasoning for long tasks	长任务的深度推理
+Thread menu	线程菜单
+Share thread	共享线程
+Billing reviewer	账单评审者
+Mobile app	移动应用
+Adaptive menu	自适应菜单
+Context menu	上下文菜单
+Action popover	操作弹出框
+Number keys	数字键
+A form value on the menu surface	菜单表面上的表单值
+Filters as you type	输入时过滤
+Filter menu	过滤菜单
+Filter chips	过滤标签
+Waiting for external	等待外部
+Thread status	线程状态
+Fast for everyday tasks	适合日常任务
+Cheapest for quick edits	快速编辑最便宜
+Open sheet	打开面板
+Add shared variables	添加共享变量
+Choose model	选择模型
+Side sheet	侧面板
+Side sheet, open	侧面板，打开
+Sheet and drawer	面板和抽屉
+Diff selection	差异选择
+Editable file	可编辑文件
+Empty editor	空编辑器
+Field inset, read only	字段内嵌，只读
+Field inset, editable	字段内嵌，可编辑
+Slash command root	斜杠命令根
+Model child stage	模型子阶段
+Mention chips	提及标签
+Mention menu states, static	提及菜单状态，静态
+Jam chat	Jam 聊天
+Tool rows	工具行
+Plugin proposal	插件提案
+Terminal request	终端请求
+Feedback request	反馈请求
+Computer use setup	电脑使用设置
+Computer picture in picture	电脑画中画
+Video player	视频播放器
+Explicit value drops the tag	显式值移除标签
+Scope owner	范围所有者
+No inheritance, plain select	无继承，普通选择
+Project scope	项目范围
+Big Guy	Big Guy
+Inherited menu	继承菜单
+Platform default underneath	底层为平台默认
+Inherited number	继承数字
+Crash card	崩溃卡片
+Show 3 deleted	显示 3 个已删除
+No members yet	尚无成员
+Row actions	行操作
+Token list	Token 列表
+Other tools	其他工具
+Plan credits renew Aug 20	套餐额度于 8 月 20 日续期
+Out until Aug 20	用尽至 8 月 20 日
+No occurrence	无出现
+Visual fill	视觉填充
