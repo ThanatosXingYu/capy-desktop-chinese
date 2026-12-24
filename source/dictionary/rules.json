@@ -237,5 +237,13 @@
   ["^(\\d+(?:\\.\\d+)?) of (\\d+(?:\\.\\d+)?) GB$", "$1 / $2 GB"],
   ["^(\\d+) of (\\d+) ready$", "$1 / $2 已就绪"],
   ["^(GitHub|Linear|Slack|Google|Stripe|the provider|Capy) refused the request$", "$1 拒绝了请求"],
-  ["^(GitHub|Linear|Slack|Google|Stripe|the provider|Capy) connection failed$", "$1 连接失败"]
+  ["^(GitHub|Linear|Slack|Google|Stripe|the provider|Capy) connection failed$", "$1 连接失败"],
+  ["^Carries (\\d+) skills?$", "包含 $1 个技能"],
+  ["^(\\d+) remote MCP servers?, run by (.+)$", "$1 个远程 MCP 服务器，由 $2 运行"],
+  ["^View (\\d+) more$", "查看另外 $1 个"],
+  ["^(\\d+)% left$", "剩余 $1%"],
+  ["^Your cap (\\d+)% left$", "你的上限还剩 $1%"],
+  ["^Paused at your (\\d+)% cap$", "已在你的 $1% 上限处暂停"],
+  ["^(.+)'s workspace$", "$1 的工作区"],
+  ["^Editor for threads on this (PC|Mac), cloud machine files open in the pane$", "此 $1 上线程使用的编辑器，云机器文件在面板中打开"]
 ]

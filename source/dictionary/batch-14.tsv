@@ -1,0 +1,570 @@
+# English	Chinese (Simplified)
+Used for threads you start from Slack	用于你从 Slack 启动的线程
+Used for threads started from Linear issues	用于从 Linear 问题启动的线程
+Used when no web or Slack default applies, and for service users	当没有 Web 或 Slack 默认值适用时使用，也用于服务用户
+What a thread does when the subscription or key serving its model is out of usage	当为模型提供服务的订阅或密钥用量耗尽时，线程会怎么做
+The thread uses the next subscription or key and says so, and asks before Capy credits, in every thread	线程会使用下一个订阅或密钥并说明，在使用 Capy 额度前会询问，适用于所有线程
+Ask before Capy credits	使用 Capy 额度前询问
+What a thread does when the plan's included usage or the credit balance runs out	当套餐包含的用量或额度余额用完时，线程会怎么做
+Threads switch to Particle-1 with no usage charge; cloud machine time still uses credits or plan hours	线程会切换到 Particle-1 且不收取用量费用；云机器时间仍会消耗额度或套餐时长
+Their own come first in threads they own, then the organization's	在他们拥有的线程中，他们自己的连接优先，然后是组织的连接
+Members can choose what happens when a subscription or key runs out	成员可以选择订阅或密钥用完时的处理方式
+The organization's setting applies to every thread	组织的设置适用于每个线程
+Threads can run on any model your organization allows	线程可以运行在你的组织允许的任何模型上
+Ask me	询问我
+Keep going	继续运行
+Use Capy credits	使用 Capy 额度
+No cap	无上限
+Could not update the models	无法更新模型
+Could not test the key	无法测试密钥
+The test request failed	测试请求失败
+Serves nothing yet	尚未提供任何模型
+With	使用
+Could not turn the key on	无法启用密钥
+Could not turn the key off	无法停用密钥
+Could not turn the subscription on	无法启用订阅
+Could not turn the subscription off	无法停用订阅
+Serves zero data retention models nothing else serves	提供其他连接不提供的零数据保留模型
+Serves models nothing else serves	提供其他连接不提供的模型
+Never used	从未使用
+Run claude setup-token again and reconnect with the new token	再次运行 claude setup-token，并使用新令牌重新连接
+No banked resets on this ChatGPT account	此 ChatGPT 账户没有已存储的重置次数
+Could not change the usage cap	无法更改用量上限
+Your organization serves this model only on its own keys	你的组织仅使用自己的密钥提供此模型
+Previous connection	上一个连接
+Next connection	下一个连接
+Could not reorder the connections	无法重新排序连接
+The thread stops and asks before using anything else	线程会停止并询问是否使用其他连接
+The thread uses the next subscription or key and says so, and asks before Capy credits	线程会使用下一个订阅或密钥并说明，在使用 Capy 额度前会询问
+The thread uses the next subscription or key and says so, Capy credits included	线程会使用下一个订阅或密钥并说明，包括 Capy 额度
+Could not save the setting	无法保存设置
+Could not save the preference	无法保存偏好设置
+Threads keep their model and use Capy credits from the balance	线程保留其模型并使用余额中的 Capy 额度
+Every thread runs on the organization's connections	每个线程都使用组织的连接
+Members can change this	成员可以更改此设置
+Each member sets this for threads they own	每位成员为他们拥有的线程设置此项
+Could not update the model	无法更新模型
+Select all models	选择所有模型
+Turned off for the organization	已为组织关闭
+No zero data retention route, so your organization can't use it	没有零数据保留路由，因此你的组织无法使用它
+Compact at (your threads)	压缩阈值（你的线程）
+Compact at (organization default)	压缩阈值（组织默认）
+No models	没有模型
+No models match	没有匹配的模型
+Nothing	无
+Only organization keys	仅组织密钥
+Fill in your branch host from Connect, AI Gateway in the Neon Console	在 Neon 控制台的 Connect, AI Gateway 中填写你的分支主机
+A branch credential with ai_gateway:invoke, not a Neon API key	具有 ai_gateway:invoke 权限的分支凭据，而不是 Neon API 密钥
+Fill in the region your long-term key was made in, such as us-east-1	填写创建长期密钥时所在的区域，例如 us-east-1
+A long-term Bedrock API key	长期 Bedrock API 密钥
+Not checked yet	尚未检查
+Check	检查
+None on this key	此密钥上没有
+Search or type an ID	搜索或输入 ID
+Type the ID the provider expects	输入提供商期望的 ID
+No listed model matches	没有匹配的已列出模型
+Search or type a model ID	搜索或输入模型 ID
+Enter a whole number of tokens	输入整数令牌数
+At most the context window	最多为上下文窗口
+Below the context window	低于上下文窗口
+New model	新模型
+Remove the model to change its ID	移除模型以更改其 ID
+Optional, copies a Capy model's limits and reasoning	可选，复制 Capy 模型的限制和推理设置
+The Capy model this ID names on the gateway	此 ID 在网关上对应的 Capy 模型
+Add model	添加模型
+Save model	保存模型
+Request failed	请求失败
+Use letters, numbers, dots or dashes	使用字母、数字、点或短横线
+Already added	已添加
+Use lowercase letters, numbers, dots or dashes	使用小写字母、数字、点或短横线
+A Capy model already uses this slug	已有 Capy 模型使用此 slug
+Could not check access	无法检查访问权限
+Could not reach the provider	无法连接提供商
+Could not check image delivery	无法检查图片传输
+Could not check Daybreak access	无法检查 Daybreak 访问权限
+Could not save compact at	无法保存压缩阈值
+Could not connect the key	无法连接密钥
+Checking the key and its models	正在检查密钥及其模型
+Checks the key and lists the models it serves	检查密钥并列出其提供的模型
+Lists the models this key serves today	列出此密钥当前提供的模型
+The key works, but this endpoint does not list its models	密钥有效，但此端点不列出其模型
+Use a Capy model	使用 Capy 模型
+Not in Capy's model list	不在 Capy 的模型列表中
+Type the ID of a Capy model this gateway serves	输入此网关提供的 Capy 模型 ID
+Search or type a model id	搜索或输入模型 ID
+Enter a name	输入名称
+Enter a base URL	输入基础 URL
+Fill in the ids from your gateway	填写网关中的 ID
+Saved, paste a new key to replace it	已保存，粘贴新密钥以替换
+Check key	检查密钥
+Test the key to list the models it serves	测试密钥以列出其提供的模型
+Check the key to list the models it serves	检查密钥以列出其提供的模型
+None of the listed models are in Capy	列出的模型都不在 Capy 中
+Add the models this endpoint serves	添加此端点提供的模型
+Add the models this key serves by id	按 ID 添加此密钥提供的模型
+Add header	添加请求头
+Connect a custom endpoint	连接自定义端点
+Test the key first	先测试密钥
+Could not save the models	无法保存模型
+Could not save the connection	无法保存连接
+will have nothing to run on	将没有可运行的模型
+will run on Capy credits	将使用 Capy 额度运行
+Could not disconnect the subscription	无法断开订阅
+The models it serves move to the next connection in the list	它提供的模型会移到列表中的下一个连接
+What serves its models next	接下来由什么提供其模型
+Could not remove the key	无法移除密钥
+Remove header	移除请求头
+User id the thread runs as	线程运行所用的用户 ID
+That user's email, empty for a service user	该用户的邮箱，服务用户为空
+Organization id	组织 ID
+SHA-256 of the organization id, first 32 hex digits	组织 ID 的 SHA-256，前 32 个十六进制字符
+Thread or subagent id	线程或子代理 ID
+Root thread id	根线程 ID
+Source thread id for a forked thread, else the thread or subagent id	分叉线程的源线程 ID，否则为线程或子代理 ID
+Capy model id	Capy 模型 ID
+Model id sent to the provider	发送给提供商的模型 ID
+Provider the key belongs to	密钥所属的提供商
+Insert tag	插入标签
+Use a custom endpoint	使用自定义端点
+Add connection	添加连接
+On for every thread, web search and web fetch are not covered	对所有线程开启，网页搜索和网页抓取不在覆盖范围内
+Threads run only on models whose provider keeps no prompts or outputs, except in web search and web fetch, and Capy still stores your threads	线程仅运行在提供商不保留提示词或输出的模型上，网页搜索和网页抓取除外，Capy 仍会存储你的线程
+Threads run only on models whose provider keeps no prompts or outputs, and Capy still stores your threads	线程仅运行在提供商不保留提示词或输出的模型上，Capy 仍会存储你的线程
+Members' subscriptions serve threads under each plan's own retention terms	成员的订阅按各套餐自身的保留条款为线程提供服务
+Organization and member keys serve threads under the provider account's own retention terms, not Capy's zero data retention routing	组织和成员密钥按提供商账户自身的保留条款为线程提供服务，而不是 Capy 的零数据保留路由
+Turn on zero data retention models only first	先开启仅零数据保留模型
+Subscriptions (Claude, Codex, Copilot, SuperGrok) and custom keys stop serving threads until an admin allows them	订阅（Claude、Codex、Copilot、SuperGrok）和自定义密钥会停止为线程提供服务，直到管理员允许
+Models with no zero data retention route turn off, including free models, Particle-1, and Fable	没有零数据保留路由的模型会关闭，包括免费模型、Particle-1 和 Fable
+Image generation and voice message transcription turn off	图片生成和语音消息转写会关闭
+A thread on a model that turns off stops at its next step until someone picks another model	使用已关闭模型的线程会在下一步停止，直到有人选择其他模型
+Web search and web fetch stay on and are not covered	网页搜索和网页抓取保持开启且不在覆盖范围内
+Allow subscriptions under zero data retention models only	在仅零数据保留模型下允许订阅
+Allow custom keys under zero data retention models only	在仅零数据保留模型下允许自定义密钥
+Turning on	正在开启
+Catalog	目录
+Threads you own run on these first, in this order. Limits show what is left.	你拥有的线程按此顺序优先使用这些连接。限制显示剩余量。
+Your organization turned off members' own connections	你的组织已关闭成员自己的连接
+Zero data retention is on and an admin has not allowed custom keys	零数据保留已开启，且管理员尚未允许自定义密钥
+Zero data retention is on and an admin has not allowed subscriptions	零数据保留已开启，且管理员尚未允许订阅
+Claude connected	Claude 已连接
+Claude reconnected	Claude 已重新连接
+For each model, a thread runs on the first subscription or key below that serves it	对于每个模型，线程会使用下方第一个提供该模型的订阅或密钥运行
+The models threads can pick, turning one off turns it off for every member, Served by shows your own threads	线程可以选择的模型，关闭一个会对所有成员关闭，提供方显示你自己的线程
+The models threads can pick, admins turn them off for every member, Served by shows your own threads	线程可以选择的模型，管理员会对所有成员关闭，提供方显示你自己的线程
+Could not rename the subscription	无法重命名订阅
+Could not move the key	无法移动密钥
+Standard tokens	标准令牌
+Model settings saved	模型设置已保存
+Could not update compact at	无法更新压缩阈值
+Icon only	仅图标
+Icon and counts	图标和计数
+Counts only	仅计数
+Edit sidebar pages	编辑侧边栏页面
+Open Capy links in the desktop app	在桌面应用中打开 Capy 链接
+System default	系统默认
+Used for voice input on this device	用于此设备上的语音输入
+Allow microphone access to choose an input	允许麦克风访问以选择输入设备
+Choose an editor	选择编辑器
+Keep Capy in the system tray; closing the window hides it instead of quitting	将 Capy 保留在系统托盘中；关闭窗口时隐藏而不是退出
+Keep the Capy icon and thread counts in the menu bar	在菜单栏中保留 Capy 图标和线程计数
+Show Capy in the system tray	在系统托盘中显示 Capy
+Show Capy in the menu bar	在菜单栏中显示 Capy
+Which organization's threads the tray menu follows	托盘菜单跟随哪个组织的线程
+Which organization's threads the menu bar follows	菜单栏跟随哪个组织的线程
+Stay in system tray	保留在系统托盘
+Stay in menu bar	保留在菜单栏
+Open window	打开窗口
+Start Capy at login	登录时启动 Capy
+Open a window, or start hidden in the system tray	打开窗口，或在系统托盘中隐藏启动
+Open a window, or start hidden in the menu bar	打开窗口，或在菜单栏中隐藏启动
+Show in system tray	在系统托盘中显示
+System tray organization	系统托盘组织
+⌘/Ctrl+Enter behavior	⌘/Ctrl+Enter 行为
+⌥/Alt+Enter behavior	⌥/Alt+Enter 行为
+Editor for threads on this PC, cloud machine files open in the pane	此 PC 上线程使用的编辑器，云机器文件在面板中打开
+Editor for threads on this Mac, cloud machine files open in the pane	此 Mac 上线程使用的编辑器，云机器文件在面板中打开
+Chat text size	聊天文字大小
+Diff colors	差异颜色
+Chat or diff shown	显示聊天或差异时
+Diff viewer focused	差异查看器聚焦时
+Find bar open	查找栏打开时
+Terminal focused	终端聚焦时
+Pane open, outside other fields and guests	面板打开，且不在其他字段和访客中
+Thread with two or more panes shown, outside dialogs	显示两个或更多面板的线程，对话框外
+Composer or thread body focused	输入框或线程正文聚焦时
+Composer focused	输入框聚焦时
+Command menu open	命令菜单打开时
+Message text selected	已选择消息文本
+Image preview focused	图片预览聚焦时
+Browser preview or its annotation stage focused	浏览器预览或其标注阶段聚焦时
+Media comments queued, not typing	媒体评论已排队，未输入时
+Pull request page open	拉取请求页面打开时
+Tab opened from another tab, not typing	从另一个标签页打开的标签页，未输入时
+List focused, not typing	列表聚焦且未输入时
+Thread menu open	线程菜单打开时
+Thread or folder menu open	线程或文件夹菜单打开时
+Access request waiting, not typing	访问请求等待中且未输入时
+Request form waiting	请求表单等待中
+Pull request, Pulls row, or thread shown, not typing	显示拉取请求、拉取请求行或线程，未输入时
+Issue or new issue focused, not typing or selecting text	问题或新问题聚焦且未输入或选择文本时
+Captain thread open, outside dialogs	Captain 线程打开，对话框外
+Pull request open	拉取请求打开时
+Pull request open, not typing	拉取请求打开且未输入时
+Always	始终
+Not typing	未输入时
+Outside dialogs and menus	对话框和菜单外
+Outside dialogs and menus, not typing	对话框和菜单外，未输入时
+Press a modifier + any digit	按修饰键 + 任意数字
+Press shortcut	按下快捷键
+Could not save the shortcut	无法保存快捷键
+Shortcuts saved	快捷键已保存
+Press to start and stop	按下开始，再次按下停止
+Hold the shortcut while you talk, release to insert the text	说话时按住快捷键，松开以插入文本
+Press the shortcut to start, press it again to insert the text	按快捷键开始，再次按下以插入文本
+In the terminal, Option and a key send Esc and that key, for shell and editor shortcuts	在终端中，Option 加按键会发送 Esc 和该按键，用于 shell 和编辑器快捷键
+In the terminal, Option types characters such as @ and é, and Option with an arrow moves by word	在终端中，Option 会输入 @ 和 é 等字符，Option 加方向键按词移动
+Pull request merged	拉取请求已合并
+Could not update Slack notifications	无法更新 Slack 通知
+Ask	询问
+Always subscribe	始终订阅
+Could not update the subscribe setting	无法更新订阅设置
+Show a system notification when a thread finishes or needs you	当线程完成或需要你处理时显示系统通知
+This browser has no system notifications	此浏览器没有系统通知
+Blocked by the browser, allow notifications for this site to turn it on	被浏览器阻止，请允许此站点的通知以开启
+Notifications for Capy are off in System Settings	系统设置中 Capy 的通知已关闭
+Turn on system notifications to see one	开启系统通知以查看
+How Capy reaches you when a thread comes back	当线程回来时 Capy 如何通知你
+macOS is blocking notifications from Capy	macOS 正在阻止 Capy 的通知
+Banners for Capy are off in macOS	macOS 中 Capy 的横幅已关闭
+Turn on Allow notifications for Capy in System Settings	在系统设置中开启 Capy 的通知
+Turn on Desktop banners for Capy in System Settings	在系统设置中开启 Capy 的桌面横幅
+Plays when a thread finishes or needs you	当线程完成或需要你处理时播放
+Preview completion sound	预览完成提示音
+How loud the completion sound plays on this device	此设备上完成提示音的音量
+This browser plays sounds at your device volume	此浏览器按设备音量播放声音
+Your own clip, up to 2 MB	你自己的音频片段，最大 2 MB
+Sound files are capped at 2 MB	声音文件最大 2 MB
+Custom sound file	自定义声音文件
+Upload custom sound	上传自定义声音
+Replace custom sound	替换自定义声音
+Remove custom sound	移除自定义声音
+Could not remove the sound	无法移除声音
+Could not save the sound, browser storage is full	无法保存声音，浏览器存储已满
+This plugin no longer exists	此插件已不存在
+adds a server	添加服务器
+adds a key	添加密钥
+moves a server that needs keys	移动需要密钥的服务器
+asks for more access	请求更多访问权限
+arrived after a rollback	在回滚后到达
+changes files its hooks can run	更改其 Hooks 可以运行的文件
+removes its UI	移除其 UI
+adds UI	添加 UI
+changes its UI code	更改其 UI 代码
+changes hooks	更改 Hooks
+Hooks stay off here until you approve them	在你批准之前，Hooks 在此保持关闭
+Paused here, the plugin changed since you approved it	已在此暂停，插件在你批准后发生了变化
+Waiting for an admin to enter organization keys	正在等待管理员输入组织密钥
+Every member	所有成员
+Your threads	你的线程
+Needs approval	需要批准
+Off on this device	在此设备上关闭
+Added by teammates	由队友添加
+Commit	提交
+version digest	版本摘要
+Hooks digest	Hooks 摘要
+hooks digest	Hooks 摘要
+change access for	更改访问权限
+Admins manage this plugin	管理员管理此插件
+Stop sharing	停止共享
+update keys for	更新密钥
+Update needs you	更新需要你处理
+Hooks need approval	Hooks 需要批准
+Syncing	正在同步
+cancel the rollback of	取消回滚
+On in every member's threads	在所有成员的线程中开启
+On in your threads	在你的线程中开启
+Off until you turn it on	在你开启之前保持关闭
+Off until an admin turns it on	在管理员开启之前保持关闭
+Plugin actions	插件操作
+The rollback waits for your review	回滚正在等待你的审查
+Roll back	回滚
+Update keys	更新密钥
+Remove keys	移除密钥
+Rollback	回滚
+Only your threads use this key, nobody else can read it	只有你的线程使用此密钥，其他人无法读取
+Used by every member's threads, stored write-only and managed by admins	供所有成员的线程使用，只写存储并由管理员管理
+Only your threads use this key, stored write-only	只有你的线程使用此密钥，只写存储
+Its servers, their connections, and every member's keys are removed	其服务器、连接以及每个成员的密钥都会被移除
+Its servers, their connections, and your keys are removed	其服务器、连接以及你的密钥都会被移除
+Inspect projects, deployments, and build failures	检查项目、部署和构建失败
+Listed by Capy	由 Capy 列出
+Verified by	验证者
+Signed in to Vercel once for the organization	为组织登录一次 Vercel
+Report	举报
+OAuth connections aren't available in organization view	组织视图中不支持 OAuth 连接
+Show less	收起
+Each member signs in	每位成员登录
+Signed in once for the organization	为组织登录一次
+Each member adds an API key	每位成员添加 API 密钥
+The organization's API key	组织的 API 密钥
+On each thread's machine	在每个线程的机器上
+Scopes	权限范围
+Secrets	密钥
+No sign in	无需登录
+This Captain changed since you opened it, review it and add again	此 Captain 在你打开后发生了变化，请审查并重新添加
+This Captain is no longer listed	此 Captain 已不再列出
+Could not copy this Captain’s files, try again or add it without them	无法复制此 Captain 的文件，请重试或不带文件添加
+Could not add this Captain, try again	无法添加此 Captain，请重试
+Couldn’t confirm this Captain was added.	无法确认此 Captain 已添加。
+Couldn’t load the updated Captain.	无法加载更新后的 Captain。
+Couldn’t load your Captains.	无法加载你的 Captain。
+Billing can’t be reached right now, try again in a minute	目前无法访问账单服务，请一分钟后再试
+Captain template not found	未找到 Captain 模板
+Could not seed Captain template	无法初始化 Captain 模板
+This device is offline	此设备离线
+Dock not found	未找到 Dock
+Device not found	未找到设备
+Not added	未添加
+Couldn’t check this pool	无法检查此池
+Couldn’t check this dock	无法检查此 Dock
+Couldn’t load your other machines	无法加载你的其他机器
+a Capy user	Capy 用户
+Dock unavailable	Dock 不可用
+Other files	其他文件
+Replaces the copy in the drive you pick with the latest version	用最新版本替换你所选驱动器中的副本
+Copies the skill folder into a drive, where you can edit it	将技能文件夹复制到驱动器中，你可以在那里编辑
+Every thread in the organization can use it	组织中的每个线程都可以使用
+A project	项目
+Threads in one project can use it	一个项目中的线程可以使用
+Only your threads can use it	只有你的线程可以使用
+Update skill	更新技能
+Add skill	添加技能
+Captain created	Captain 已创建
+No organization selected	未选择组织
+This theme's background is unavailable	此主题的背景不可用
+Added to your themes and picked on this device	已添加到你的主题并在此设备上选用
+Added to your themes with its wallpaper, picked on this device	已添加到你的主题及其壁纸，并在此设备上选用
+Added to your themes and applied to your appearance	已添加到你的主题并应用到你的外观
+Your copy now uses the latest version and keeps your adjustments	你的副本现在使用最新版本并保留你的调整
+It does not work	它无法工作
+It looks unsafe	它看起来不安全
+It does not do what it says	它没有做到所说的
+It is out of date	它已过时
+Something else	其他
+Report sent to Capy	举报已发送给 Capy
+Only Capy sees reports	只有 Capy 能看到举报
+Details, optional	详情（可选）
+What happened	发生了什么
+Send report	发送举报
+Could not send the report	无法发送举报
+Once it is connected	连接后
+Once it is added	添加后
+Adds the skill to the project's shared files	将技能添加到项目的共享文件
+No sign in, the key goes with every request	无需登录，密钥随每个请求发送
+No sign in, runs on each thread's machine	无需登录，在每个线程的机器上运行
+Enter an https address	输入 https 地址
+Could not start the thread	无法启动线程
+Try it in a thread	在线程中试用
+Set it up in a thread	在线程中设置
+Sign in to set it up	登录以设置
+The thread will	线程将
+Create a project first	先创建项目
+Installing	正在安装
+Install and connect	安装并连接
+Sign in to install	登录以安装
+Install in	安装到
+The automation is created when you install, on or off as set here	安装时会创建自动化，按此处设置开启或关闭
+Effect	效果
+Adding it applies these colors	添加后会应用这些颜色
+Adding it applies these colors with the wallpaper and effect	添加后会应用这些颜色、壁纸和效果
+Needs no sign in	无需登录
+Connects from its own Settings page	从其自己的设置页面连接
+Instructions the agent follows with the thread owner's rights	代理以线程所有者的权限遵循的指令
+Carries scripts that run on the machine	包含在机器上运行的脚本
+No scripts, nothing runs on your machines	没有脚本，不会在你的机器上运行任何内容
+Changes only how Capy looks for you	仅更改 Capy 对你的显示效果
+Creates a Captain with its instructions, skills and files	创建带有指令、技能和文件的 Captain
+Capy, built in	Capy 内置
+Capy couldn't load this item	Capy 无法加载此项目
+This item is not listed in Explore	此项目未在探索中列出
+Back to Explore	返回探索
+Review update	审查更新
+Installed	已安装
+Account wallpapers support JPEG, PNG, and WebP	账户壁纸支持 JPEG、PNG 和 WebP
+Wallpaper removed	壁纸已移除
+Upload failed	上传失败
+My workspace	我的工作区
+Marketing email	营销邮件
+What Capy sends to your inbox	Capy 发送到你收件箱的内容
+Could not update email preferences	无法更新邮件偏好设置
+News, recaps, and tips	新闻、回顾和提示
+Everything else is as you left it	其他内容保持你原来的设置
+Email to your address is stopped	发送到你地址的邮件已停止
+Contact support to turn it back on	联系支持以重新开启
+Choose which ones below	在下方选择要接收的内容
+None of these are sent	这些都不会发送
+Product & account	产品与账户
+Security and account notices	安全与账户通知
+Always sent for now	目前始终发送
+Team & billing	团队与账单
+Sent to admins	发送给管理员
+Always sent to admins for now	目前始终发送给管理员
+Product news	产品新闻
+Weekly recap	每周回顾
+Onboarding tips	入门提示
+Check-ins	回访提醒
+New sign-ins	新登录
+Credit offers	额度优惠
+Stop product news	停止产品新闻
+when Capy ships something new	当 Capy 发布新内容时
+Stop weekly recap	停止每周回顾
+once a week	每周一次
+Stop onboarding tips	停止入门提示
+in your first weeks	在你最初的几周
+Stop check-ins	停止回访提醒
+when you have been away	当你离开一段时间后
+New sign-in alerts	新登录提醒
+Stop getting new sign-in alerts?	停止接收新登录提醒？
+Stop new sign-in alerts	停止新登录提醒
+when a new device signs in	当新设备登录时
+Stop getting credit offers?	停止接收额度优惠？
+Stop credit offers	停止额度优惠
+when credits are on offer	当有额度优惠时
+Teams like yours add this	像你这样的团队添加了此内容
+Theme pages	主题页面
+Community pick	社区精选
+Publish yours	发布你的内容
+No other community themes yet	还没有其他社区主题
+No community themes yet	还没有社区主题
+See all	查看全部
+Nothing in Explore matches that search	探索中没有匹配该搜索的内容
+Monitoring	监控
+Deployment	部署
+Docs	文档
+Design	设计
+Payments	支付
+Productivity	效率
+Categories	分类
+No new plugins yet	还没有新插件
+No featured plugins yet	还没有精选插件
+No popular plugins yet	还没有热门插件
+Newly listed plugins appear here	新上架的插件会显示在这里
+No plugins match that search	没有匹配该搜索的插件
+Search results	搜索结果
+Plugin result pages	插件结果页面
+Plugin results	插件结果
+Explore types	探索类型
+Explore didn't load	探索加载失败
+Search plugins	搜索插件
+Search Explore	搜索探索
+The tools Capy can call, from these MCP servers	Capy 可以从这些 MCP 服务器调用的工具
+The MCP servers this plugin runs	此插件运行的 MCP 服务器
+Runs in the cloud	在云端运行
+Runs on each thread's machine	在每个线程的机器上运行
+Runs on each thread's machine, with access to its files	在每个线程的机器上运行，并可访问其文件
+The hook code changed	Hook 代码已更改
+What changes from the version you run	与你运行的版本相比有哪些变化
+Every hook in this version is listed above	此版本中的每个 Hook 都列在上方
+The other hooks keep their trigger, the code may have changed	其他 Hook 保留其触发器，代码可能已更改
+Thread pane tab	线程面板标签页
+Full page	整页
+Pull request section	拉取请求部分
+Pull request header	拉取请求头部
+Thread header	线程头部
+Sidebar footer	侧边栏底部
+Runs in a sandbox in your browser with only the access listed here	在浏览器沙箱中运行，仅具有此处列出的访问权限
+UI plugins are not enabled yet	UI 插件尚未启用
+Surfaces and slash commands listed here won't load until UI plugins are enabled for your organization	在你的组织启用 UI 插件之前，此处列出的界面和斜杠命令不会加载
+Nothing from Capy	不访问 Capy 的任何内容
+Reads	读取
+No outside hosts	无外部主机
+Connects to	连接到
+Uses MCP servers	使用 MCP 服务器
+Shared storage	共享存储
+Asks you for	向你请求
+Command menu	命令菜单
+The plugin can send requests to this host from your browser	插件可以从你的浏览器向此主机发送请求
+The plugin can no longer reach this host	插件无法再访问此主机
+The plugin can read these from Capy	插件可以从 Capy 读取这些内容
+No longer read	不再读取
+The plugin can call this MCP server's tools as you	插件可以以你的身份调用此 MCP 服务器的工具
+No longer calls this MCP server	不再调用此 MCP 服务器
+No longer uses this shared store	不再使用此共享存储
+A store every member's plugin reads and writes, one for the organization	每个成员的插件都可读写的存储，每个组织一个
+A store every member's plugin reads and writes, one per project	每个成员的插件都可读写的存储，每个项目一个
+No longer asked for	不再请求
+A secret you enter in the plugin's settings	你在插件设置中输入的密钥
+This version has no UI	此版本没有 UI
+New code, with the same access as before	新代码，访问权限与之前相同
+Panels, commands, and everything it can reach stay the same	面板、命令及其可访问的一切保持不变
+Everything not listed here stays the same	此处未列出的一切保持不变
+No skills match	没有匹配的技能
+Show	显示
+Leave blank to keep current	留空以保持当前值
+Capy couldn't find that repository or folder, and a private one needs the Capy GitHub App installed	Capy 找不到该仓库或文件夹，私有仓库需要安装 Capy GitHub App
+That folder has no plugin.json	该文件夹没有 plugin.json
+Capy couldn't fetch it right now, try again	Capy 目前无法获取，请重试
+Off track	偏离目标
+Outcome goal	结果目标
+Stopped from Captain settings before the first measurement	在首次测量前已从 Captain 设置中停止
+The goal did not change	目标未更改
+End goal	结束目标
+Delete goal	删除目标
+New goal	新目标
+None written yet	尚未填写
+Custom views reset	自定义视图已重置
+Goal deleted	目标已删除
+The goal did not delete	目标未删除
+Goal ended	目标已结束
+The custom views did not reset	自定义视图未重置
+Some views did not come back	部分视图未恢复
+Monthly	每月
+No running memory available	没有可用的运行记忆
+The limit did not save	限制未保存
+No budget limit	无预算限制
+Add headroom to the budget on a schedule	按计划为预算增加余量
+Include a letter A–Z or a digit	包含字母 A–Z 或数字
+Could not save	无法保存
+Could not change model	无法更改模型
+Change avatar	更改头像
+1 person	1 人
+Under its name	在其名称下
+Shows under its name everywhere	在所有位置显示在其名称下
+For Slack and Captains	用于 Slack 和 Captain
+A short name for Slack and other Captains	用于 Slack 和其他 Captain 的短名称
+Keeps chat, returns crew to Threads	保留聊天，将团队返回线程列表
+Keeps the chat, and its crew returns to the thread list	保留聊天，其团队返回线程列表
+Crew returns to Threads	团队返回线程列表
+Deletes the Captain, and its crew returns to the thread list	删除 Captain，其团队返回线程列表
+Could not add person	无法添加人员
+Could not remove person	无法移除人员
+Request declined	请求已拒绝
+Could not share	无法共享
+Could not decline	无法拒绝
+Could not change Captain access	无法更改 Captain 访问权限
+Remove access	移除访问权限
+Remove from this list	从此列表移除
+Could not copy	无法复制
+Its replies also post to a Slack thread	其回复也会发布到 Slack 线程
+Paused, its replies stay here	已暂停，其回复保留在此处
+Could not update this Captain	无法更新此 Captain
+Capy asks before switching connections	Capy 在切换连接前会询问
+Changed since you started editing	自你开始编辑后已发生变化
+Capy Drive is full	Capy Drive 已满
+This file was removed by another writer	此文件已被其他写入者移除
+Could not create the file	无法创建文件
+Could not load its Drive	无法加载其 Drive
+No crew rules yet	还没有团队规则
+No instructions yet	还没有指令
+Only this Captain's owner can edit it	只有此 Captain 的所有者可以编辑
+Instruction files	指令文件
+Captain deleted	Captain 已删除
+Could not delete Captain	无法删除 Captain
+Turned back into a thread	已转回线程
+Could not demote Captain	无法降级 Captain
+It has no crew threads	它没有团队线程
+Turning into thread	正在转为线程
+Saved, type a new value to replace it	已保存，输入新值以替换
+Ready to merge	可以合并
+is ready	已就绪
+roll back	回滚
