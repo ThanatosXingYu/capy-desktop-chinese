@@ -1,0 +1,1044 @@
+# English	Chinese (Simplified)
+New iPhone	新 iPhone
+iPhone Duo	iPhone Duo
+New iPhone Duo	新 iPhone Duo
+New Android	新 Android
+Hide files	隐藏文件
+Show files	显示文件
+Typeahead menu	自动补全菜单
+JSON with comments	带注释的 JSON
+Protocol Buffers	Protocol Buffers
+Vim script	Vim 脚本
+Git commit	Git 提交
+Heading 1	标题 1
+Heading 2	标题 2
+Heading 3	标题 3
+Bulleted list	项目符号列表
+Numbered list	编号列表
+Code block	代码块
+Type '/' for commands	输入“/”以使用命令
+Block type	块类型
+Turn into	转换为
+Paste a link	粘贴链接
+Link URL	链接 URL
+Insert row above	在上方插入行
+Insert row below	在下方插入行
+Insert column left	在左侧插入列
+Insert column right	在右侧插入列
+Delete row	删除行
+Delete column	删除列
+Delete table	删除表格
+Table actions	表格操作
+Align column	对齐列
+Plain text	纯文本
+Code language	代码语言
+Search languages	搜索语言
+Install GitHub app	安装 GitHub 应用
+Could not start the GitHub installation	无法启动 GitHub 安装
+Install the app to give Capy your repositories, pull requests, CI, and review callbacks	安装应用以让 Capy 访问你的仓库、拉取请求、CI 和评审回调
+Account actions	账户操作
+Could not start the dependency reader installation	无法启动依赖读取器安装
+Could not start the secondary app installation	无法启动辅助应用安装
+Could not disconnect the secondary app	无法断开辅助应用
+Could not disconnect the dependency reader	无法断开依赖读取器
+Could not disconnect the GitHub installation	无法断开 GitHub 安装
+Could not unlink the GitHub installation	无法取消关联 GitHub 安装
+Could not disconnect GitHub	无法断开 GitHub
+Disconnect workspace app?	断开工作区应用？
+Disconnect workspace app	断开工作区应用
+Members lose access to the repositories of every linked account	成员将失去对所有关联账户仓库的访问权限
+Disconnect dependency reader	断开依赖读取器
+Project setup stops reading private dependency repositories	项目设置将停止读取私有依赖仓库
+Disconnect secondary app	断开辅助应用
+Repository reads stop falling back when the workspace app is rate limited	当工作区应用被限流时，仓库读取将停止回退
+an unavailable installation	不可用的安装
+Checking connection	正在检查连接
+Not installed for this organization	未为此组织安装
+Installed for this organization	已为此组织安装
+Installation suspended on GitHub	安装已在 GitHub 上暂停
+Not installed	未安装
+Repository access for this organization	此组织的仓库访问权限
+Capy GitHub app	Capy GitHub 应用
+this installation	此安装
+an owner of its GitHub account	其 GitHub 账户的所有者
+GitHub installation	GitHub 安装
+Installation unavailable	安装不可用
+GitHub account	GitHub 账户
+Manage access on GitHub	在 GitHub 上管理访问权限
+Install Capy on the GitHub accounts holding your repositories	在持有你仓库的 GitHub 账户上安装 Capy
+Checking repository access	正在检查仓库访问权限
+Repository access unavailable	仓库访问权限不可用
+No repositories connected	未连接仓库
+Reading workspace and dependency access	正在读取工作区和依赖访问权限
+Could not read workspace or dependency access	无法读取工作区或依赖访问权限
+Not added to a project	未添加到项目
+Installation connected, credentials unavailable on this deployment	安装已连接，但此部署上凭据不可用
+Installation connected, repository coverage is unavailable	安装已连接，但仓库覆盖范围不可用
+Status is unavailable right now	目前状态不可用
+Only organization admins can view this app	只有组织管理员可以查看此应用
+Not configured on this deployment	此部署未配置
+Manage access	管理访问权限
+Secondary app	辅助应用
+A read-only app with its own API budget, serving repository reads when the workspace app is rate limited	具有独立 API 预算的只读应用，在工作区应用被限流时提供仓库读取
+Install it on the accounts your workspace app already covers	将其安装在工作区应用已覆盖的账户上
+Dependency reader	依赖读取器
+Install it on the accounts holding your private dependencies	将其安装在持有你私有依赖的账户上
+Add channel	添加频道
+Choose a channel	选择频道
+Find a channel	查找频道
+Slack connected	Slack 已连接
+Slack connection canceled	Slack 连接已取消
+Could not start the Canvas upgrade	无法启动 Canvas 升级
+Slack settings saved	Slack 设置已保存
+Mention @Capy in a channel to start a thread from that message, with replies, pull request cards, and status posted back to the Slack thread as the work lands	在频道中提及 @Capy 以从该消息启动线程，回复、拉取请求卡片和状态会在工作完成时发布回 Slack 线程
+Update the connection to grant the newest permissions	更新连接以授予最新权限
+Slack workspace	Slack 工作区
+Linked by your email, or mention Capy in Slack for a link prompt	通过你的邮箱关联，或在 Slack 中提及 Capy 以获取关联提示
+Lets Capy read channels, DMs, and group DMs you are in when the Capy app cannot. Read only, never posts as you, and asks in each thread first	允许 Capy 在 Capy 应用无法读取时读取你所在的频道、私信和群组私信。只读，绝不会以你的身份发帖，并会先在每个线程中询问
+How Capy replies and listens in Slack	Capy 在 Slack 中如何回复和监听
+Before Capy reads Slack as you in a thread	在 Capy 以你的身份在线程中读取 Slack 之前
+Follows the organization default unless you change it	除非你更改，否则遵循组织默认值
+Inline links in new threads you start	你启动的新线程中的内联链接
+New automations you create start with Quiet Slack posts on	你创建的新自动化默认开启静默 Slack 发布
+Replies require @Capy or an unmute command	回复需要 @Capy 或取消静音命令
+Reply to stop and archive, and post a card when a thread is unlinked	回复以停止并归档，并在取消线程关联时发布卡片
+Messages with this prefix are ignored	带有此前缀的消息会被忽略
+Aside prefix saved	旁白前缀已保存
+Slack canvases	Slack Canvas
+Capy can list, read, create, and edit Canvases shared with it	Capy 可以列出、读取、创建和编辑与其共享的 Canvas
+Access incomplete, update access to grant both Canvas permissions	访问权限不完整，请更新访问权限以授予两项 Canvas 权限
+Let Capy list, read, create, and edit Canvases in every thread	允许 Capy 在每个线程中列出、读取、创建和编辑 Canvas
+Access incomplete	访问权限不完整
+Update the Slack connection first	请先更新 Slack 连接
+Update access	更新访问权限
+Where new Slack threads land, the most specific rule wins	新 Slack 线程落在哪里，最具体的规则优先
+New threads from this channel go to the default project	来自此频道的新线程进入默认项目
+Remove route	移除路由
+No channel routes	没有频道路由
+Any channel without its own mapping	任何没有自己映射的频道
+Asked in the thread after a project pick, admins only	选择项目后在线程中询问，仅管理员
+Could not disconnect Slack	无法断开 Slack
+Could not save Slack read access	无法保存 Slack 读取访问
+Slack read access saved	Slack 读取访问已保存
+Could not disconnect Slack read access	无法断开 Slack 读取访问
+Capy no longer reads Slack as you	Capy 不再以你的身份读取 Slack
+Could not unlink the Slack account	无法取消关联 Slack 账户
+Could not link your Slack account	无法关联你的 Slack 账户
+Could not update Slack settings	无法更新 Slack 设置
+Could not save the Slack preference	无法保存 Slack 偏好设置
+Slack preference saved	Slack 偏好设置已保存
+End of this week	本周末
+In one week	一周后
+Remove due date	移除截止日期
+Previous month	上个月
+Next month	下个月
+Pick the first day	选择第一天
+Pick the last day	选择最后一天
+Clear range	清除范围
+Load more issues	加载更多问题
+No label	无标签
+in sub-issue	在子问题中
+in sub-issues	在子问题中
+Deselect issue	取消选择问题
+Select issue	选择问题
+Could not change the status	无法更改状态
+Assigned to	分配给
+Owned by	拥有者
+Could not link	无法关联
+Could not unlink	无法取消关联
+Could not add the relation	无法添加关系
+Could not remove the relation	无法移除关系
+Could not change the assignees	无法更改负责人
+Could not change the labels	无法更改标签
+Could not post the comment	无法发布评论
+Related to	相关于
+Could not save the description	无法保存描述
+Could not save the comment	无法保存评论
+Leave a comment	留下评论
+Could not change the priority	无法更改优先级
+Could not mark as read	无法标记为已读
+Could not mark as unread	无法标记为未读
+Could not unsubscribe	无法取消订阅
+Could not subscribe	无法订阅
+Code copied	代码已复制
+Environment references do not contain values, add them before enabling the server	环境变量引用不包含值，请在启用服务器前添加
+Header references do not contain values, add them before connecting the server	请求头引用不包含值，请在连接服务器前添加
+Dynamic header commands are unsupported, configure authentication in Capy	不支持动态请求头命令，请在 Capy 中配置身份验证
+Arguments that may contain credentials were omitted, review them before saving	可能包含凭据的参数已被省略，保存前请检查
+Credentials and fragments in the server URL were omitted, configure them in Capy	服务器 URL 中的凭据和片段已被省略，请在 Capy 中配置
+Remote executor placement maps to Capy's machine command placement	远程执行器放置映射到 Capy 的机器命令放置
+ChatGPT session authentication is unsupported, authenticate again in Capy	不支持 ChatGPT 会话身份验证，请在 Capy 中重新验证
+Authentication state is not in this file, review OAuth or switch to no auth	此文件中没有身份验证状态，请检查 OAuth 或切换到无身份验证
+The allow list is empty, so every tool stays hidden until the list is changed	允许列表为空，因此在列表更改之前所有工具保持隐藏
+The allow list is kept and becomes the disabled-tools list after the first tool listing	允许列表会保留，并在首次列出工具后成为禁用工具列表
+Timeout settings are not imported; Capy applies one platform value per operation	超时设置不会导入；Capy 为每个操作应用一个平台值
+This server was disabled in the source configuration, saving enables it in Capy	此服务器在源配置中已禁用，保存会在 Capy 中启用它
+Config file	配置文件
+Review servers	审查服务器
+Winding down	正在收尾
+Other machines	其他机器
+Cloud Mac	云 Mac
+Desktop open	桌面已打开
+Command still running	命令仍在运行
+Machine lost	机器丢失
+Kept awake	保持唤醒
+Command running	命令运行中
+Nothing holding it	没有占用
+Open Machines  M	打开机器  M
+Loading machines	正在加载机器
+No machines	没有机器
+Couldn't load machines	无法加载机器
+Couldn't put the machines to sleep	无法让机器休眠
+Machine asleep within 10 min	机器将在 10 分钟内休眠
+Still in use, left awake	仍在使用，保持唤醒
+No machines yet	还没有机器
+Machines this Captain's crew starts show up here	此 Captain 的团队启动的机器会显示在这里
+Asleep within 10 min once its paid time runs out, at most 2 more min charged	付费时间用完后 10 分钟内休眠，最多再计费 2 分钟
+Asleep within 10 min once their paid time runs out, at most 2 more min charged for each	付费时间用完后 10 分钟内休眠，每台最多再计费 2 分钟
+You extended it, so it sleeps when that time ends	你延长了时间，因此会在该时间结束时休眠
+A machine you extended sleeps when that time ends	你延长的机器会在该时间结束时休眠
+Keep awake is turned off	保持唤醒已关闭
+Left awake	保持唤醒
+Full height	全高
+Full width	全宽
+Close others	关闭其他
+Close all	关闭全部
+Split right	向右拆分
+Split down	向下拆分
+Close tabs automatically	自动关闭标签页
+Unsaved changes	未保存的更改
+Shares primary machine	共享主机器
+Windows desktop	Windows 桌面
+Search commands	搜索命令
+Delete Backspace	删除 Backspace
+Nothing listening	没有监听
+No triggers configured	未配置触发器
+Could not enable	无法启用
+Could not disable	无法禁用
+Automation enabled	自动化已启用
+1 earlier version	1 个较早版本
+Hide edits	隐藏编辑
+You attached	你附加了
+The Captain	Captain
+No unread issues in this view	此视图中没有未读问题
+Could not mark all as read	无法全部标记为已读
+Too many requests	请求过多
+Not confirmed	未确认
+Status unknown	状态未知
+Linear priority edits aren't connected	未连接 Linear 优先级编辑
+Connect Linear priority edits	连接 Linear 优先级编辑
+Access lost	访问权限丢失
+Reconnect Linear priority edits	重新连接 Linear 优先级编辑
+Linear issues can't be selected	无法选择 Linear 问题
+Rate limited	已限流
+Connect Linear read access to view issues	连接 Linear 读取访问以查看问题
+Could not load Linear issues	无法加载 Linear 问题
+More issues may be available	可能有更多问题可用
+Load more	加载更多
+Linear issues	Linear 问题
+Load more from Linear	从 Linear 加载更多
+Create more	创建更多
+Could not create issue	无法创建问题
+For you	为你
+Assigned to me	分配给我
+Created by me	由我创建
+Nothing for you yet	还没有为你准备的内容
+Nothing assigned to you	没有分配给你的内容
+You haven't created an issue yet	你还没有创建问题
+No issues mention you	没有提及你的问题
+No issues yet	还没有问题
+No issues match these filters	没有匹配这些过滤器的问题
+No matching issues	没有匹配的问题
+Memory updated	记忆已更新
+Could not update memory	无法更新记忆
+Memory forgotten	记忆已遗忘
+Memory restored	记忆已恢复
+Could not restore memory	无法恢复记忆
+Could not forget memory	无法遗忘记忆
+Search to narrow	搜索以缩小范围
+Could not load memories	无法加载记忆
+Date not recorded	未记录日期
+Previous page	上一页
+Next page	下一页
+Memory actions	记忆操作
+Loading memory	正在加载记忆
+When this applies	何时适用
+Could not refresh this memory, showing the last loaded version	无法刷新此记忆，显示上次加载的版本
+Back to memories	返回记忆
+Search memories	搜索记忆
+Shared memory is off	共享记忆已关闭
+Memory is off	记忆已关闭
+Your saved memories are still here	你保存的记忆仍在这里
+No memories yet	还没有记忆
+Memory detail	记忆详情
+Memory library	记忆库
+Forget this shared memory?	遗忘此共享记忆？
+Forget this memory?	遗忘此记忆？
+Removes it from your saved memories	将其从你保存的记忆中移除
+Existing conversations and retained versions may still contain it	现有对话和保留的版本可能仍包含它
+This memory changed while you were editing	此记忆在你编辑时发生了变化
+Keep your draft, reload the latest memory before saving again	保留你的草稿，在再次保存前重新加载最新记忆
+No readable memories on this page	此页没有可读的记忆
+No memories match these filters	没有匹配这些过滤器的记忆
+Try a different search or change the filters	尝试其他搜索或更改过滤器
+Some memories could not be read	部分记忆无法读取
+Change who can see it or where it applies	更改谁可以看到它或它适用于哪里
+Continue to the next page to browse more memories	继续到下一页浏览更多记忆
+Show all memories	显示所有记忆
+Stated by	陈述者
+Tag issues across projects, for customers, areas, or kinds of work	跨项目标记问题，用于客户、领域或工作类型
+Add label	添加标签
+Could not load labels	无法加载标签
+No labels yet	还没有标签
+Add one here, or create one from an issue's label picker	在此添加一个，或从问题的标签选择器中创建
+Could not search labels	无法搜索标签
+No labels match	没有匹配的标签
+Could not load more labels	无法加载更多标签
+Rename and recolor	重命名并重新着色
+Could not create the label	无法创建标签
+Could not save the label	无法保存标签
+New label	新标签
+Edit label	编辑标签
+Label name	标签名称
+Create label	创建标签
+The label comes off every issue that has it	该标签会从所有带有它的问题上移除
+Delete label	删除标签
+Could not delete the label	无法删除标签
+No matching icons	没有匹配的图标
+Could not create the state	无法创建状态
+Could not save the state	无法保存状态
+New state	新状态
+Edit state	编辑状态
+Icon and color	图标和颜色
+State name	状态名称
+Waits on a person	等待人员处理
+An agent that moves an issue here has to ask the person what it needs	将问题移到此处的代理必须询问人员需要什么
+Create state	创建状态
+Could not reorder the states	无法重新排序状态
+Add state	添加状态
+Counts as	计为
+The states every issue in this organization moves through, and the labels that tag them	此组织中每个问题经历的状态，以及标记它们的标签
+Could not change the default state	无法更改默认状态
+Could not delete the state	无法删除状态
+still has issues; pick a state to move them to first	仍有问题；请先选择要将其移动到的状态
+No issues are in this state	此状态中没有问题
+Delete state	删除状态
+Move issues to	将问题移动到
+Move and delete	移动并删除
+iPhone 15	iPhone 15
+iPhone 16	iPhone 16
+iPhone 17 Pro Max	iPhone 17 Pro Max
+iPhone 18 Pro	iPhone 18 Pro
+iPhone 18 Pro Max	iPhone 18 Pro Max
+iPhone Air	iPhone Air
+iPad Pro 13-inch (M4)	iPad Pro 13 英寸（M4）
+Pixel 7	Pixel 7
+Connecting to the phone	正在连接手机
+Live view unavailable	实时视图不可用
+This device has no live stream yet	此设备还没有实时流
+The stream disconnected	流已断开
+The device stream is unreachable	无法访问设备流
+The device isn't streaming yet	设备尚未开始串流
+Phones unavailable	手机不可用
+This phone is no longer attached to the thread	此手机已不再附加到线程
+The session timed out	会话已超时
+The session was stopped	会话已停止
+The session was lost	会话已丢失
+Every phone is in use, this one starts when one frees up	所有手机都在使用中，此手机会在有手机空闲时启动
+Taps and keys work once the phone is awake	手机唤醒后点击和按键即可使用
+Phone shut down	手机关机
+Phone asleep	手机休眠
+The phone could not be woken	手机无法唤醒
+Wake phone	唤醒手机
+The phone did not take the action	手机未执行该操作
+No live stream for this phone right now	此手机目前没有实时流
+Rotate to portrait	旋转为竖屏
+Rotate to landscape	旋转为横屏
+URL to open on the phone	要在手机上打开的 URL
+Device frame	设备边框
+Light appearance	浅色外观
+Dark appearance	深色外观
+No frame to save yet	还没有可保存的画面
+Save screenshot	保存截图
+The phone could not be put to sleep	手机无法休眠
+Sleep now	立即休眠
+The phone could not be removed	手机无法移除
+Remove phone	移除手机
+Only admins can remove	只有管理员可以移除
+Only admins can change Generic OIDC	只有管理员可以更改通用 OIDC
+Only admins can change Turborepo Remote Cache	只有管理员可以更改 Turborepo Remote Cache
+Google Cloud	Google Cloud
+Workload Identity Federation	工作负载身份联合
+Add one, and its machines sign in as the service account you choose	添加一个，其机器会以你选择的服务账号登录
+Its machines lose their Google Cloud identity within the hour	其机器会在一小时内失去 Google Cloud 身份
+your trust setup in Google Cloud stays	你在 Google Cloud 中的信任设置会保留
+IAM role with web identity	使用 Web 身份的 IAM 角色
+Add one, and its machines sign in as the IAM role you choose	添加一个，其机器会以你选择的 IAM 角色登录
+Its machines lose their AWS identity within the hour	其机器会在一小时内失去 AWS 身份
+your role and trust policy in AWS stay	你在 AWS 中的角色和信任策略会保留
+HashiCorp Vault JWT auth	HashiCorp Vault JWT 身份验证
+Add one, and its machines log in to Vault with the role you choose	添加一个，其机器会以你选择的角色登录 Vault
+Its machines lose their Vault login within the hour	其机器会在一小时内失去 Vault 登录
+your auth method and role in Vault stay	你在 Vault 中的身份验证方法和角色会保留
+Entra workload identity federation	Entra 工作负载身份联合
+Add one, and its machines sign in as the app registration you choose	添加一个，其机器会以你选择的应用注册登录
+Its machines lose their Azure identity within the hour	其机器会在一小时内失去 Azure 身份
+your app registration and its federated credential stay	你的应用注册及其联合凭据会保留
+Any vendor that trusts a custom OIDC provider	任何信任自定义 OIDC 提供商的供应商
+Add one, and its machines get a token for the audience you choose	添加一个，其机器会获得你选择的受众令牌
+Its machines lose their OIDC token within the hour	其机器会在一小时内失去 OIDC 令牌
+your provider setup stays	你的提供商设置会保留
+Add one, and turbo on its machines reads your team's Remote Cache	添加一个，其机器上的 turbo 会读取你团队的 Remote Cache
+Its machines lose their Remote Cache login within 30 minutes	其机器会在 30 分钟内失去 Remote Cache 登录
+your policy in Vercel stays	你在 Vercel 中的策略会保留
+Checked from a machine	从机器检查
+Setup steps	设置步骤
+Reading cloud credentials	正在读取云凭据
+Project not found	未找到项目
+Check failed	检查失败
+Could not run the check	无法运行检查
+Check passed	检查通过
+Could not remove the project	无法移除项目
+Discovery URL	发现 URL
+discovery URL	发现 URL
+Machines sign in to your cloud with short-lived OIDC tokens, no keys stored	机器使用短期 OIDC 令牌登录你的云，不存储密钥
+Your cloud trusts tokens Capy signs for this organization	你的云信任 Capy 为此组织签名的令牌
+From Capy credits	来自 Capy 额度
+Not billed	未计费
+Nothing billed by Capy in selected period	所选期间 Capy 未计费任何内容
+Nothing ran on your own plans or keys in selected period	所选期间没有在你的套餐或密钥上运行任何内容
+No tokens in selected period	所选期间没有令牌
+Plan and purchased credits	套餐和购买的额度
+Manage billing	管理账单
+Threads on Capy models switch to Particle-1 at no charge	使用 Capy 模型的线程会免费切换到 Particle-1
+Threads on Capy models are paused	使用 Capy 模型的线程已暂停
+cloud machines run on plan minutes	云机器使用套餐分钟数运行
+cloud machines are paused	云机器已暂停
+Capy credits used up	Capy 额度已用完
+Fix payment	修复付款
+Add credits	添加额度
+Signed out	已退出登录
+Plan and limits left	套餐和剩余限制
+Current period	当前周期
+Last 24 hours	最近 24 小时
+Last 7 days	最近 7 天
+Last 30 days	最近 30 天
+Cloud Macs	云 Mac
+Windows VMs (medium)	Windows VM（中）
+Windows VMs (large)	Windows VM（大）
+Windows VMs (ultra)	Windows VM（超大）
+A100 80GB	A100 80GB
+Android phones	Android 手机
+Mobile builds	移动构建
+Plan allowance	套餐额度
+Breakdown view	明细视图
+Rank members by	成员排序依据
+Sort threads	线程排序
+Model tokens on every route: Capy credits, plans, and API keys	所有路由上的模型令牌：Capy 额度、套餐和 API 密钥
+Total billed is what the org actually pays: model, image, and machine spend on Capy credits	总账单是组织实际支付的金额：模型、图片和机器在 Capy 额度上的支出
+Cloud Macs use	云 Mac 使用
+machine minutes per minute, then cost $	机器分钟/分钟，然后费用 $
+Sorting all threads in this period	正在对此时段内的所有线程排序
+Private thread	私有线程
+Private Captain	私有 Captain
+This Claude token isn't valid, run claude setup-token again	此 Claude 令牌无效，请再次运行 claude setup-token
+This Claude account's plan can't run Claude Code, use a Pro or Max plan	此 Claude 账户的套餐无法运行 Claude Code，请使用 Pro 或 Max 套餐
+This Claude plan is out of usage for now, try again after it resets	此 Claude 套餐目前用量已耗尽，请在重置后重试
+Couldn't reach Claude to check the token, try again in a minute	无法连接 Claude 检查令牌，请一分钟后再试
+Couldn't reach Capy, check your connection and try again	无法连接 Capy，请检查连接后重试
+This Capy server doesn't support Claude Code yet	此 Capy 服务器尚不支持 Claude Code
+Capy hit a server error checking the token, try again in a minute	Capy 检查令牌时遇到服务器错误，请一分钟后再试
+Couldn't connect the subscription	无法连接订阅
+Connect your Claude subscription	连接你的 Claude 订阅
+Reconnect your Claude subscription	重新连接你的 Claude 订阅
+Verify and connect	验证并连接
+Install Claude Code	安装 Claude Code
+install command	安装命令
+Run this on your computer	在你的电脑上运行此命令
+Paste the token it prints	粘贴它打印的令牌
+Capy checks the token with one short request before saving it	Capy 在保存前用一个短请求检查令牌
+Account email or name	账户邮箱或名称
+Link your Claude subscription to use Claude Code	关联你的 Claude 订阅以使用 Claude Code
+Turn on device code sign-in for Codex in ChatGPT security settings	在 ChatGPT 安全设置中为 Codex 开启设备代码登录
+If the toggle is hidden, ask a workspace admin to enable it	如果开关隐藏，请工作区管理员启用
+Open ChatGPT security settings	打开 ChatGPT 安全设置
+OpenAI sign-in help	OpenAI 登录帮助
+Could not start the login	无法启动登录
+The login was denied	登录被拒绝
+The code expired, start again	代码已过期，请重新开始
+The login failed	登录失败
+Having trouble signing in?	登录遇到问题？
+Requesting a code	正在请求代码
+The verification steps appear when the code arrives	代码到达后会显示验证步骤
+Copy this code	复制此代码
+Sign in to ChatGPT, select your workspace if prompted, and enter the code	登录 ChatGPT，如有提示选择工作区，然后输入代码
+Sign in and paste the code on the verification page	登录并在验证页面粘贴代码
+Verification page	验证页面
+Only continue if you started this login in Capy	只有在你于 Capy 中启动此登录时才继续
+Start again after changing the settings	更改设置后重新开始
+Start again to get a fresh code	重新开始以获取新代码
+Use your own subscription for this provider's models	为此提供商的模型使用你自己的订阅
+Copied cell	已复制单元格
+Unnamed column	未命名列
+Could not read this table	无法读取此表格
+Empty file	空文件
+a different column count than the header	列数与表头不同
+Could not read this workbook	无法读取此工作簿
+No sheets in this workbook	此工作簿中没有工作表
+Empty sheet	空工作表
+Could not open artifact	无法打开产物
+Open in browser	在浏览器中打开
+No preview for this file	此文件没有预览
+Hide outline	隐藏大纲
+Show outline	显示大纲
+Downloading file	正在下载文件
+View source	查看源码
+View image	查看图片
+View rendered	查看渲染结果
+Compare versions	比较版本
+1 hidden folder	1 个隐藏文件夹
+Content copied	内容已复制
+Open original	打开原始文件
+View thread diff	查看线程差异
+No text diff for this file	此文件没有文本差异
+No changes between these versions	这些版本之间没有更改
+Still loading	仍在加载
+Capy Drive is taking longer than usual	Capy Drive 耗时比平时更长
+No source for a binary model	二进制模型没有源码
+Showing the first	显示前
+Done editing	完成编辑
+Video unavailable	视频不可用
+Audio unavailable	音频不可用
+Zoom in to see it	放大以查看
+Pixel grid (zoom in to see it)	像素网格（放大以查看）
+Series in this chart	此图表中的系列
+Agent hours by start hour	按开始小时统计的代理小时数
+Agent hours by weekday and hour	按星期和小时统计的代理小时数
+Could not load hourly usage	无法加载每小时用量
+Not enough history for a weekday pattern	历史数据不足以显示星期模式
+Total agent time	总代理时间
+Runs started	已启动运行
+With Capy	使用 Capy
+What Capy got done for this organization	Capy 为此组织完成的工作
+All machines	所有机器
+Machine filter	机器过滤器
+Filter projects	过滤项目
+Filter members	过滤成员
+Could not load activity	无法加载活动
+Over time	随时间
+No last period	没有上一周期
+Temporarily unavailable	暂时不可用
+touches in 365 days	365 天内的接触
+No repository	没有仓库
+Capy connected	已连接 Capy
+By member	按成员
+By trigger	按触发器
+Cursor Bugbot	Cursor Bugbot
+Cursor Agent	Cursor Agent
+Amazon Q Developer	Amazon Q Developer
+Other AI tools	其他 AI 工具
+None observed	未观察到
+Could not load merged pull requests by tool	无法加载按工具统计的已合并拉取请求
+Merged pull requests by tool are temporarily unavailable	按工具统计的已合并拉取请求暂时不可用
+Tools in this chart	此图表中的工具
+merged in the counted repositories. Tools come from GitHub reviews, comments, pull request and commit authors, and co-author trailers; skipped, quota, and trial notices do not count	在统计的仓库中合并。工具来自 GitHub 评审、评论、拉取请求和提交作者以及共同作者尾注；跳过、配额和试用通知不计入
+CI failures	CI 失败
+Capy review findings	Capy 评审发现的问题
+Feedback loops are temporarily unavailable	反馈循环暂时不可用
+No feedback loops in selected period	所选期间没有反馈循环
+Agent hours are temporarily unavailable	代理小时数暂时不可用
+No member activity in selected period	所选期间没有成员活动
+Your authenticator app needs one passkey sign-in to start working, sign out, then sign in with your passkey	你的身份验证器应用需要一次通行密钥登录才能开始工作，请退出登录，然后使用通行密钥登录
+Your authenticator app needs one passkey sign-in to start working, which works in your browser at capy.ai	你的身份验证器应用需要一次通行密钥登录才能开始工作，可在浏览器中访问 capy.ai 完成
+Your authenticator app needs a passkey sign-in to start working, add a passkey, then sign in with it	你的身份验证器应用需要一次通行密钥登录才能开始工作，请添加通行密钥，然后使用它登录
+Your authenticator app needs a passkey sign-in to start working, add a passkey in your browser at capy.ai	你的身份验证器应用需要一次通行密钥登录才能开始工作，请在浏览器中访问 capy.ai 添加通行密钥
+Single sign-on can't turn on a passkey requirement by itself, contact support@capy.ai to finish	单点登录无法自行开启通行密钥要求，请联系 support@capy.ai 完成
+Set up an authenticator app first, then add a passkey and require it for your account	请先设置身份验证器应用，然后添加通行密钥并要求你的账户使用它
+Your authenticator app needs a passkey sign-in to start working, and your account has no trusted passkey left	你的身份验证器应用需要一次通行密钥登录才能开始工作，而你的账户已没有受信任的通行密钥
+Your account's trusted passkey is gone, so Capy can't trust a new passkey or authenticator app on its own	你账户的受信任通行密钥已丢失，因此 Capy 无法自行信任新的通行密钥或身份验证器应用
+Sign out, then sign in to Capy with your passkey to continue	请退出登录，然后使用通行密钥登录 Capy 以继续
+Verify with your authenticator app, or sign in with your passkey	使用身份验证器应用验证，或使用通行密钥登录
+Verify with your authenticator app to continue	使用身份验证器应用验证以继续
+Set up an authenticator app, then sign in with your passkey once to finish	设置身份验证器应用，然后使用通行密钥登录一次以完成
+Use a passkey or an authenticator app	使用通行密钥或身份验证器应用
+Set up an authenticator app to continue	设置身份验证器应用以继续
+Use your authenticator app here, passkeys work in your browser at capy.ai	在此使用身份验证器应用，通行密钥可在浏览器中访问 capy.ai 使用
+Your authenticator is no longer on this account, set up a new one	你的身份验证器已不在此账户上，请设置新的
+Capy could not confirm your authenticator, try verifying again	Capy 无法确认你的身份验证器，请再次验证
+Capy could not confirm your passkey sign-in, sign in with your passkey again	Capy 无法确认你的通行密钥登录，请再次使用通行密钥登录
+Capy couldn't check your passkeys	Capy 无法检查你的通行密钥
+Sign in through your company's identity provider with your work email	使用工作邮箱通过公司的身份提供商登录
+Require a passkey	要求通行密钥
+Signing out	正在退出登录
+Sign in with your passkey	使用通行密钥登录
+Verify with your authenticator	使用身份验证器验证
+Set up authenticator app	设置身份验证器应用
+Your account now requires a passkey, save these recovery codes, Capy shows them only once	你的账户现在要求通行密钥，请保存这些恢复代码，Capy 只显示一次
+to reset two-step verification	以重置两步验证
+Capy could not confirm your recovery code, try again	Capy 无法确认你的恢复代码，请重试
+Required for your account	你的账户需要
+Single sign-on through your work email meets your account's passkey requirement	通过工作邮箱的单点登录满足你账户的通行密钥要求
+Your account requires a passkey sign-in and has no passkeys left, use a recovery code to get back in	你的账户要求通行密钥登录且已没有通行密钥，请使用恢复代码重新登录
+Your account requires a passkey sign-in and has no passkeys left	你的账户要求通行密钥登录且已没有通行密钥
+Your account accepts only passkey sign-ins, sign out, then sign in to Capy with your passkey	你的账户只接受通行密钥登录，请退出登录，然后使用通行密钥登录 Capy
+Your account requires a passkey sign-in, which works in your browser at capy.ai	你的账户要求通行密钥登录，可在浏览器中访问 capy.ai 完成
+Use a recovery code	使用恢复代码
+Lost every passkey and recovery code?	丢失了所有通行密钥和恢复代码？
+Lost every passkey?	丢失了所有通行密钥？
+Off for everyone	对所有人关闭
+Add flags to prompts or send whole-reply commands, quote values with spaces	在提示词中添加标志或发送整条回复命令，带空格的值请加引号
+Starting a thread only	仅启动线程时
+Start the thread in a project by name or id	按名称或 ID 在项目中启动线程
+Fork this thread into another channel	将此线程分叉到另一个频道
+Fork into a separate Slack thread here	在此分叉为单独的 Slack 线程
+Start a separate web thread without Slack sync	启动单独的 Web 线程，不同步到 Slack
+Pick the machine size for a new thread or fork	为新线程或分叉选择机器大小
+This thread, until changed	此线程，直到更改
+Pick the model by entry id, shortcut phrase, or name	按条目 ID、快捷短语或名称选择模型
+Set reasoning to off, instant, minimal, low, medium, high, xhigh, or max	将推理设置为 off、instant、minimal、low、medium、high、xhigh 或 max
+This message only	仅此消息
+Queue the prompt, or steer the active run without interrupting it	将提示词排队，或在不中断的情况下引导当前运行
+Keep the message out of Capy's context	将此消息排除在 Capy 的上下文之外
+Everything after it is the prompt, even if it looks like a flag	其后的所有内容都是提示词，即使看起来像标志
+Send the message to one of your Captains by name	按名称将消息发送给你的某个 Captain
+Capy plans first and changes nothing until you approve the plan	Capy 会先制定计划，在你批准计划之前不会更改任何内容
+Your Slack default	你的 Slack 默认值
+Save the model your mentions and DMs start on when they name none, or clear it to use the organization default	保存你的提及和私信在未指定模型时启动所用的模型，或清除以使用组织默认值
+Organize this thread, any time	随时整理此线程
+File the thread in a folder you can see; name several to file in each	将线程归档到你可见的文件夹；指定多个可归档到每个文件夹
+Pin the thread to your Pinned folder, or unpin it	将线程固定到你的“已固定”文件夹，或取消固定
+Name the thread instead of a generated title	为线程命名，而不是使用生成的标题
+Capy stops or resumes reading replies without a mention	Capy 停止或恢复读取未提及它的回复
+Interrupt the current run	中断当前运行
+Stop and close the session, or reopen it	停止并关闭会话，或重新打开
+Pause Slack sync for this thread	暂停此线程的 Slack 同步
+Become the thread owner: it bills and runs as you from here	成为线程所有者：从此以后以你的身份计费和运行
+The pin flags, as the whole reply	固定标志，作为整条回复
+Show this list, only to you	显示此列表，仅你可见
+Open GitHub settings	打开 GitHub 设置
+Variable scope	变量范围
+Sort variables	排序变量
+Loading variables	正在加载变量
+No variables match	没有匹配的变量
+Encrypted at rest and masked once saved	静态加密，保存后掩码显示
+The value is gone for good; new machines stop receiving it	该值将永久消失；新机器将停止接收它
+Values reach a machine when it starts; running threads pick up changes through refresh	值在机器启动时到达；运行中的线程通过刷新获取更改
+Could not remove the variable	无法移除变量
+Could not save the variable	无法保存变量
+Could not read the variable	无法读取变量
+Overrides shared	覆盖共享
+Updated by	更新者
+When should Capy use this?	Capy 应在何时使用此内容？
+Descriptions must fit in 4,096 bytes	描述必须不超过 4,096 字节
+Coverage is indeterminate right now, try again	目前无法确定覆盖范围，请重试
+Could not add the repository	无法添加仓库
+Could not remove the repository	无法移除仓库
+Dependency repositories	依赖仓库
+Private repositories setup fetches read-only through the dependency reader app	私有仓库设置通过依赖读取器应用以只读方式获取
+Could not load the dependency repositories, refresh to retry	无法加载依赖仓库，刷新以重试
+No dependency repositories	没有依赖仓库
+Add dependency repository	添加依赖仓库
+Repositories the dependency reader app covers for this organization	依赖读取器应用为此组织覆盖的仓库
+Loading coverage	正在加载覆盖范围
+Coverage is unavailable right now, try again	目前无法获取覆盖范围，请重试
+The dependency reader covers no repositories yet, install it from GitHub settings	依赖读取器尚未覆盖任何仓库，请从 GitHub 设置安装
+Every covered repository is already added	所有已覆盖的仓库都已添加
+Only admins can turn mobile off	只有管理员可以关闭移动端
+Revyl emailed you an invitation; accept it to sign in	Revyl 已通过邮件向你发送邀请；接受后即可登录
+Revyl's daily invitation limit is reached; try again after 00:00 UTC	已达到 Revyl 每日邀请限制；请在 00:00 UTC 后重试
+Could not open the Revyl dashboard	无法打开 Revyl 仪表板
+The owner	所有者
+the owner's Revyl organization	所有者的 Revyl 组织
+When off, agents cannot start builds or device sessions	关闭时，代理无法启动构建或设备会话
+Turn mobile off	关闭移动端
+Turn mobile on	开启移动端
+Revyl receives the apps the agent builds and tests, this organization's name and ID, and each member's verified email the first time they use mobile or open the dashboard	Revyl 会收到代理构建和测试的应用、此组织的名称和 ID，以及每位成员首次使用移动端或打开仪表板时的已验证邮箱
+Revyl account actions	Revyl 账户操作
+Contact support	联系支持
+View plans	查看套餐
+Approve in Revyl	在 Revyl 中批准
+Request approval again	再次请求批准
+Sets up on first use	首次使用时设置
+Mobile is not configured in this environment	此环境中未配置移动端
+Mobile builds and devices come with Pro and above	移动构建和设备需要 Pro 及以上套餐
+Connected organization	已连接组织
+Open dashboard	打开仪表板
+Capy checks Revyl every few seconds and connects on its own once an admin approves	Capy 每隔几秒检查 Revyl，管理员批准后会自动连接
+Check with the admin, then send a new approval request	与管理员确认，然后发送新的批准请求
+A new request sends the admin a fresh link	新请求会向管理员发送新链接
+Setup needs Capy support (reference	设置需要 Capy 支持（参考
+An admin turned mobile off; agents cannot start builds or device sessions until it is turned back on	管理员已关闭移动端；在重新开启之前，代理无法启动构建或设备会话
+Disconnect Revyl	断开 Revyl
+Could not ask Revyl for approval	无法向 Revyl 请求批准
+Revyl connected	Revyl 已连接
+Revyl did not confirm the disconnect; try again or contact support	Revyl 未确认断开；请重试或联系支持
+Revyl disconnected	Revyl 已断开
+Could not change mobile for this organization	无法更改此组织的移动端设置
+Not added yet	尚未添加
+Not published	未发布
+Only you can see it	只有你能看到
+Capy took it out of Explore	Capy 已将其从探索中移除
+Not in Explore, copies people added stay	不在探索中，人们添加的副本会保留
+Capy didn't approve this version	Capy 未批准此版本
+The approved version stays in Explore until Capy approves this one	在 Capy 批准此版本之前，已批准的版本会保留在探索中
+In Explore once Capy approves it	Capy 批准后会进入探索
+No themes yet	还没有主题
+Save a custom theme in Appearance to publish it	在外观中保存自定义主题以发布
+Open Appearance	打开外观
+Themes you made and whether they're in Explore	你制作的主题以及它们是否在探索中
+Removed by Capy	已被 Capy 移除
+It no longer appears in Explore	它不再出现在探索中
+Approved by Capy	已由 Capy 批准
+Capy approves each version before it goes in Explore	Capy 会在每个版本进入探索前批准
+This theme isn't in your library	此主题不在你的库中
+Back to your themes	返回你的主题
+Could not publish the theme	无法发布主题
+Unpublished from Explore	已从探索中取消发布
+Could not unpublish the theme	无法取消发布主题
+Publishing needs synced appearance	发布需要同步外观
+Switch Appearance sync to Synced to publish this theme	将外观同步切换为“已同步”以发布此主题
+The original image becomes public too, including areas outside the crop	原始图片也会公开，包括裁剪区域之外的部分
+Current background,	当前背景，
+Taken from your appearance settings when you publish	发布时取自你的外观设置
+Submitting again adds a new version	再次提交会添加新版本
+Capy approves it before it replaces the one in Explore, and people who added an earlier version keep their copy	Capy 会在其替换探索中的版本前批准，添加较早版本的人会保留其副本
+Submit new version	提交新版本
+Withdraw from review	撤回审查
+7 more days	再 7 天
+14 more days	再 14 天
+30 more days	再 30 天
+private thread	私有线程
+private threads	私有线程
+Only organization owners can change owners	只有组织所有者可以更改所有者
+Passkey deadline for this member	此成员的通行密钥截止日期
+Not accepted	未接受
+Set role	设置角色
+Extend two-step deadline	延长两步验证截止日期
+Remove extension	移除延期
+Remove from organization	从组织移除
+Invitation sent	邀请已发送
+No invitations sent	未发送邀请
+Search by name or email	按名称或邮箱搜索
+Neither two-step nor SSO	既无两步验证也无 SSO
+Dock consent	Dock 同意
+Only the inviter or an organization admin can revoke this	只有邀请人或组织管理员可以撤销
+Revoke invitation	撤销邀请
+Each address gets an invitation email, paste a list separated by commas or new lines	每个地址会收到邀请邮件，粘贴以逗号或换行分隔的列表
+Could not revoke invitation	无法撤销邀请
+Could not create invitations	无法创建邀请
+'s deadline?	的截止日期？
+to set up two-step verification. Their API keys, Slack, Linear and paired devices keep working until then	以设置两步验证。他们的 API 密钥、Slack、Linear 和配对设备在此之前继续工作
+From today	从今天起
+Extend deadline	延长截止日期
+Restore as	恢复为
+Choose someone else	选择其他人
+The new owner can open, share, and delete it	新所有者可以打开、共享和删除它
+Could not transfer private work	无法转移私有工作
+Shared with your team	与你的团队共享
+then Free, $0	然后免费，$0
+Add a card to keep	添加卡片以保留
+Your organization is ready to build	你的组织已准备好构建
+Credits on the way	额度正在路上
+They will appear on your organization's balance shortly	它们会很快出现在你的组织余额中
+Already claimed	已领取
+Your account or organization already received these credits	你的账户或组织已收到这些额度
+Offer already claimed	优惠已领取
+Email does not match	邮箱不匹配
+Fully claimed	已全部领取
+Every claim for this promotion has been used	此促销的所有名额已用完
+This promotion cannot be claimed with this organization	此促销无法通过此组织领取
+Destination organization	目标组织
+Select an organization	选择组织
+Create new organization	创建新组织
+Go to Capy	前往 Capy
+On the way	正在路上
+Credit balance	额度余额
+will appear on this balance shortly	会很快出现在此余额中
+You will review the destination before claiming	领取前你会检查目标
+One claim per account and organization	每个账户和组织限领一次
+Claim with a Capy account	使用 Capy 账户领取
+Sign up free, then choose the organization that receives	免费注册，然后选择接收的组织
+Sign up to claim	注册以领取
+Credits belong to one organization and cannot be moved	额度属于一个组织且无法移动
+Claim credits	领取额度
+Loading promotion	正在加载促销
+Check the link and try again	检查链接并重试
+Organization created	组织已创建
+Could not run automation	无法运行自动化
+Automation did not run	自动化未运行
+Draft pull request opened	草稿拉取请求已打开
+Pull request opened	拉取请求已打开
+Pull request updated	拉取请求已更新
+Reaction added	已添加表情回应
+Channel created	频道已创建
+Issue changed	问题已更改
+Issue received	已收到问题
+Issue created	问题已创建
+Issue status changed	问题状态已更改
+Cycle ended	周期已结束
+Request received	已收到请求
+Any message	任何消息
+Draft pull request	草稿拉取请求
+Draft PR	草稿 PR
+On webhook request	收到 Webhook 请求时
+previous status	之前的状态
+status transition	状态转换
+The check's name on the PR Checks tab, e.g. the job name	PR 检查标签页上的检查名称，例如任务名称
+The workflow's name, as shown on the Actions tab	工作流名称，如 Actions 标签页所示
+with conclusion	结论为
+on PRs by	在 PR 上，作者为
+Label added	已添加标签
+Label removed	已移除标签
+Wait time must be a whole number from 1 to 3600 seconds	等待时间必须是 1 到 3600 秒之间的整数
+Event limit must be a whole number from 2 to 100	事件限制必须是 2 到 100 之间的整数
+Check the batching settings	检查批处理设置
+Search sources	搜索来源
+Search machines	搜索机器
+Type a path	输入路径
+Search remotes	搜索远程
+Search emoji and icons	搜索 emoji 和图标
+Could not read that folder	无法读取该文件夹
+This device's app is too old to list folders	此设备上的应用版本过旧，无法列出文件夹
+Could not open the folder picker	无法打开文件夹选择器
+Could not clone the repository	无法克隆仓库
+Paste a GitHub URL and press Enter	粘贴 GitHub URL 并按 Enter
+Pick from your installation	从你的安装中选择
+No paired machines	没有配对机器
+Name and icon	名称和图标
+Could not open the folder	无法打开文件夹
+Where does this project live?	此项目位于哪里？
+Add from	添加自
+github repository	GitHub 仓库
+Clone onto this	克隆到此
+install on another github account	安装到另一个 GitHub 账户
+refresh repositories	刷新仓库
+You own this account	你拥有此账户
+You administer this organization	你管理此组织
+Clone into	克隆到
+Only you until you share it	在你共享之前仅你可见
+No folders inside	内部没有文件夹
+No git remote	没有 Git 远程
+Loading emoji	正在加载 emoji
+Use the team's slug, the name in its Vercel URL	使用团队的 slug，即其 Vercel URL 中的名称
+Remote Cache is	Remote Cache 为
+turn on Remote Caching for the team in Vercel, then check again	在 Vercel 中为团队开启 Remote Caching，然后再次检查
+Vercel did not answer	Vercel 未响应
+Vercel issued a login	Vercel 已签发登录
+Vercel did not answer, check again later	Vercel 未响应，请稍后再检查
+Cloud access token unavailable	云访问令牌不可用
+Capy could not sign the token, check again in a few minutes	Capy 无法签名令牌，请几分钟后再检查
+create the policy below with read:remote-cache only, then check again	创建下方仅含 read:remote-cache 的策略，然后再次检查
+Turborepo Remote Cache, read-only for turbo on its machines	Turborepo Remote Cache，对其机器上的 turbo 只读
+Not run yet	尚未运行
+Vercel said	Vercel 表示
+No error returned	未返回错误
+Login file	登录文件
+Expires after about 30 minutes, refreshed by Capy	约 30 分钟后过期，由 Capy 刷新
+Vercel's dashboard form can grant write access, so create the policy here.	Vercel 的仪表板表单可能授予写权限，因此请在此创建策略。
+Project and Vercel team	项目和 Vercel 团队
+turbo on its machines reads the Remote Cache and never writes	其机器上的 turbo 读取 Remote Cache 且从不写入
+The slug of the team that owns the Remote Cache	拥有 Remote Cache 的团队的 slug
+Vercel team slug	Vercel 团队 slug
+The request appears once the step above is filled	填写上述步骤后会出现请求
+Signs in to Vercel with a test token and confirms the cache is read-only	使用测试令牌登录 Vercel 并确认缓存为只读
+Could not save the setup	无法保存设置
+Runs once on a fresh machine and while baking a snapshot; the snapshot keeps its result	在新机器上和烘焙快照时运行一次；快照会保留其结果
+Runs when a restored machine's checkout moved to a newer commit	当恢复的机器检出移动到较新提交时运行
+Add startup entry	添加启动项
+Runs on every boot in order, each in its own terminal session, ready when it exits 0 or its port listens	每次启动时按顺序运行，各自在独立的终端会话中，退出码为 0 或端口监听时视为就绪
+Add command	添加命令
+Launched on demand by name, from the thread or by Capy, each in its own terminal session	按名称按需启动，可在线程中或由 Capy 启动，各自在独立的终端会话中
+Setup saved	设置已保存
+Could not save the Setup	无法保存设置
+Read from the repository	从仓库读取
+, change the file to edit it	，更改文件以编辑
+the Setup	设置
+Reload to rebase your edits onto it, they stay in the editor	重新加载以将你的编辑变基到其上，编辑会保留在编辑器中
+No startup entries	没有启动项
+No commands	没有命令
+No startup entries yet	还没有启动项
+No commands yet	还没有命令
+Name is required	名称为必填项
+Another entry already has this name	另一个条目已使用此名称
+Command is required	命令为必填项
+Port is a number from 1 to 65535	端口是 1 到 65535 之间的数字
+Timeout is 1 to 3600 seconds	超时是 1 到 3600 秒
+Startup entry	启动项
+Change icon	更改图标
+Published as a preview when it listens	监听时发布为预览
+Seconds to wait for it to become ready	等待其就绪的秒数
+Runs from the repository directory	从仓库目录运行
+Could not load Modal credentials	无法加载 Modal 凭据
+Not enabled	未启用
+Turn on GPU or Windows machines for this organization first	先为此组织开启 GPU 或 Windows 机器
+GPU and Windows VMs are off	GPU 和 Windows VM 已关闭
+Billed to your Modal workspace	计入你的 Modal 工作区
+$0 Capy compute	$0 Capy 计算
+Only organization admins can change Modal credentials	只有组织管理员可以更改 Modal 凭据
+Using Capy's workspace, billed to Capy credits	使用 Capy 的工作区，计入 Capy 额度
+Add credentials	添加凭据
+Only organization admins can add Modal credentials	只有组织管理员可以添加 Modal 凭据
+Rotate Modal credentials	轮换 Modal 凭据
+Add Modal credentials	添加 Modal 凭据
+New GPU and Windows VMs will use this token	新的 GPU 和 Windows VM 将使用此令牌
+New GPU and Windows VMs will run on your Modal workspace	新的 GPU 和 Windows VM 将在你的 Modal 工作区上运行
+Token secret	令牌密钥
+New GPU and Windows VMs will use Capy's workspace and bill Capy credits, while running VMs finish	新的 GPU 和 Windows VM 将使用 Capy 的工作区并计入 Capy 额度，运行中的 VM 会完成
+Only organization admins can change this	只有组织管理员可以更改此设置
+Token secret must start with as-	令牌密钥必须以 as- 开头
+Token ID must start with ak-	令牌 ID 必须以 ak- 开头
+Modal credentials verified	Modal 凭据已验证
+Modal rejected these credentials	Modal 拒绝这些凭据
+Could not test Modal credentials	无法测试 Modal 凭据
+Modal credentials saved	Modal 凭据已保存
+Could not save Modal credentials	无法保存 Modal 凭据
+Modal credentials removed	Modal 凭据已移除
+Could not remove Modal credentials	无法移除 Modal 凭据
+Modal rejected the saved credentials	Modal 拒绝已保存的凭据
+Binary files are only kept on the machine	二进制文件仅保留在机器上
+This change was too large to keep off the machine	此更改过大，无法保留在机器之外
+The agent's copy of this file has expired	代理对此文件的副本已过期
+The latest version is only on the machine	最新版本仅在机器上
+Copies are kept for 90 days	副本保留 90 天
+No files in this thread yet	此线程中还没有文件
+Show all files	显示所有文件
+Load older messages	加载较早的消息
+Matching files	匹配的文件
+Could not load	无法加载
+Unavailable without the machine	没有机器时不可用
+The machine list could not be read	无法读取机器列表
+The machine list is taking too long	机器列表耗时过长
+Device is offline, showing the last read	设备离线，显示上次读取的内容
+Wake to browse files, 5 minutes prepaid	唤醒以浏览文件，预付 5 分钟
+Wake to view this file, 5 minutes prepaid	唤醒以查看此文件，预付 5 分钟
+Machine is asleep, showing the last read	机器休眠，显示上次读取的内容
+Could not read the files as the agent last left them	无法读取代理最后留下的文件
+Showing the files as the agent last left them	显示代理最后留下的文件
+No files from the agent's last copy	代理最后副本中没有文件
+No files captured yet	尚未捕获文件
+the role's trust policy does not match this project's aud or sub, update it with the existing-role commands under Trust Capy	角色的信任策略与此项目的 aud 或 sub 不匹配，请使用“信任 Capy”下的现有角色命令更新
+no IAM OIDC provider trusts this issuer and audience yet, run Trust Capy below	尚无 IAM OIDC 提供商信任此颁发者和受众，请运行下方的“信任 Capy”
+check the role ARN and audience, then verify again	检查角色 ARN 和受众，然后再次验证
+AWS said	AWS 表示
+Project and role	项目和角色
+Its machines sign in with this role	其机器使用此角色登录
+The client ID on your IAM OIDC provider, keep the default unless you changed it	你的 IAM OIDC 提供商上的客户端 ID，除非你更改过，否则保留默认值
+Trust policy	信任策略
+Save this as capy-trust.json in CloudShell	在 CloudShell 中将其保存为 capy-trust.json
+If the role already exists, run this instead of create-role, it replaces the role's trust policy, which already trusts every project on this role, so merge in statements for any other principal first	如果角色已存在，请运行此命令而不是 create-role，它会替换角色的信任策略，该策略已信任使用此角色的每个项目，因此请先合并其他主体的语句
+New role	新角色
+Existing role	现有角色
+Attach the policies the agent needs to the role, for example read logs, Capy never grants anything itself	将代理需要的策略附加到角色，例如读取日志，Capy 本身从不授予任何权限
+Assumes the role once with a test token	使用测试令牌代入角色一次
+the provider's attribute condition does not match this organization, run Trust Capy below	提供商的属性条件与此组织不匹配，请运行下方的“信任 Capy”
+the pool or provider is missing from this project number, run Trust Capy below	此项目编号中缺少池或提供商，请运行下方的“信任 Capy”
+check the service account and project number, then verify again	检查服务账号和项目编号，然后再次验证
+Google Cloud, signs in with Workload Identity Federation	Google Cloud，使用工作负载身份联合登录
+Google said	Google 表示
+Google could not be asked	无法询问 Google
+Not granted	未授予
+Project and service account	项目和服务账号
+Its machines sign in with this identity	其机器使用此身份登录
+From the Google Cloud console dashboard	来自 Google Cloud 控制台仪表板
+Commands appear once the step above is filled	填写上述步骤后会出现命令
+Give the service account the roles the agent needs, for example read logs, Capy never grants anything itself	为服务账号授予代理需要的角色，例如读取日志，Capy 本身从不授予任何权限
+Signs in once with a test token and lists what it can do	使用测试令牌登录一次并列出其可执行的操作
+your organization	你的组织
+Your files	你的文件
+this automation	此自动化
+this Captain	此 Captain
+Whoever can see the automation	任何能看到此自动化的人
+Only you can open it	只有你可以打开
+Couldn't load sharing for this file	无法加载此文件的共享设置
+Anyone with the link can open this file and its later versions without signing in	任何拥有链接的人无需登录即可打开此文件及其后续版本
+Open to anyone	对任何人开放
+Open the link to anyone?	将链接开放给任何人？
+No sign-in needed	无需登录
+Only you can open this link	只有你可以打开此链接
+Members who can see this drive can open it	能看到此驱动器的成员可以打开
+Anyone with the link can open it, no account needed	任何拥有链接的人都可以打开，无需账户
+Save the file before sharing it	共享前请保存文件
+You cannot share from this drive	你无法从此驱动器共享
+Could not change who can open the link	无法更改谁可以打开链接
+Link removed	链接已移除
+Could not remove the link	无法移除链接
+Could not create a link	无法创建链接
+Sharing unavailable	共享不可用
+Clipboard unavailable	剪贴板不可用
+Shared with anyone with the link	已与任何拥有链接的人共享
+Shared with members who can see this drive	已与能看到此驱动器的成员共享
+Link not created	未创建链接
+Use a passkey	使用通行密钥
+Use your authenticator app	使用你的身份验证器应用
+Passwords must match	密码必须匹配
+Sign in to Capy	登录 Capy
+Waiting for your passkey	正在等待你的通行密钥
+Don't have an account?	还没有账户？
+Continue with single sign-on	使用单点登录继续
+Continue with Google	使用 Google 继续
+Continue with GitHub	使用 GitHub 继续
+Continue with password	使用密码继续
+Email me a code	通过邮件发送代码
+Welcome back	欢迎回来
+Forgot password?	忘记密码？
+This only takes a moment	这只需片刻
+Use your passkey to finish signing in	使用通行密钥完成登录
+Continue with a passkey	使用通行密钥继续
+Reset your password	重置密码
+Send reset code	发送重置代码
+Set a new password	设置新密码
+Signs out your other sessions	会退出你的其他会话
+Confirm password	确认密码
+Confirm new password	确认新密码
+Update password	更新密码
+no federated credential matches this project's subject, run Trust Capy below	没有联合凭据匹配此项目的主题，请运行下方的“信任 Capy”
+the app is not in this tenant, check the tenant and client IDs	应用不在此租户中，请检查租户和客户端 ID
+check the tenant and client IDs, then verify again	检查租户和客户端 ID，然后再次验证
+Entra said	Entra 表示
+Project and app registration	项目和应用注册
+Its machines sign in as this app registration	其机器以此应用注册登录
+The directory (tenant) ID from Microsoft Entra	来自 Microsoft Entra 的目录（租户）ID
+The app registration's application (client) ID	应用注册的应用程序（客户端）ID
+If the credential already exists, run this instead, it replaces its settings	如果凭据已存在，请运行此命令，它会替换其设置
+New credential	新凭据
+Existing credential	现有凭据
+Using a managed identity, add a federated credential with the issuer, this subject, and the audience api://AzureADTokenExchange	使用托管标识，添加具有颁发者、此主题和受众 api://AzureADTokenExchange 的联合凭据
+Assign the app the roles the agent needs, for example Reader, Capy never grants anything itself	为应用分配代理需要的角色，例如 Reader，Capy 本身从不授予任何权限
+Signs in once with a test token for this project's subject	使用此项目主题的测试令牌登录一次
+Could not open frame storage	无法打开帧存储
+Frame storage is blocked	帧存储被阻止
+Frame storage failed	帧存储失败
+Empty frame group	空帧组
+Walkthrough not kept	演练未保留
+Audio slice not kept	音频片段未保留
+Frame copied	帧已复制
+Could not keep the recording	无法保留录制
+Could not keep the full-size frame	无法保留全尺寸帧
+Could not keep the audio slice	无法保留音频片段
+Could not prepare the frames	无法准备帧
+Show sent comment	显示已发送的评论
+Comment on this frame	评论此帧
+Comment on this image	评论此图片
+Drag across a track to mark a range	在轨道上拖动以标记范围
+Click a node to pin it	点击节点以固定
+Click a cell to pin it	点击单元格以固定
+Click to pin, drag to box	点击固定，拖动框选
+Show comment	显示评论
+Comment on this audio	评论此音频
+Untitled folder	未命名文件夹
+Updated at	更新于
+Created at	创建于
+PR state	PR 状态
+Unknown folder	未知文件夹
+No threads yet	还没有线程
+Folder unavailable	文件夹不可用
+No threads in this folder	此文件夹中没有线程
+Runs unavailable	运行不可用
+Threads unavailable	线程不可用
+No matching runs	没有匹配的运行
+No runs yet	还没有运行
+No runs match these filters	没有匹配这些过滤器的运行
+No threads match these filters	没有匹配这些过滤器的线程
+Load more threads	加载更多线程
+Find origin	查找来源
+Find automation	查找自动化
