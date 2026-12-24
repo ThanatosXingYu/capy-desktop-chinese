@@ -1,0 +1,218 @@
+# English	Chinese (Simplified)
+Redirect blocked: unsafe protocol	重定向已阻止：不安全的协议
+Conflicted ref id:	冲突的 ref id：
+ArrayBuffer exceeds maxBase64Length (	ArrayBuffer 超过 maxBase64Length（
+Stream processing error:	流处理错误：
+The two-tier editorial ad card above the composer earns more per ad without lowering thread success	输入框上方的双层编辑式广告卡片在不降低线程成功率的情况下提高单条广告收入
+Capy Max $500	Capy Max $500
+Capy Max $2000 (legacy)	Capy Max $2000（旧版）
+Capy Max $500 annual	Capy Max $500 年付
+Capy Max $2000 annual (legacy)	Capy Max $2000 年付（旧版）
+Capy Lite (legacy)	Capy Lite（旧版）
+Capy Pro (legacy)	Capy Pro（旧版）
+Workflow display names to match (the yml	要匹配的工作流显示名称（yml
+Angular HTML	Angular HTML
+Angular TypeScript	Angular TypeScript
+Apache Conf	Apache 配置
+Batch File	批处理文件
+Common Lisp	Common Lisp
+Dream Maker	Dream Maker
+Emacs Lisp	Emacs Lisp
+Git Commit Message	Git 提交消息
+Git Rebase Message	Git 变基消息
+Glimmer JS	Glimmer JS
+Glimmer TS	Glimmer TS
+Ruby Haml	Ruby Haml
+HashiCorp HCL	HashiCorp HCL
+JSON with Comments	带注释的 JSON
+JSON Lines	JSON Lines
+LLVM IR	LLVM IR
+Log file	日志文件
+MIPS Assembly	MIPS 汇编
+Narrat Language	Narrat 语言
+Nextflow Groovy	Nextflow Groovy
+Org Markup	Org 标记
+Gettext PO	Gettext PO
+Protocol Buffer 3	Protocol Buffer 3
+QML Directory	QML 目录
+Qt Style Sheets	Qt 样式表
+Windows Registry Script	Windows 注册表脚本
+ROS Interface	ROS 接口
+Shell Session	Shell 会话
+GNU Smalltalk	GNU Smalltalk
+Closure Templates	Closure 模板
+Splunk Query Language	Splunk 查询语言
+SSH Config	SSH 配置
+Systemd Units	Systemd 单元
+TypeScript with Tags	带标签的 TypeScript
+Visual Basic	Visual Basic
+Vim Script	Vim 脚本
+Vue HTML	Vue HTML
+Vue Vine	Vue Vine
+WebAssembly Interface Types	WebAssembly 接口类型
+2 guests	2 位访客
+MCP error -32603: Not Found: pull request scrapybara/capy#219 does not exist	MCP 错误 -32603：未找到：拉取请求 scrapybara/capy#219 不存在
+3 open issues; ENG-412 has no PR yet	3 个开放问题；ENG-412 尚无 PR
+Still running after 30.1s as operation op_specimen	作为操作 op_specimen 运行 30.1 秒后仍在运行
+Nested work group parked on a wait, opened: no settled row shimmers	停在等待中的嵌套工作组，已打开：没有已结束的行闪烁
+Flip the window read to ascending and keep the cursor exclusive, then add a dedicated module for the replay bound.	将窗口读取翻转为升序并保持游标独占，然后为重放边界添加专用模块。
+Rebase onto `develop` before you push; the reconnect fixture moved to `packages/core/test/fixtures/`.	推送前变基到 `develop`；重连夹具已移到 `packages/core/test/fixtures/`。
+Addressed in 4f2c1a0: the retry cap now reads from config.	已在 4f2c1a0 中处理：重试上限现在从配置读取。
+Diff body over the cap: View full diff folds it open in place	差异正文超出上限：查看完整差异会在原处展开
+Repeated top-level status calls, including the task_list alias	重复的顶层状态调用，包括 task_list 别名
+Live group: a failed program stays collapsed while the turn runs	实时组：轮次运行时失败的程序保持折叠
+Earlier in this thread we reproduced the dropped-event bug on staging, confirmed it only happens after a websocket reconnect, and narrowed it to the events window read rather than the ingester.	此前在此线程中，我们在预发布环境复现了丢弃事件错误，确认它只在 WebSocket 重连后发生，并将其缩小到事件窗口读取而非摄取器。
+Never apply DDL by hand. Generate the migration, commit it, then run `pnpm iac local migrate`.	切勿手动应用 DDL。生成迁移、提交，然后运行 `pnpm iac local migrate`。
+Looking into it. The CI log lines up with a gap in the events window read, so I'll start there and report back once I have a fix.	正在调查。CI 日志与事件窗口读取中的缺口吻合，所以我从那里开始，修复后回报。
+Your text above was not delivered. The user sees only `message_user` calls. Resend your reply through `message_user` now.	你上面的文本未送达。用户只能看到 `message_user` 调用。请立即通过 `message_user` 重新发送回复。
+Flip the window read to ascending and keep the cursor exclusive, then add a dedicated module for the replay bound so the reconnect path has one place to test.	将窗口读取翻转为升序并保持游标独占，然后为重放边界添加专用模块，使重连路径有一个可测试的地方。
+Wrote 168 bytes to packages/core/src/jam/reconnect-window.ts.	已向 packages/core/src/jam/reconnect-window.ts 写入 168 字节。
+Edited packages/core/src/jam/event-store.ts.	已编辑 packages/core/src/jam/event-store.ts。
+The descending window read paired with an exclusive cursor walked away from rows admitted during a disconnect. Reads ascend now, and `replayBound` pins the replay to the newest committed id.	降序窗口读取配合独占游标会远离断开期间接纳的行。现在读取为升序，`replayBound` 将重放固定到最新已提交 id。
+The dropped-event panel on the staging dashboard has a gap between 2026-07-30 and today. Rebuild it from the ledger rows and verify the totals match the events table.	预发布仪表板上的丢弃事件面板在 2026-07-30 和今天之间有缺口。从账本行重建它，并验证总计与事件表一致。
+Waiting on 1 operation (op_fixture_reconnect_tests), resuming when all complete.	正在等待 1 个操作（op_fixture_reconnect_tests），全部完成后继续。
+Rebuilt the dropped-event panel from ledger rows. The 2026-07-30 gap is filled and the panel totals now match the events table to the row.	已从账本行重建丢弃事件面板。2026-07-30 的缺口已填补，面板总计现在与事件表逐行一致。
+Rebasing onto release/2026-08 fi	正在变基到 release/2026-08 fi
+Rebase onto release/2026-08, or merge it into the branch?	变基到 release/2026-08，还是将其合并到分支？
+Keep PR #218 a draft while CI runs on the release branch?	在发布分支上运行 CI 时让 PR #218 保持草稿？
+Rebuilding the dropped-event panel: measuring the gap against the ledger first, so the backfill has exact bounds.	正在重建丢弃事件面板：先对照账本测量缺口，以便回填有精确边界。
+The ledger held every day; the panel's rollup simply stopped writing on the 30th. Replaying the rollup over the gap.	账本每天都有数据；面板的汇总只是在 30 日停止写入。正在缺口上重放汇总。
+Rollup replayed 6 days, wrote 112,463 rows into dashboard_dropped_events.	汇总重放了 6 天，向 dashboard_dropped_events 写入 112,463 行。
+The workspace is fresh from Setup, so I'm checking out the branch before running the suite.	工作区是刚设置好的，所以我在运行测试套件前先检出分支。
+My machine stopped responding and could not be brought back, so I stopped here. Nothing in the workspace is lost. Send a message when you want me to pick this up again.	我的机器停止响应且无法恢复，所以我停在这里。工作区没有任何丢失。想让我继续时发消息。
+The suite passes on a clean run, so the flake is timing. Running it 20 times next to catch it.	测试套件在干净运行时通过，所以不稳定是时序问题。接下来运行 20 次以捕获它。
+My machine was rebuilt, but the fix was already pushed, so nothing is lost. Carrying on with the test run.	我的机器已重建，但修复已推送，所以没有丢失。继续测试运行。
+My machine came back from an earlier save. My edit to event-store.ts survived; I'm re-running the suite on it.	我的机器从较早的存档恢复。我对 event-store.ts 的编辑保留了；正在其上重新运行测试套件。
+The crew finished the round. Three threads reported, one is still running, and one needs your call before it can continue.	团队完成了本轮。三个线程已报告，一个仍在运行，一个需要你的决定才能继续。
+**SCO-1201** shipped the skeleton pass: every list, sheet and push now paints rows on its first frame. CI is green and the review came back clean, so it is ready for your merge word.	**SCO-1201** 已发布骨架阶段：每个列表、面板和推送现在都在第一帧绘制行。CI 通过且评审干净，已准备好等待你的合并许可。
+**SCO-1202** is blocked on the simulator pool. It holds i3 and is waiting for a native rebuild, which needs about four minutes once the load drops under thirty.	**SCO-1202** 被模拟器池阻塞。它占用 i3，正在等待原生重建，负载降到三十以下后约需四分钟。
+I checked each claim against the thread transcripts before writing this. Nothing here depends on a report I could not verify.	撰写前我对照线程对话记录检查了每个说法。这里没有任何内容依赖我无法验证的报告。
+Next I brief the streaming thread on the replay numbers and wait for the phone build. I will report again when either lands.	接下来我向流式线程简报重放数字并等待手机构建。任一落地后我会再次报告。
+The bench fixture is in with 990 cases, the generated table carries 2,400, and the suite imports the fixture instead of its inline cases.	基准夹具已加入 990 个用例，生成的表包含 2,400 个，测试套件导入夹具而非内联用例。
+Split it: the crew thread bisects the bundle, I watch the diagnostics run.	拆分：团队线程二分查找包，我监视诊断运行。
+The engine thread is bisecting 2a7bedc4a1..9d8b77533d, and I'm watching run 13c for the restart diagnostics. I'll report when either lands.	引擎线程正在二分 2a7bedc4a1..9d8b77533d，我正监视运行 13c 的重启诊断。任一落地后我会报告。
+The bisect rules the commits out; check where run 13c is.	二分排除了这些提交；检查运行 13c 在哪里。
+Still running; the webhook wakes me when the diagnostics post.	仍在运行；诊断发布时 Webhook 会唤醒我。
+Only the start marker; the journal excerpt comes with the next request.	只有开始标记；日志摘录随下一个请求到来。
+CI failed on scrapybara/capy#7951 at 9d8b775.	scrapybara/capy#7951 在 9d8b775 上的 CI 失败。
+The stop path still races the restart when the socket closes first. Can you hold the restart until the drain settles, and add the staging log line to the PR?	当套接字先关闭时，停止路径仍与重启竞态。你能将重启保持到排空稳定，并将预发布日志行添加到 PR 吗？
+is the restart fix going out with the 17:30 deploy?	重启修复会随 17:30 部署发布吗？
+This is holding the 17:30 staging deploy. If the stop path is the culprit, a fix today beats a revert.	这正在阻塞 17:30 的预发布部署。如果停止路径是罪魁祸首，今天修复比回滚更好。
+Heads up: the drive lazy front registers its watcher before the SIGTERM handler, so it never sees the signal. Happy to take the fix if you want.	提醒：Drive 延迟前端在 SIGTERM 处理程序之前注册监视器，因此永远看不到信号。如果你愿意，我很乐意接手修复。
+Akhil points at the unit's ExecStop timeout; read the journal for the stop step.	Akhil 指向单元的 ExecStop 超时；阅读日志中的停止步骤。
+Steered FRO-3 with the new restore numbers and retitled CAP-176 to match. FRO-4 failed its exporter build again, FRO-9 waits on the digest review, and FRO-7 and FRO-12 are idle until the toast fix merges.	已用新的恢复数字引导 FRO-3 并相应重命名 CAP-176。FRO-4 的导出器构建再次失败，FRO-9 等待摘要评审，FRO-7 和 FRO-12 在 Toast 修复合并前空闲。
+Restore p95 is 4.1 s on staging; rebase onto the rewrite before you measure again.	预发布上的恢复 p95 为 4.1 秒；再次测量前先变基到重写版本。
+Agent tools for issues: read and update	问题的代理工具：读取和更新
+Found 1 error in src/main/updater.ts:41	在 src/main/updater.ts:41 发现 1 个错误
+Reading migrations from packages/core/drizzle	正在从 packages/core/drizzle 读取迁移
+0187_operation_output_ref.sql  pending	0187_operation_output_ref.sql  待处理
+0188_jam_event_kind_index.sql  pending	0188_jam_event_kind_index.sql  待处理
+0187_operation_output_ref.sql  applied in 412ms	0187_operation_output_ref.sql  已在 412 毫秒内应用
+0188_jam_event_kind_index.sql  building index jam_event_kind_created (3.1M rows)	0188_jam_event_kind_index.sql  正在构建索引 jam_event_kind_created（310 万行）
+The desktop build fails on `src/main/updater.ts:41`, the core suite passes, and the browser suite hit its ten minute cap. The migration dry run and the bundle profile are still running.	桌面构建在 `src/main/updater.ts:41` 失败，核心测试套件通过，浏览器测试套件达到十分钟上限。迁移演练和包分析仍在运行。
+I couldn't draw the churn chart	我无法绘制流失图表
+The owner confirms the measurement on the shared machine before asking for a merge word, and records what was not verified in the report.	所有者在请求合并许可前在共享机器上确认测量，并在报告中记录未验证的内容。
+The last sweep found no movement since the previous digest, so this stays parked until the dependency lands and the checks run green again.	上次巡检发现自上次摘要以来没有进展，因此保持搁置直到依赖落地且检查再次通过。
+Review comments are resolved except one question about the retry budget, which needs a decision from the person who filed the original request.	评审评论已解决，只剩一个关于重试预算的问题，需要原始请求人决定。
+The preview build passed, but the desktop channel is still on the older bundle, so the fix is not visible to anyone on staging yet.	预览构建通过，但桌面渠道仍使用较旧的包，因此预发布上还没有人能看到修复。
+| Issue | Pull | Blocked by | Note |	| 问题 | 拉取请求 | 阻塞于 | 备注 |
+Proxy parser: header smuggling sweep	代理解析器：头部走私扫描
+Anthropic rejected the request: Unable to connect to the remote server. Please verify the URL is correct and accessible.	Anthropic 拒绝了请求：无法连接到远程服务器。请验证 URL 正确且可访问。
+Build the group look on iOS: match the web group header, avatars stacked left, one line of meta	在 iOS 上构建群组外观：匹配 Web 群组标题，头像左侧堆叠，一行元信息
+The group header now stacks avatars on the left. Next I am moving the meta line into one row.	群组标题现在将头像堆叠在左侧。接下来我将元信息行移到一行。
+Opened capy#14410 with the group look on iOS. Checks are running.	已提交 capy#14410，包含 iOS 群组外观。检查正在运行。
+The subscription serving this model is out of usage. You've hit your 5-hour limit, resets this afternoon	提供此模型的订阅用量已用尽。你已达到 5 小时限制，今天下午重置
+You've hit your 5-hour limit	你已达到 5 小时限制
+Suite is green on the billing branch: 1,284 tests, 0 failures.	账单分支上的测试套件通过：1,284 项测试，0 失败。
+Avatars stack on the left with a 6 px overlap, the title sits beside them, and one meta line runs under the title with the member count and the last activity.	头像在左侧堆叠，重叠 6 像素，标题位于旁边，一行元信息在标题下方，包含成员数和最后活动。
+iOS still draws one avatar per row and puts the meta on two lines, so a group of four takes four times the height.	iOS 仍然每行绘制一个头像并将元信息放在两行，因此四人群组占用四倍高度。
+How many avatars before it shows +N?	显示 +N 之前有多少个头像？
+Web shows three and then +N. The count includes the viewer, so a group of five reads as three faces and +2.	Web 显示三个然后 +N。计数包含查看者，因此五人群组显示为三张脸和 +2。
+It truncates at the end with an ellipsis. The member count never truncates; the activity text gives way first.	它在末尾用省略号截断。成员数永不截断；活动文本先让位。
+Picked up where I left off. The group header now matches web:	从上次中断处继续。群组标题现在与 Web 匹配：
+- Avatars stack on the left with a 6 px overlap, three faces and then +N.	- 头像在左侧堆叠，重叠 6 像素，三张脸然后 +N。
+- The title sits beside the stack and truncates before the member count does.	- 标题位于堆叠旁，在成员数之前截断。
+- The meta line runs in one row under the title: member count first, then the last activity.	- 元信息行在标题下方一行：先是成员数，然后是最后活动。
+- Dynamic Type scales the avatars with the title, so the overlap holds at every size.	- 动态字体随标题缩放头像，因此重叠在每个尺寸下都保持。
+I checked it on the smallest and largest iPhone in light and dark, and with a group of two, three, five and twelve members.	我在最小和最大的 iPhone 上、浅色和深色下，以及两人、三人、五人和十二人群组中检查了它。
+Maya's generalist Captain: features, bug fixes, triage, perf and releases across capy, capy-site, and the mobile app	Maya 的通用 Captain：跨 capy、capy-site 和移动应用的功能、错误修复、分诊、性能和发布
+You run the platform reliability threads. Cold starts, the OTLP exporter, and the toast regression are yours; report PRs and blockers, nothing else.	你负责平台可靠性线程。冷启动、OTLP 导出器和 Toast 回归归你；只报告 PR 和阻塞项，其他不报。
+The machine backing went away mid-migration and nothing was pushed. The exporter wiring is written locally; a fresh machine picks it up from the handoff file.	机器后端在迁移中途消失，没有推送任何内容。导出器接线已在本地编写；新机器会从交接文件接手。
+Thread FRO-12 (Prune dead stacking tokens) joined your crew. Read it and fold it into your plan.	线程 FRO-12（清理无用堆叠 token）已加入你的团队。阅读它并纳入你的计划。
+The exporter needs the OTLP endpoint and an auth header before it can ship; add OTLP_ENDPOINT and OTLP_HEADERS to the project environment and I will rerun the sidecar build.	导出器发布前需要 OTLP 端点和认证头；将 OTLP_ENDPOINT 和 OTLP_HEADERS 添加到项目环境，我会重新运行 sidecar 构建。
+Merged capy#3524 and capy#3529; desktop staging build dispatched from develop. I'll confirm when the manifests serve it.	已合并 capy#3524 和 capy#3529；桌面预发布构建已从 develop 分派。清单提供它时我会确认。
+capy#3524 merged at 542a0f8; report written, nothing left open.	capy#3524 已在 542a0f8 合并；报告已写，没有遗留。
+The audit changes nothing about the build; wait again.	审计对构建没有任何改变；继续等待。
+capy#3256 rebased on develop after the merges; CI green, review clean, mergeable clean.	capy#3256 在合并后已变基到 develop；CI 通过，评审干净，可合并状态干净。
+Rebase is up. Do you want the p50 cold-start numbers in the PR body, or only in the report?	变基已提交。你希望 p50 冷启动数字放在 PR 正文，还是只放在报告中？
+Release freeze starts Monday 09:00 UTC. Hold capy#3256 until the desktop build ships, or tell me it has to land first.	发布冻结于周一 09:00 UTC 开始。将 capy#3256 保持到桌面构建发布，或者告诉我它必须先落地。
+The Captain page on docs.capy.ai quotes the merge-word wording; send me the final phrasing once capy#3256 lands.	docs.capy.ai 上的 Captain 页面引用了合并许可的措辞；capy#3256 落地后把最终措辞发给我。
+Three pings, none of them change the plan; keep waiting on the build.	三次提醒都没有改变计划；继续等待构建。
+Prune dead stacking tokens (FRO-12) moved it to done on CAP-176 "Agent tools for issues".	Prune dead stacking tokens (FRO-12) 将其在 CAP-176“Agent tools for issues”上移动到已完成。
+Prune dead stacking tokens (FRO-12)	清理无用堆叠 token (FRO-12)
+subscription superseded: replies in this thread now arrive through operation op_fixture_slack_next	订阅已被取代：此线程中的回复现在通过操作 op_fixture_slack_next 到达
+The rollup on capy#3529 is fresh as of 09:40. Only `e2e` is still running, so hold the last squash until it reports.	capy#3529 的汇总截至 09:40 是最新的。只有 `e2e` 仍在运行，所以保留最后一次压缩直到它报告。
+Can you pick A or B here? A keeps the count beside the label, B shows it on hover. Design is fine with either; the sidebar PR is waiting on the call.	你能在这里选 A 或 B 吗？A 将计数放在标签旁，B 在悬停时显示。设计对两者都可以；侧边栏 PR 正在等待决定。
+Maya assigned you on CAP-178 "Pick A or B for the sidebar row".	Maya 在 CAP-178“Pick A or B for the sidebar row”上分配给了你。
+Prune dead stacking tokens (FRO-12) moved it to In review on CAP-168 "Prune dead stacking tokens".	Prune dead stacking tokens (FRO-12) 将其在 CAP-168“Prune dead stacking tokens”上移动到评审中。
+No CI checks reported on your pull request scrapybara/capy#3531 at 4be09d17c2.	你的拉取请求 scrapybara/capy#3531 在 4be09d17c2 上没有报告 CI 检查。
+No CI check succeeded on your pull request scrapybara/capy#3260 at e71a0c55f9: every check that reported was skipped or neutral.	你的拉取请求 scrapybara/capy#3260 在 e71a0c55f9 上没有 CI 检查成功：所有报告的检查都被跳过或为中性。
+Watch ended: the pull request was merged	监视结束：拉取请求已合并
+Watch ended: the pull request was closed	监视结束：拉取请求已关闭
+Watch ended: scrapybara/capy#3256 is now owned by thread jam_fixture004; subscribe to it with a pull source if you still need its checks and reviews	监视结束：scrapybara/capy#3256 现在归线程 jam_fixture004 所有；如果你仍需要其检查和评审，请用 pull 源订阅
+Watch ended: this thread no longer owns scrapybara/capy#3260	监视结束：此线程不再拥有 scrapybara/capy#3260
+The release train cuts Monday at 09:00 UTC. Land capy#3256 before then or it rides the next train.	发布列车于周一 09:00 UTC 切出。在此之前落地 capy#3256，否则它搭乘下一班。
+Maya set the merge order on CAP-171; FRO-12 closed CAP-176.	Maya 在 CAP-171 上设置了合并顺序；FRO-12 关闭了 CAP-176。
+Pushed 4d11f43 to capy#3524 with the mixed-height measurement fix; CI is running and the review is queued.	已将 4d11f43 推送到 capy#3524，包含混合高度测量修复；CI 正在运行，评审已排队。
+Nami is asking about staging; nothing to add until CI lands.	Nami 在问预发布；CI 落地前没有补充。
+Same report as before; still nothing to say.	与之前相同的报告；仍无可说。
+All CI checks passed on your pull request scrapybara/capy#3524.	你的拉取请求 scrapybara/capy#3524 的所有 CI 检查已通过。
+CI is green on capy#3524; FRO-7 will report when the review clears.	capy#3524 的 CI 通过；评审通过后 FRO-7 会报告。
+capy#3524 is ready again: CI green and the review clean. Waiting on your merge word.	capy#3524 再次就绪：CI 通过且评审干净。等待你的合并许可。
+Staging confirms it; FRO-12's PR is still open.	预发布确认了；FRO-12 的 PR 仍开放。
+The writer fix for the duplicate completion row is up as capy#3529; review pending.	重复完成行的写入器修复已提交为 capy#3529；评审待定。
+Review clean on capy#3529 with no issues. Waiting on your merge word.	capy#3529 评审干净无问题。等待你的合并许可。
+Both ready; report them together.	两者都就绪；一起报告。
+Standing sweep is set: every weekday at 9:00 AM Eastern I read the crew and report here, starting with CAP-166.	常设巡检已设置：每个工作日东部时间上午 9:00 我阅读团队并在此报告，从 CAP-166 开始。
+Cold start p95 is down to 9s on staging after the snapshot prefetch. capy#3538 is ready for your merge word.	快照预取后预发布上的冷启动 p95 降至 9 秒。capy#3538 已准备好等待你的合并许可。
+This thread now reports to Captain Platform: report through message_agent with no to and state final or needs_you. Answer a person through message_user; each delivery answers only its own addressee.	此线程现在向 Captain Platform 报告：通过 message_agent 报告，不带 to 且 state 为 final 或 needs_you。通过 message_user 回答人员；每次投递只回答其自己的收件人。
+Please approve removing the unused stacking tokens. Reading this request leaves it open until you answer.	请批准移除未使用的堆叠 token。阅读此请求会使其保持开放直到你回答。
+Hold the merge word on capy#134 and drop the p50 claim from the PR body until staging has a full day of cold starts behind it. Report back with the corrected body.	暂缓 capy#134 的合并许可，并从 PR 正文中删除 p50 说法，直到预发布有完整一天的冷启动数据。修正正文后回报。
+The 9s was against the 1.8 GB staging layer index; the 41s baseline was the same index on the previous restore path.	9 秒是针对 1.8 GB 预发布层索引测得的；41 秒基线是同一索引在之前恢复路径上的结果。
+The toast fix reads the restore timings too. Send me the p95 table once the body is corrected.	Toast 修复也会读取恢复时序。正文修正后把 p95 表发给我。
+Review before ready. Never merge. End with a summary written for Platform: outcome, PR, what you need, cost.	就绪前先评审。绝不合并。以写给 Platform 的摘要结束：结果、PR、你需要什么、成本。
+The plan for the Drive work lives in FRO-247, read it before you pick a model. FRO-998 never started, so I closed it.	Drive 工作的计划在 FRO-247 中，选择模型前先阅读。FRO-998 从未开始，所以我关闭了它。
+Invalid input for drive.history:	drive.history 的无效输入：
+Shape of location: location: string	location 的形状：location: string
+Full signature: await describe("drive.history")	完整签名：await describe("drive.history")
+On it. I'm stepping through the recording frame by frame first, then finding that thread's events and replaying them through the web client until the flash reproduces.	正在处理。我先逐帧检查录像，然后找到该线程的事件并通过 Web 客户端重放，直到闪烁复现。
+Recorded in this thread only: a working report does not reach your parent or Captain.	仅记录在此线程中：工作报告不会到达你的父级或 Captain。
+Maybe the drive hasn't synced yet. Let me check the drive history tool to see if there's more recent activity.	也许 Drive 还没同步。让我检查 drive history 工具看是否有更近的活动。
+The drive mount timestamps show Oct 29 20:46, suggesting the machine is stale and the drive syncs lazily. I want to check the history of captain-marine next.	Drive 挂载时间戳显示 10 月 29 日 20:46，表明机器已过期且 Drive 延迟同步。接下来我想检查 captain-marine 的历史。
+PR #8512 was merged into develop	PR #8512 已合并到 develop
+Find why sessions expire early and check CI on capy#14219.	找出会话为何过早过期并检查 capy#14219 的 CI。
+Edited src/auth/session.ts	已编辑 src/auth/session.ts
+Fetch failed: 503	获取失败：503
+Checking CI and findings on capy#14219	正在检查 capy#14219 的 CI 和发现
+The session TTL was in seconds where the cookie expects milliseconds, so sessions ended after an hour. Fixed in `src/auth/session.ts`, the auth tests pass, and capy#14219 is green.	会话 TTL 使用秒而 cookie 期望毫秒，因此会话在一小时后结束。已在 `src/auth/session.ts` 修复，认证测试通过，capy#14219 通过。
+Two crew threads finished since the last sweep. One PR is green with a clean review and waits for your merge word; the other needs a decision on scope.	自上次巡检以来两个团队线程已完成。一个 PR 通过且评审干净，等待你的合并许可；另一个需要决定范围。
+The nightly ingest found three customer asks older than a day. Each one is filed with its owner and the evidence attached.	夜间摄取发现三个超过一天的客户请求。每个都已归档给其所有者并附上证据。
+I checked every claim against the thread transcripts before writing this, and nothing here rests on a report I could not verify.	撰写前我对照线程对话记录检查了每个说法，这里没有任何内容依赖我无法验证的报告。
+Ingest run (every 6 hours)	摄取运行（每 6 小时）
+Ingest run (every 6 hours). Read Slack and the crew, then report what changed.	摄取运行（每 6 小时）。阅读 Slack 和团队，然后报告变化。
+Merge capy#12	合并 capy#12
+Three retries cover every failure in last week's logs	三次重试覆盖上周日志中的每个失败
+3 retries	3 次重试
+5 retries	5 次重试
+9 passed	9 项通过
+Settings row before and after, the dark thread capture, and the reconnect walkthrough:	设置行前后对比、深色线程截图和重连导览：
+One line, it leads the weekly post in #internal-changelog	一行，它领衔 #internal-changelog 中的每周帖子
+Close capy#14019, superseded by the tooltip fix	关闭 capy#14019，已被提示框修复取代
+capy#14021 replaced it, nothing in it is left to land	capy#14021 取代了它，其中没有遗留需要落地的内容
+Closes capy#14019 without merging	不合并关闭 capy#14019
+On it. I'll bring you the merge when it's green.	正在处理。通过后我会把合并带给你。
+keep the old resolver up for a day after the cutover, and if anything still points at it page me instead of rolling back, the rollback takes longer than the fix	切换后保留旧解析器一天，如果还有东西指向它，请寻呼我而不是回滚，回滚比修复耗时更长
+Not yet. One end-to-end test is red. I'll tell you both when it's green.	还不行。一个端到端测试是红色的。通过后我会告诉你们两位。
+Summarize the last 24 hours of merged PRs, open failures, and stalled threads, then post the digest to the standup channel.	总结过去 24 小时合并的 PR、未解决的失败和停滞的线程，然后将摘要发布到站会频道。
+The weekly changelog draft is in #internal-changelog for Justin. The standup digest is posted.	每周更新日志草稿在 #internal-changelog 中供 Justin 查看。站会摘要已发布。
+14008 is green. I told Akhil.	14008 已通过。我告诉了 Akhil。
