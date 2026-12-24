@@ -240,8 +240,8 @@ if ($running.Count -gt 0 -and -not $SkipRunningCheck) {
   if ($Force -or $Yes) {
     $doKill = $true
   } else {
-    $ans = Read-Host "请先退出 Capy。输入 Y 由脚本关闭 Capy 并继续（其他键退出）"
-    if ($ans -match '^(y|yes)$') { $doKill = $true } else { Write-Host "已取消。请退出 Capy 后重新运行 install.bat。"; exit 0 }
+    $ans = Read-Host "是否关闭 Capy 并继续安装？(Y/n)"
+    if ([string]::IsNullOrWhiteSpace($ans) -or $ans -match '^(y|yes)$') { $doKill = $true } else { Write-Host "已取消。请退出 Capy 后重新运行 install.bat。"; exit 0 }
   }
   if ($doKill) {
     Write-Step "正在关闭 Capy…"
@@ -387,7 +387,45 @@ try {
 if (-not $ok) { Fail "安装校验失败；可运行 restore.bat 还原后重试" }
 
 Write-Ok "校验通过，汉化补丁已安装（v$patchVersion，词条 $dictCount 条，规则 $ruleCount 条，主进程 $mainCount 条）"
+
+$exePath = Join-Path $dir "Capy.exe"
+$stillRunning = @(Get-Process -Name Capy -ErrorAction SilentlyContinue).Count -gt 0
+if ($stillRunning) {
+  Write-Ok "Capy 正在运行，界面将显示为简体中文"
+} elseif (Test-Path -LiteralPath $exePath -PathType Leaf) {
+  Write-Step "正在启动 Capy…"
+  try {
+    $proc = Start-Process -FilePath $exePath -WorkingDirectory $dir -PassThru
+  } catch {
+    Write-Warn2 "无法启动 Capy：$($_.Exception.Message)"
+    Write-Host "请手动启动 Capy。" -ForegroundColor Yellow
+    exit 1
+  }
+  $started = $false
+  $t0 = Get-Date
+  while (((Get-Date) - $t0) -lt [TimeSpan]::FromSeconds(120)) {
+    $procs = @(Get-Process -Name Capy -ErrorAction SilentlyContinue)
+    if ($procs.Count -gt 0) {
+      $withWindow = @($procs | Where-Object { $_.MainWindowHandle -ne 0 })
+      if ($withWindow.Count -gt 0) { $started = $true; break }
+    } elseif ($proc) {
+      try {
+        $proc.Refresh()
+        if ($proc.HasExited) { break }
+      } catch {}
+    }
+    Start-Sleep -Milliseconds 500
+  }
+  if (-not $started) {
+    Write-Warn2 "Capy 启动超时或未检测到主窗口，请手动检查"
+    exit 1
+  }
+  Write-Ok "Capy 已启动，窗口已就绪"
+} else {
+  Write-Warn2 "未找到 Capy.exe，无法自动启动"
+  exit 1
+}
 Write-Host ""
-Write-Host "现在可以启动 Capy 了，界面将显示为简体中文。" -ForegroundColor Green
+Write-Host "界面将显示为简体中文。" -ForegroundColor Green
 Write-Host "还原原版：双击 restore.bat" -ForegroundColor DarkGray
 exit 0
