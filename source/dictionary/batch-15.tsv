@@ -1,0 +1,677 @@
+# English	Chinese (Simplified)
+Attributes to send	要发送的属性
+In Okta, open Applications › Create App Integration › SAML 2.0, and paste these on the Configure SAML step	在 Okta 中打开 Applications › Create App Integration › SAML 2.0，并在 Configure SAML 步骤粘贴这些内容
+Single sign-on URL	单点登录 URL
+Audience URI (SP Entity ID)	受众 URI（SP 实体 ID）
+Name ID format	名称 ID 格式
+Application username	应用用户名
+Identity Provider Single Sign-On URL	身份提供商单点登录 URL
+Identity Provider Issuer	身份提供商颁发者
+X.509 Certificate	X.509 证书
+From the app's Sign On tab, under View SAML setup instructions	在应用的 Sign On 标签页中，位于 View SAML setup instructions 下
+In Entra, open Enterprise applications › New application › Create your own, then Single sign-on › SAML, and paste these under Basic SAML Configuration	在 Entra 中打开 Enterprise applications › New application › Create your own，然后打开 Single sign-on › SAML，并在 Basic SAML Configuration 下粘贴这些内容
+Identifier (Entity ID)	标识符（实体 ID）
+Reply URL (Assertion Consumer Service URL)	回复 URL（断言消费者服务 URL）
+Login URL	登录 URL
+Microsoft Entra Identifier	Microsoft Entra 标识符
+Certificate (Base64)	证书（Base64）
+From Single sign-on › Set up Capy and SAML Certificates	在 Single sign-on › Set up Capy 和 SAML Certificates 中
+In the Google Admin console, open Apps › Web and mobile apps › Add custom SAML app, and paste these on the Service provider details step	在 Google Admin 控制台中打开 Apps › Web and mobile apps › Add custom SAML app，并在 Service provider details 步骤粘贴这些内容
+ACS URL	ACS URL
+Entity ID	实体 ID
+Name ID	名称 ID
+SSO URL	SSO URL
+From the Google Identity Provider details step	在 Google Identity Provider details 步骤中
+In JumpCloud, open SSO Applications › Add New Application › Custom SAML App, and paste these on the SSO tab	在 JumpCloud 中打开 SSO Applications › Add New Application › Custom SAML App，并在 SSO 标签页粘贴这些内容
+ACS URLs	ACS URL
+SP Entity ID	SP 实体 ID
+SAMLSubject NameID	SAMLSubject NameID
+IDP URL	IDP URL
+IdP Entity ID	IdP 实体 ID
+IDP Certificate	IDP 证书
+From the app's SSO tab	在应用的 SSO 标签页中
+In OneLogin, add the SAML Custom Connector (Advanced) app, and paste these on its Configuration tab	在 OneLogin 中添加 SAML Custom Connector (Advanced) 应用，并在其 Configuration 标签页粘贴这些内容
+Audience (EntityID)	受众（EntityID）
+ACS (Consumer) URL	ACS（消费者）URL
+ACS (Consumer) URL Validator	ACS（消费者）URL 验证器
+SAML 2.0 Endpoint (HTTP)	SAML 2.0 端点（HTTP）
+In Keycloak, create a SAML client in your realm, and paste these	在 Keycloak 中，在你的领域里创建 SAML 客户端，并粘贴这些内容
+Valid redirect URIs	有效重定向 URI
+Realm entity ID	领域实体 ID
+Realm RS256 certificate	领域 RS256 证书
+From Realm settings › Keys	在 Realm settings › Keys 中
+In Auth0, create a Regular Web Application, turn on the SAML2 Web App add-on, and paste these	在 Auth0 中创建 Regular Web Application，开启 SAML2 Web App 附加组件，并粘贴这些内容
+Application Callback URL	应用回调 URL
+Identity Provider Login URL	身份提供商登录 URL
+Identity Provider Certificate	身份提供商证书
+From the add-on's Usage tab	在附加组件的 Usage 标签页中
+Paste these into your identity provider	将这些内容粘贴到你的身份提供商
+SP entity ID	SP 实体 ID
+SP metadata URL	SP 元数据 URL
+IdP entity ID	IdP 实体 ID
+X.509 certificate	X.509 证书
+From your identity provider	来自你的身份提供商
+Paste values	粘贴值
+Google Workspace, Okta, Microsoft Entra ID and 5 more	Google Workspace、Okta、Microsoft Entra ID 以及另外 5 个
+SAML provider	SAML 提供商
+Google Workspace SAML	Google Workspace SAML
+Set up single sign-on	设置单点登录
+Add a certificate	添加证书
+Could not start the connection, try again	无法启动连接，请重试
+Verify a domain with DNS to set up single sign-on	通过 DNS 验证域名以设置单点登录
+Could not turn single sign-on off	无法关闭单点登录
+Showing the last known settings	显示上次已知的设置
+Set up a passkey or an authenticator app on your account first	请先在你的账户上设置通行密钥或身份验证器应用
+Contact us to connect Google Workspace OAuth	联系我们以连接 Google Workspace OAuth
+Certificate added	证书已添加
+Sign in through it once to finish	通过它登录一次以完成
+Could not turn single sign-on on	无法开启单点登录
+single sign-on	单点登录
+Connection removed	连接已移除
+Could not remove the connection	无法移除连接
+Add certificate	添加证书
+Nothing to set up in Google, everyone on your domain signs in with Google	无需在 Google 中设置，你域名下的所有人都会使用 Google 登录
+You choose who gets access	由你选择谁可以访问
+Could not save, try again	无法保存，请重试
+How to connect	如何连接
+Could not read this file, choose it again	无法读取此文件，请重新选择
+Save and turn on	保存并开启
+People with a verified email on these domains can join	在这些域名上拥有已验证邮箱的人可以加入
+Verify first	先验证
+Show DNS record	显示 DNS 记录
+Verify with DNS	通过 DNS 验证
+Could not remove this domain	无法移除此域名
+Could not verify this domain	无法验证此域名
+Verify with DNS to prove your organization owns this domain, limited to one organization per domain	通过 DNS 验证以证明你的组织拥有此域名，每个域名仅限一个组织
+Set up single sign-on below	在下方设置单点登录
+Verify this domain with DNS to set up single sign-on	通过 DNS 验证此域名以设置单点登录
+Get DNS record	获取 DNS 记录
+Could not add this domain	无法添加此域名
+Use a domain from your emails	使用你邮箱中的域名
+In 1 day	1 天后
+In 7 days	7 天后
+In 14 days	14 天后
+In 30 days	30 天后
+Passkeys only	仅通行密钥
+Passkeys required	需要通行密钥
+Two-step verification no longer required	不再需要两步验证
+Set up two-step verification on your account first,	请先在你的账户上设置两步验证，
+Members sign in with a trusted passkey	成员使用受信任的通行密钥登录
+Members sign in with a passkey or an authenticator app	成员使用通行密钥或身份验证器应用登录
+1 member has an extended deadline	1 位成员的截止日期已延长
+Two-step level	两步验证级别
+Could not change two-step verification	无法更改两步验证
+only members who require a passkey on their account keep access	只有在其账户上要求通行密钥的成员保留访问权限
+members need two-step verification or a required passkey on their account	成员需要两步验证或在其账户上要求通行密钥
+Members with a trusted passkey keep access	拥有受信任通行密钥的成员保留访问权限
+Members with a trusted passkey keep access until they require a passkey on their own account, set a date to require that of everyone	拥有受信任通行密钥的成员保留访问权限，直到他们在自己的账户上要求通行密钥；设置日期以要求所有人
+Members with only a trusted passkey keep access until they turn on two-step verification or require a passkey, set a date to require that of everyone	仅拥有受信任通行密钥的成员保留访问权限，直到他们开启两步验证或要求通行密钥；设置日期以要求所有人
+Could not change the passkey deadline	无法更改通行密钥截止日期
+Set up single sign-on first	请先设置单点登录
+Sign in again with single sign-on, or turn on two-step verification for your account, first	请先使用单点登录重新登录，或为你的账户开启两步验证
+Capy couldn’t verify the provider	Capy 无法验证提供商
+Single sign-on no longer required	不再需要单点登录
+Could not change single sign-on	无法更改单点登录
+Manage Google Workspace OAuth	管理 Google Workspace OAuth
+Google Workspace OAuth disconnected	Google Workspace OAuth 已断开
+Could not disconnect Google Workspace OAuth	无法断开 Google Workspace OAuth
+Could not keep single sign-on	无法保留单点登录
+Single sign-on renews as usual	单点登录照常续期
+Could not connect Google Workspace OAuth, try again or contact us	无法连接 Google Workspace OAuth，请重试或联系我们
+Could not connect Google Workspace OAuth	无法连接 Google Workspace OAuth
+No verified domain	没有已验证的域名
+Require passkeys?	要求通行密钥？
+Require two-step verification?	要求两步验证？
+Nobody is signed out, members without a trusted passkey see a reminder	没有人会被登出，没有受信任通行密钥的成员会看到提醒
+Nobody is signed out, members without it see a reminder	没有人会被登出，未设置该验证的成员会看到提醒
+Members without a trusted passkey	没有受信任通行密钥的成员
+Members without it	未设置该验证的成员
+Require passkeys	要求通行密钥
+Require two-step	要求两步验证
+Only your threads run on this device; your other threads ask before using it, and teammates ask per thread to message it	只有你的线程可以在此设备上运行；你的其他线程使用前会询问，队友需按线程请求才能向它发消息
+A thread not created on this device asks you before Capy uses it; Turn on for this device in that request switches this	非此设备创建的线程会在 Capy 使用它之前询问你；在该请求中开启“用于此设备”会切换此设置
+Every thread of yours may use this device without asking	你的每个线程都可以无需询问地使用此设备
+this Mac	此 Mac
+Only your threads control apps here; teammates ask you each time	只有你的线程可以在此控制应用；队友每次都需要询问你
+Turn on computer use first	先开启电脑使用
+Can message its threads	可以向其线程发消息
+Can run commands	可以运行命令
+Can control apps	可以控制应用
+Only you control apps	只有你可以控制应用
+Everyone who can see the thread	所有能看到该线程的人
+A teammate	队友
+this organization	此组织
+Agent access updated	代理访问权限已更新
+Could not change agent access	无法更改代理访问权限
+Computer use on	电脑使用已开启
+Computer use off	电脑使用已关闭
+Could not change computer use	无法更改电脑使用
+Who can run on, message, and control this device; requests arrive in each thread	谁可以在此设备上运行、发消息和控制；请求会到达每个线程
+Could not revoke access	无法撤销访问权限
+Access revoked	访问权限已撤销
+Could not change teammate access	无法更改队友访问权限
+Could not change device access	无法更改设备访问权限
+Paused here, approval now covers all files its hooks can run	已在此暂停，批准现在涵盖其 Hooks 可以运行的所有文件
+Keep off	保持关闭
+Plugin hooks	插件 Hooks
+Hooks run code on this device when Capy acts, each plugin waits for your approval	当 Capy 执行操作时，Hooks 会在此设备上运行代码，每个插件都会等待你的批准
+Confirm this browser	确认此浏览器
+Your computers only run threads started from a browser your passkey confirmed, once per sign-in	你的电脑只运行由你的通行密钥确认的浏览器启动的线程，每次登录一次
+Your computers only run threads started from a browser you added, use a code from a device you already use	你的电脑只运行由你添加的浏览器启动的线程，请使用你已使用设备上的代码
+Use passkey	使用通行密钥
+The code didn't match	代码不匹配
+Nothing was added, start again to get a new code	未添加任何内容，请重新开始获取新代码
+The code expired	代码已过期
+A code lasts 5 minutes, start again to get a new one	代码有效期为 5 分钟，请重新开始获取新代码
+Could not finish	无法完成
+Check your connection and start again	检查你的连接并重新开始
+Add this browser with a code	使用代码添加此浏览器
+Open Capy on a device you already use and type this code there	在你已使用的设备上打开 Capy 并在那里输入此代码
+Never type it into a device that isn't yours	切勿将其输入到不属于你的设备
+This browser is added	此浏览器已添加
+It signs in with your passkey from now on	从现在起它将使用你的通行密钥登录
+Waiting for your other device	正在等待你的其他设备
+Finishing on your other device	正在你的其他设备上完成
+The code appears here once that device answers	该设备响应后，代码会显示在这里
+The code matched	代码匹配
+Could not confirm this browser	无法确认此浏览器
+Confirmed, it signs the threads you start here until you sign out	已确认，在你退出登录之前，它会为你在此启动的线程签名
+Not confirmed, a computer that enforces signed grants will not run threads you start here	未确认，强制执行签名授权的电脑不会运行你在此启动的线程
+A computer that enforces signed grants runs a thread only when one of your own devices signed for it	强制执行签名授权的电脑仅在你的某台设备为其签名时才运行线程
+No standing settings	没有长期设置
+1 standing setting	1 项长期设置
+1 setting to confirm	1 项待确认设置
+Carried over	已沿用
+A thread	线程
+No thread grants	没有线程授权
+1 thread grant	1 项线程授权
+This computer runs threads as it does today and checks no grant	此电脑按当前方式运行线程，不检查授权
+This computer checks every grant and records what it would refuse, nothing is refused	此电脑检查每项授权并记录会拒绝的内容，但不会拒绝任何内容
+This computer runs a thread only under a grant one of your own devices signed	此电脑仅在你的某台设备签名的授权下运行线程
+Reading this computer's setting	正在读取此电脑的设置
+Headless computer	无头电脑
+1 device can sign	1 台设备可以签名
+Caught up after	已追上
+Offline changes	离线更改
+No key changed	没有密钥更改
+Software key	软件密钥
+removal not yet confirmed by this computer	移除此设备尚未得到此电脑确认
+asks for a touch each use	每次使用都需要触摸
+Threads started from Slack	从 Slack 启动的线程
+Threads started from Linear	从 Linear 启动的线程
+Threads started from GitHub	从 GitHub 启动的线程
+Threads started through the API	通过 API 启动的线程
+Runs commands and uses this computer	运行命令并使用此电脑
+Runs commands	运行命令
+Checking this computer's trust record	正在检查此电脑的信任记录
+Threads wait until Capy answers	线程会等待 Capy 响应
+Trust state was removed or changed outside Capy	信任状态已在 Capy 之外被移除或更改
+Threads from your other devices are refused until you reset trust here and add them again	在你重置此处的信任并重新添加之前，来自你其他设备的线程会被拒绝
+Reset trust here to change protection or add devices again	在此重置信任以更改保护或重新添加设备
+Reset trust	重置信任
+Could not read this computer's settings	无法读取此电脑的设置
+A Captain	Captain
+Your own threads	你自己的线程
+Threads teammates share with you	队友与你共享的线程
+Could not confirm this setting	无法确认此设置
+Could not remove this device	无法移除此设备
+Could not remove this setting	无法移除此设置
+Could not remove this thread grant	无法移除此线程授权
+This computer then runs a thread only under a grant one of your own devices signed, and settings you have not confirmed keep working for 30 days	此后此电脑仅在你的某台设备签名的授权下运行线程，你未确认的设置会继续有效 30 天
+Captains that ran threads here in the last 7 days need their own confirmation to keep working on this computer	过去 7 天内在此运行过线程的 Captain 需要单独确认才能继续在此电脑上工作
+Add a standing setting	添加长期设置
+Lets these threads run on this computer without asking each time, renews itself while you use Capy	允许这些线程在此电脑上运行而无需每次询问，在你使用 Capy 时自动续期
+This computer can require a grant signed by one of your own devices before it runs a thread	此电脑可以要求在你的某台设备签名授权后才运行线程
+Could not change this setting	无法更改此设置
+Could not reset trust	无法重置信任
+Could not record this computer's key list	无法记录此电脑的密钥列表
+ends 30 days after signed grants are enforced unless you confirm it	除非你确认，否则在强制执行签名授权 30 天后结束
+To add another computer, use Add a computer in the Capy menu	要添加另一台电脑，请使用 Capy 菜单中的“添加电脑”
+Continue in the Capy window	在 Capy 窗口中继续
+Not matched	不匹配
+In the browser, choose to confirm it with a code, then type that code into the Capy window that opened	在浏览器中，选择使用代码确认，然后将该代码输入打开的 Capy 窗口
+The browser signs for you until it signs out	浏览器会为你签名直到退出登录
+Nothing was added, start again for a new code	未添加任何内容，请重新开始获取新代码
+Worktree folder reset to the default	工作树文件夹已重置为默认值
+Worktree folder changed	工作树文件夹已更改
+Folder not found, new worktrees fail until it is back or you choose another	找不到文件夹，在它恢复或你选择其他文件夹之前，新工作树会失败
+Capy cannot write here, new worktrees fail until you choose another	Capy 无法在此写入，在你选择其他文件夹之前，新工作树会失败
+Custom folder	自定义文件夹
+Default folder	默认文件夹
+Could not change the worktree folder	无法更改工作树文件夹
+Loading device	正在加载设备
+Last connected	上次连接
+No device with this id is paired to the selected organization	没有与此 ID 配对到所选组织的设备
+All devices	所有设备
+Description cleared	描述已清除
+Description saved	描述已保存
+Add a description, like what this machine is for	添加描述，例如这台机器的用途
+This organization	此组织
+Revoke device	撤销设备
+The machine loses access immediately	该机器会立即失去访问权限
+Remove device	移除设备
+Takes it off the devices list, pairing the machine again brings it back	将其从设备列表中移除，再次配对机器即可恢复
+The machine loses access immediately and revoking cannot be undone, so pairing it again is the only way back	该机器会立即失去访问权限，且撤销无法撤销，因此再次配对是唯一的恢复方式
+Could not revoke device	无法撤销设备
+Device revoked	设备已撤销
+Could not save description	无法保存描述
+Could not rename device	无法重命名设备
+Device renamed	设备已重命名
+Cloud machine	云机器
+Reported by the device each time it connects	设备每次连接时报告
+Could not change the clone folder	无法更改克隆文件夹
+What this device shares	此设备共享的内容
+Open Capy on that device to pick a project's folder	在该设备上打开 Capy 以选择项目的文件夹
+A revoked device no longer shares folders	已撤销的设备不再共享文件夹
+Folder moved, choose it again on the project page	文件夹已移动，请在项目页面重新选择
+Connected, not verified yet	已连接，尚未验证
+Waiting for the connector	正在等待连接器
+Connector offline	连接器离线
+Paused, starts no new sandboxes	已暂停，不启动新沙盒
+Blocked, rotate the token to reconnect	已阻止，轮换令牌以重新连接
+Dock token	Dock 令牌
+On a Linux host with Docker, install the Capy CLI	在装有 Docker 的 Linux 主机上安装 Capy CLI
+Install command	安装命令
+Save the new token on the host, the connector reconnects with it	在主机上保存新令牌，连接器会用它重新连接
+Save the token on the host, pasting it at the prompt	在主机上保存令牌，在提示符处粘贴
+Init command	初始化命令
+Run the connector as a service so it survives reboots	将连接器作为服务运行，以便重启后仍然有效
+Service command	服务命令
+Or run	或运行
+to keep it in a terminal	以在终端中保持运行
+Connected, checking the host	已连接，正在检查主机
+Ready for threads	已准备好运行线程
+The host failed its check	主机检查失败
+Run the steps above on the host	在主机上运行上述步骤
+Add dock	添加 Dock
+A dock runs this organization's threads in containers on a host you control	Dock 在你控制的主机上以容器运行此组织的线程
+Reconnect with the new token	使用新令牌重新连接
+You won't be able to view this token again	你将无法再次查看此令牌
+Could not add the dock	无法添加 Dock
+Block and disconnect this dock?	阻止并断开此 Dock？
+Ends every sandbox and refuses the connector, rotate the token later to restore it	结束所有沙盒并拒绝连接器，稍后轮换令牌以恢复
+Block and disconnect	阻止并断开
+Rotate this dock's token?	轮换此 Dock 的令牌？
+Ends every sandbox, and threads lose unpushed changes at their next wake	结束所有沙盒，线程在下次唤醒时会丢失未推送的更改
+Rotate token	轮换令牌
+End every sandbox on this dock?	结束此 Dock 上的所有沙盒？
+Deletes each thread's container on the host, and their unpushed changes are lost	删除主机上每个线程的容器，其未推送的更改会丢失
+End sandboxes	结束沙盒
+Deletes the dock and disconnects its connector, threads keep their history	删除 Dock 并断开其连接器，线程保留其历史记录
+Member threads	成员线程
+Captain crew threads	Captain 团队线程
+Agent-created threads	代理创建的线程
+Threads reading untrusted text can place work on this host	读取不受信任文本的线程可以在此主机上放置工作
+Scheduled automations	定时自动化
+Event automations	事件自动化
+External webhooks and issues can trigger runs inside your network	外部 Webhook 和问题可以在你的网络内触发运行
+API threads	API 线程
+Pull request reviews	拉取请求评审
+Fork pull request reviews	分叉拉取请求评审
+Fork pull requests run untrusted code inside your network	分叉拉取请求会在你的网络内运行不受信任的代码
+Setup test runs	设置测试运行
+Project default	项目默认
+Max sandboxes must be a whole number between 1 and 10,000	最大沙盒数必须是 1 到 10,000 之间的整数
+Unavailable in privileged Docker mode	在特权 Docker 模式下不可用
+Allowed routes	允许的路由
+All shared projects	所有共享项目
+Selected projects	所选项目
+Includes shared projects and threads without a project	包括共享项目和没有项目的线程
+Includes shared projects and threads without a project, private projects must be selected	包括共享项目和没有项目的线程，私有项目必须选择
+No visible projects	没有可见项目
+Private, blocked	私有，已阻止
+private project	私有项目
+private projects	私有项目
+Opens preview URLs without Capy sign-in	无需 Capy 登录即可打开预览 URL
+Requires Sysbox or Privileged Docker mode	需要 Sysbox 或特权 Docker 模式
+Mounts Drive files on demand and asks members to re-accept for private work	按需挂载 Drive 文件，并要求成员重新接受以进行私有工作
+Changing Docker mode asks members to re-accept for private work and stops asleep sandboxes from waking under the old mode	更改 Docker 模式会要求成员重新接受以进行私有工作，并阻止休眠沙盒在旧模式下唤醒
+End existing sandboxes before changing Docker mode	更改 Docker 模式前结束现有沙盒
+Privileged Docker grants host-equivalent access	特权 Docker 授予等同于主机的访问权限
+All existing containers on this dock must be removed before switching to or from privileged Docker mode	在切换到或退出特权 Docker 模式之前，必须移除此 Dock 上的所有现有容器
+Sandboxes on a privileged dock never receive personal values, private projects, or unattended routes	特权 Dock 上的沙盒永远不会接收个人值、私有项目或无人值守路由
+I understand privileged containers have host-equivalent access	我了解特权容器具有等同于主机的访问权限
+Capacity and features	容量和功能
+No sandboxes recorded on this dock	此 Dock 上没有记录的沙盒
+Save policy	保存策略
+Could not create pool	无法创建池
+Could not update pool	无法更新池
+Create dock pool	创建 Dock 池
+Pool name	池名称
+Member docks	成员 Dock
+No active docks available	没有可用的活跃 Dock
+Create pool	创建池
+Save pool	保存池
+No dock pools yet	还没有 Dock 池
+Dock pools	Dock 池
+Verify failed	验证失败
+Seen now	现在可见
+Working…	处理中…
+Policy and sandboxes	策略和沙盒
+End all sandboxes	结束所有沙盒
+End its sandboxes first	先结束其沙盒
+Docks are in an early pilot, ask Capy to turn them on	Dock 处于早期试点阶段，请联系 Capy 开启
+Default placement	默认放置
+Where new threads start when no project or thread overrides placement	当没有项目或线程覆盖放置时，新线程的启动位置
+Default for this organization	此组织的默认值
+Sets allowed routes on the chosen dock or pool to all routes except fork reviews	将所选 Dock 或池的允许路由设置为除分叉评审外的所有路由
+Runs on Capy's cloud and bills cloud machine time when no dock can place the thread	当没有 Dock 可以放置线程时，在 Capy 的云上运行并计费云机器时间
+Refuses new threads until a dock is available	在有可用 Dock 之前拒绝新线程
+New threads, crews, automations, reviews, snapshot builds, and moves refuse Capy's cloud	新线程、团队、自动化、评审、快照构建和移动都拒绝 Capy 的云
+Refuse Capy's cloud for new threads, crews, automations, reviews, snapshot builds, and moves	为新线程、团队、自动化、评审、快照构建和移动拒绝 Capy 的云
+Pick an organization dock or pool default first	先选择一个组织 Dock 或池默认值
+Hosts your organization runs, where threads get their own containers	你的组织运行的主机，线程在其中获得自己的容器
+Loading docks	正在加载 Dock
+Could not load docks	无法加载 Dock
+Run threads on your own hosts	在你自己的主机上运行线程
+No docks yet	还没有 Dock
+Add a dock and connect it from a Docker host, then members pick it in the Machine menu	添加 Dock 并从 Docker 主机连接它，然后成员可以在“机器”菜单中选择它
+An organization admin adds docks, and ready ones appear in the Machine menu	组织管理员添加 Dock，就绪的 Dock 会出现在“机器”菜单中
+Edit pool	编辑池
+Keep all work on your infrastructure?	将所有工作保留在你的基础设施上？
+New threads, crews, automations, reviews, snapshot builds, and moves will refuse Capy's cloud	新线程、团队、自动化、评审、快照构建和移动将拒绝 Capy 的云
+Removes the pool and keeps its member docks intact	移除池并保留其成员 Dock
+Could not update the organization default	无法更新组织默认值
+Add instruction	添加指令
+Could not refresh instructions	无法刷新指令
+This permanently removes the instruction from future reviews	这会从未来的评审中永久移除该指令
+Could not delete the instruction	无法删除指令
+Could not update the instruction	无法更新指令
+Could not save the instruction	无法保存指令
+Edit instruction	编辑指令
+Pull request comment	拉取请求评论
+Instructions for reviews paid by your organization	由你的组织付费的评审指令
+Instruction type	指令类型
+Source repository	源仓库
+Choose repository	选择仓库
+This repository is no longer reachable by the organization	组织已无法访问此仓库
+Use an exact relative path without wildcards or parent folders	使用精确的相对路径，不要使用通配符或父文件夹
+Instruction (optional)	指令（可选）
+File description	文件描述
+How should Review use this file?	Review 应如何使用此文件？
+Describe what Review should check, including examples or exceptions	描述 Review 应检查的内容，包括示例或例外
+Add repository	添加仓库
+Add a repository, or All repositories, for this instruction to apply	添加仓库或“所有仓库”以应用此指令
+Only manual reviews paid by this organization	仅由本组织付费的手动评审
+Manual only	仅手动
+Paths are gitignore patterns, comma-separated; empty means every file	路径是 gitignore 模式，以逗号分隔；留空表示每个文件
+Active instruction	启用指令
+More repositories	更多仓库
+Low+	低+
+Low and above	低及以上
+Any Low, Medium, or High finding blocks approval	任何低、中或高严重性问题都会阻止批准
+Medium+	中+
+Medium and above	中及以上
+Medium or High findings block approval	中或高严重性问题会阻止批准
+Only High findings block approval	仅高严重性问题会阻止批准
+Loading auto-approve rules	正在加载自动批准规则
+Could not save auto-approve settings	无法保存自动批准设置
+Per-repository auto-approve rules	按仓库的自动批准规则
+Another organization holds this repository’s review billing	另一个组织持有此仓库的评审账单
+Only organization admins can change these rules	只有组织管理员可以更改这些规则
+Keep editing	继续编辑
+Could not load auto-approve settings	无法加载自动批准设置
+Approve clean pull requests	批准无问题的拉取请求
+Submits a GitHub approval when a review finishes with no blocking findings	当评审完成且没有阻止性问题时提交 GitHub 批准
+Lowest finding severity that requires human approval	需要人工批准的最低问题严重性
+Matching files in	匹配的文件位于
+are reviewed normally, never auto-approved	会正常评审，永远不会自动批准
+Case-sensitive gitignore patterns, nested paths anchor to root	区分大小写的 gitignore 模式，嵌套路径锚定到根目录
+No excluded paths for	没有排除路径：
+CODEOWNERS, GitHub workflows, infra files, and lockfiles always need human approval	CODEOWNERS、GitHub 工作流、基础设施文件和锁文件始终需要人工批准
+Enable “Dismiss stale pull request approvals” on GitHub when using auto-merge	使用自动合并时，在 GitHub 上启用“Dismiss stale pull request approvals”
+Another admin changed these settings	另一位管理员更改了这些设置
+Your draft has not been saved	你的草稿尚未保存
+Discard draft and reload	丢弃草稿并重新加载
+Previous repository	上一个仓库
+Next repository	下一个仓库
+Pull requests that match a rule are not reviewed	匹配规则的拉取请求不会被评审
+Files matching these patterns are not reviewed; a pull request that only touches them is skipped	匹配这些模式的文件不会被评审；仅涉及这些文件的拉取请求会被跳过
+Could not load rules	无法加载规则
+Could not add the rule	无法添加规则
+Could not save the rule	无法保存规则
+Could not delete the rule	无法删除规则
+Could not load ignore paths	无法加载忽略路径
+Could not add the ignore paths	无法添加忽略路径
+Could not save the ignore paths	无法保存忽略路径
+Could not delete the ignore paths	无法删除忽略路径
+Title or body	标题或正文
+doesn't contain any of	不包含以下任何一项
+, and	，并且
+Select repositories	选择仓库
+Next repositories	下一个仓库
+Values, comma-separated	值，以逗号分隔
+Add condition	添加条件
+Not applied	未应用
+No rules	没有规则
+Rule actions	规则操作
+Edit rule	编辑规则
+Delete rule	删除规则
+Ignore patterns, comma-separated	忽略模式，以逗号分隔
+gitignore patterns, comma-separated	gitignore 模式，以逗号分隔
+No ignore paths	没有忽略路径
+Pattern exceeds the wildcard limit, edit the row to apply it	模式超出通配符限制，编辑该行以应用
+Ignore paths actions	忽略路径操作
+Edit ignore paths	编辑忽略路径
+View admins	查看管理员
+Ask an admin	询问管理员
+Organization admins	组织管理员
+Could not load admins	无法加载管理员
+Open Members to try again	打开“成员”以重试
+No admins available	没有可用的管理员
+View all members	查看所有成员
+Choose the review tier for each pull request; higher tiers cost more per round	为每个拉取请求选择评审层级；更高层级每轮费用更高
+Could not update the review tier	无法更新评审层级
+A personal switch; the organization's filters still apply	个人开关；组织的过滤器仍然适用
+Could not update reviews on your pull requests	无法更新你的拉取请求的评审
+Turning off auto review	正在关闭自动评审
+Turning on status checks	正在开启状态检查
+Turning off status checks	正在关闭状态检查
+Turning on fork PR reviews	正在开启分叉 PR 评审
+Turning off fork PR reviews	正在关闭分叉 PR 评审
+Undoing auto review changes	正在撤销自动评审更改
+Undoing status check changes	正在撤销状态检查更改
+Undoing fork PR changes	正在撤销分叉 PR 更改
+Could not update automatic reviews	无法更新自动评审
+Could not update fork pull request reviews	无法更新分叉拉取请求评审
+Could not update the status check	无法更新状态检查
+No changes needed	无需更改
+Nothing to undo	没有可撤销的内容
+Your organization pays for the automatic reviews it enables	你的组织为其启用的自动评审付费
+Could not load repository settings	无法加载仓库设置
+Where Capy reviews pull requests	Capy 评审拉取请求的位置
+Enabled repositories	已启用的仓库
+No repositories are reviewed yet	还没有评审任何仓库
+Select all matching writable repositories	选择所有匹配的可写仓库
+Turn on auto review for all selected repositories first	先为所有所选仓库开启自动评审
+Actions for	操作：
+Auto review for	自动评审：
+Status check for	状态检查：
+Fork PRs for	分叉 PR：
+How thorough Capy is, what it skips, and what it follows	Capy 的评审彻底程度、跳过内容和遵循内容
+No project repositories are eligible for automatic reviews	没有项目仓库符合自动评审条件
+Remaining repositories are billed by another organization	其余仓库由另一个组织计费
+All project repositories are already enabled	所有项目仓库都已启用
+Add a repository to automatic reviews	将仓库添加到自动评审
+Could not load repositories	无法加载仓库
+Loading review tiers	正在加载评审层级
+Review model is managed by Capy	评审模型由 Capy 管理
+Review tier mode	评审层级模式
+First review tier	首次评审层级
+Pushes after the first review; a smaller diff usually needs less	首次评审后的推送；较小的差异通常需要更少
+Follow-up review tier	后续评审层级
+Choose the first-review and follow-up levels yourself	自行选择首次评审和后续评审级别
+Pick the first-review and follow-up levels	选择首次评审和后续评审级别
+Platform default	平台默认
+Configured model	已配置模型
+Same as first review	与首次评审相同
+About the GitHub status check	关于 GitHub 状态检查
+GitHub status	GitHub 状态
+Posts capy/review on GitHub for reviews your organization pays for	为你的组织付费的评审在 GitHub 上发布 capy/review
+A green “Review complete” check means the review finished, even if findings are open	绿色的“Review complete”检查表示评审已完成，即使仍有未解决的问题
+Does not start a review or approve the pull request	不会启动评审或批准拉取请求
+Another organization	另一个组织
+Another organization holds this repository's review billing	另一个组织持有此仓库的评审账单
+Turn on automatic reviews first	先开启自动评审
+Review pull requests from forks automatically	自动评审来自分叉的拉取请求
+Connect your GitHub account to control reviews on your own pull requests	连接你的 GitHub 账户以控制你自己拉取请求的评审
+Loading guides	正在加载指南
+Writes a guide when someone opens the pull request in Capy	当有人在 Capy 中打开拉取请求时编写指南
+Could not update guides	无法更新指南
+Could not refresh repository settings	无法刷新仓库设置
+Loading run-as person	正在加载运行身份
+Runs as	运行身份
+New thread each run	每次运行新建线程
+Runs in	运行于
+Untitled thread	未命名线程
+No runs in the last	最近没有运行
+Grouped off	分组已关闭
+Wait time	等待时间
+Wait time in seconds	等待时间（秒）
+Event limit reached	已达到事件上限
+No new events	没有新事件
+Waiting time ended	等待时间已结束
+Size limit reached	已达到大小上限
+Cancelled manually	已手动取消
+Settings changed	设置已更改
+Automation disabled	自动化已禁用
+Starting soon	即将开始
+All events	所有事件
+Waiting for more events	正在等待更多事件
+Wait ends	等待结束
+Finished waiting	等待已结束
+Batch was already cancelled	批次已被取消
+Batch is already starting	批次已在启动
+Could not start batch	无法启动批次
+Batch was skipped	批次已跳过
+Batch is starting	批次正在启动
+Batch cancelled	批次已取消
+Could not cancel batch	无法取消批次
+Event history	事件历史
+Refresh events	刷新事件
+Replace triggers and remove all legacy filters?	替换触发器并移除所有旧版过滤器？
+Replace automation triggers	替换自动化触发器
+Cancels all pending webhook events, the current count is unavailable	取消所有待处理的 Webhook 事件，当前计数不可用
+Let Capy skip matches that don’t need action based on your instructions	让 Capy 根据你的指令跳过不需要操作的匹配项
+Use only webhook conditions, even for grouped events	仅使用 Webhook 条件，即使对于分组事件也是如此
+Error rate exceeded 5% on checkout	结账错误率超过 5%
+Production alert: API latency spiked above 2s on checkout	生产警报：结账时 API 延迟飙升至 2 秒以上
+Tests fail on the retry path when the timeout expires	超时后重试路径上的测试失败
+Checkout retry loop fails on expired session token	结账重试循环因会话令牌过期而失败
+Sample: high-severity JSON alert payload	示例：高严重性 JSON 警报负载
+Sample: healthcheck ping JSON payload	示例：健康检查 ping JSON 负载
+Sample: :wave: reaction	示例：:wave: 表情回应
+Sample: human message matching channel and text filters	示例：匹配频道和文本过滤器的人类消息
+Sample: automated bot status message	示例：自动机器人状态消息
+Sample: matching Linear issue update	示例：匹配的 Linear 问题更新
+Sample: non-matching Linear issue update	示例：不匹配的 Linear 问题更新
+Sample: direct manual invocation	示例：直接手动调用
+Sample: Sentry issue event	示例：Sentry 问题事件
+Sample: filtered Sentry event	示例：已过滤的 Sentry 事件
+Would wake	会唤醒
+Would skip	会跳过
+AI check	AI 检查
+Too many dry-run tests, try again shortly	试运行测试过多，请稍后再试
+Dry-run request failed	试运行请求失败
+Dry-run sample scenario	试运行示例场景
+Run test	运行测试
+Sample message text or JSON	示例消息文本或 JSON
+Sample JSON payload	示例 JSON 负载
+Would wait	会等待
+Model called	已调用模型
+No model	没有模型
+Run failed	运行失败
+Fix in chat	在聊天中修复
+Legacy filters	旧版过滤器
+Legacy filter	旧版过滤器
+Use Edit in chat to review the rule on each trigger	使用“在聊天中编辑”在每个触发器上审查规则
+Move rules into conditions or instructions, then run Test before saving	将规则移入条件或指令，然后在保存前运行测试
+Move rules into trigger conditions and run Test before saving	将规则移入触发器条件，然后在保存前运行测试
+AI triage checks the instructions before starting a run	AI 分诊会在开始运行前检查指令
+For these triggers, instructions only apply after the run starts	对于这些触发器，指令仅在运行开始后适用
+Only triggers with AI triage check instructions before the run starts	只有带 AI 分诊的触发器会在运行开始前检查指令
+No skills available	没有可用的技能
+Webhook URL	Webhook URL
+Pin, folders and tags	固定、文件夹和标签
+Slack posting	Slack 发布
+Quiet posts	静默发布
+Automation status	自动化状态
+Add at least one trigger	至少添加一个触发器
+Two schedules fire at the same times	两个计划在同一时间触发
+Choose a repository	选择仓库
+Add a conclusion filter	添加结论过滤器
+Add a branch filter	添加分支过滤器
+Connect a Slack workspace	连接 Slack 工作区
+Choose a channel for the thread	为线程选择频道
+Remove the unavailable trigger	移除不可用的触发器
+Could not delete	无法删除
+Could not rotate webhook URL	无法轮换 Webhook URL
+Saving…	正在保存…
+Automation unavailable	自动化不可用
+Webhook URL rotated	Webhook URL 已轮换
+Automation deleted	自动化已删除
+Could not restore	无法恢复
+Back to automations	返回自动化
+Automation created	自动化已创建
+Could not create	无法创建
+Automation actions	自动化操作
+Close test	关闭测试
+Edit in chat	在聊天中编辑
+Automation duplicated	自动化已复制
+Could not duplicate	无法复制
+Automation settings	自动化设置
+Automation description	自动化描述
+This automation was deleted	此自动化已被删除
+This automation changed elsewhere	此自动化已在其他地方更改
+Not saved	未保存
+Copy any text you need before you leave	离开前复制你需要的任何文本
+Could not load the latest version	无法加载最新版本
+Loading the latest version discards your unsaved changes	加载最新版本会丢弃你未保存的更改
+Keep draft	保留草稿
+Automation cannot be enabled until every trigger is shipped	在每个触发器都发布之前，自动化无法启用
+Runs only while active	仅在活跃时运行
+Disable automation	禁用自动化
+Enable automation	启用自动化
+Post as run-as needs a human run-as, a service user posts as Capy	以运行身份发布需要人类运行身份，服务用户以 Capy 身份发布
+Post as run-as uses the run-as account's name and photo, Quiet leaves the Sent by footer and status card off	以运行身份发布使用运行身份账户的名称和照片，静默会关闭“发送者”页脚和状态卡片
+Post as run-as person	以运行身份人员发布
+Post as run-as	以运行身份发布
+Quiet Slack posts	静默 Slack 发布
+Last run	上次运行
+e.g. Triage the new Sentry issue, find the root cause, and open a pull request with a fix	例如：分诊新的 Sentry 问题，找到根本原因，并打开包含修复的拉取请求
+Automations can have up to 20 triggers	自动化最多可以有 20 个触发器
+Posts as run-as, quiet	以运行身份静默发布
+Posts as run-as	以运行身份发布
+Extra events are skipped and start no thread	额外事件会被跳过且不启动线程
+Extra events are skipped and listed in Incoming events under History	额外事件会被跳过并列在“历史”下的“传入事件”中
+Extra events are skipped, grouped webhook events are listed in Incoming events under History	额外事件会被跳过，分组的 Webhook 事件列在“历史”下的“传入事件”中
+Max runs per day	每天最大运行次数
+Needs a human run-as, a service user has no Pinned folder	需要人类运行身份，服务用户没有“已固定”文件夹
+Pin each run's thread in the owner's Pinned folder	将每次运行的线程固定在所有者的“已固定”文件夹中
+Needs a human run-as, a service user cannot assign tags	需要人类运行身份，服务用户无法分配标签
+Tag each run's thread	为每次运行的线程添加标签
+Event-triggered automations expose this dock's network to external events	事件触发的自动化会将此 Dock 的网络暴露给外部事件
+Run each automation thread on a specific dock or pool, or follow the project default	在特定 Dock 或池上运行每个自动化线程，或遵循项目默认值
+(pool)	（池）
+Pattern:	模式：
+Only run when:	仅在以下情况运行：
+Grouped for	分组时长
+Reaction:	表情回应：
+AI triage off	AI 分诊关闭
+AI triage on	AI 分诊开启
+Grouped up to	最多分组
+Add trigger	添加触发器
+On a schedule	按计划
+Webhook request	Webhook 请求
+Manual run	手动运行
+Connect Linear in integration settings	在集成设置中连接 Linear
+Map a Linear team to this Capy project	将 Linear 团队映射到此 Capy 项目
+Remove trigger	移除触发器
+Not a valid regular expression	不是有效的正则表达式
+Match reaction	匹配表情回应
+Use an emoji name like firecracker or :firecracker:, or paste the emoji	使用 emoji 名称，例如 firecracker 或 :firecracker:，或粘贴 emoji
+Add @	添加 @
+Search timezones	搜索时区
+Cron expression	Cron 表达式
+Create the automation to get the webhook URL	创建自动化以获取 Webhook URL
+The webhook URL appears after the trigger is saved	Webhook URL 会在触发器保存后出现
