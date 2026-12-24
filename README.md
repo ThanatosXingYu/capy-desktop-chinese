@@ -4,7 +4,7 @@
 
 - 适配版本：Capy Desktop **0.13.3**（Electron 45.3.3 / Chromium 156）
 - 补丁版本：v1.0.1
-- 词条规模：渲染进程 12317 条词条 + 247 条动态规则；主进程 203 条词条 + 40 条规则
+- 词条规模：渲染进程 12321 条词条 + 247 条动态规则；主进程 203 条词条 + 40 条规则
 - 安装方式：解压后双击 `install.bat`（PowerShell 实现，**无需 Node、无需下载 exe**）
 - 还原方式：双击 `restore.bat`
 
@@ -17,7 +17,7 @@
    - 脚本会自动查找默认安装目录 `%LOCALAPPDATA%\Programs\Capy`，也会尝试注册表和其他常见路径；
    - 找不到时会提示输入目录（可直接把 `Capy.exe` 拖进窗口）；
    - 如果 Capy 仍在运行，会提示“是否关闭 Capy 并继续安装？(Y/n)”，**默认直接回车或输入 `Y` 即关闭 Capy 并继续**；
-   - 汉化完成后脚本会自动重新启动 Capy，安装窗口会等到 Capy 主窗口启动成功后才关闭；启动失败时窗口会保留并显示错误。
+   - 汉化完成后脚本会自动重新启动 Capy，启动成功后提示按任意键关闭安装窗口；启动失败时窗口会保留并显示错误。
 
 安装器做的事情：
 
@@ -28,7 +28,7 @@
 5. 解析原始 `app.asar`，在 `out/main/main.js` 顶部前置主进程引导并重打包；
 6. 复制 `payload/zh-CN.pak` 到 `locales/zh-CN.pak`；
 7. 校验注入结果并记录 `installed.json`；
-8. 自动启动 Capy，并等待主窗口就绪后关闭安装窗口。
+8. 自动启动 Capy，等待主窗口就绪后提示按任意键关闭安装窗口。
 
 ### 还原
 
@@ -113,7 +113,7 @@ capy-desktop-chinese/
    ├─ lib/patch.mjs       # 补丁核心逻辑
    └─ dictionary/         # 词典与规则
       ├─ source.tsv        # 核心词条（英文<TAB>中文）
-      ├─ batch-02..30.tsv  # 分批词条
+      ├─ batch-02..31.tsv  # 分批词条
       ├─ rules.json        # 渲染进程动态规则
       ├─ main.json         # 主进程词条
       └─ main-rules.json   # 主进程动态规则

@@ -395,24 +395,30 @@ if ($stillRunning) {
 } elseif (Test-Path -LiteralPath $exePath -PathType Leaf) {
   Write-Step "正在启动 Capy…"
   try {
-    $proc = Start-Process -FilePath $exePath -WorkingDirectory $dir -PassThru
+    $startArgs = '/c start "" "' + $exePath + '"'
+    Start-Process -FilePath "cmd.exe" -ArgumentList $startArgs -WorkingDirectory $dir -WindowStyle Hidden | Out-Null
   } catch {
     Write-Warn2 "无法启动 Capy：$($_.Exception.Message)"
     Write-Host "请手动启动 Capy。" -ForegroundColor Yellow
     exit 1
   }
   $started = $false
+  $seen = $false
+  $goneSince = $null
   $t0 = Get-Date
   while (((Get-Date) - $t0) -lt [TimeSpan]::FromSeconds(120)) {
     $procs = @(Get-Process -Name Capy -ErrorAction SilentlyContinue)
     if ($procs.Count -gt 0) {
+      $seen = $true
+      $goneSince = $null
       $withWindow = @($procs | Where-Object { $_.MainWindowHandle -ne 0 })
       if ($withWindow.Count -gt 0) { $started = $true; break }
-    } elseif ($proc) {
-      try {
-        $proc.Refresh()
-        if ($proc.HasExited) { break }
-      } catch {}
+    } elseif ($seen) {
+      if (-not $goneSince) {
+        $goneSince = Get-Date
+      } elseif (((Get-Date) - $goneSince) -gt [TimeSpan]::FromSeconds(5)) {
+        break
+      }
     }
     Start-Sleep -Milliseconds 500
   }
@@ -428,4 +434,9 @@ if ($stillRunning) {
 Write-Host ""
 Write-Host "界面将显示为简体中文。" -ForegroundColor Green
 Write-Host "还原原版：双击 restore.bat" -ForegroundColor DarkGray
+if (-not $Yes -and -not [Console]::IsInputRedirected) {
+  Write-Host ""
+  Write-Host "按任意键关闭此窗口…" -ForegroundColor DarkGray
+  try { [void][System.Console]::ReadKey($true) } catch {}
+}
 exit 0

@@ -1,0 +1,5 @@
+# English	Chinese (Simplified)
+Diagram is nested too deeply.	图表嵌套过深。
+No diagram type detected for the given text.	未检测到给定文本的图表类型。
+buffer type is not supported.	不支持的缓冲区类型。
+Exact active version returned by the Setup read. Null means the read reported no saved Setup.	Setup 读取返回的确切活动版本。Null 表示读取报告没有已保存的 Setup。
