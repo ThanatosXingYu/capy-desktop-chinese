@@ -306,10 +306,10 @@ Scheduled automations	定时自动化
 Event automations	事件自动化
 External webhooks and issues can trigger runs inside your network	外部 Webhook 和问题可以在你的网络内触发运行
 API threads	API 线程
-Pull request reviews	拉取请求评审
-Fork pull request reviews	分叉拉取请求评审
+Pull request reviews	拉取请求审查
+Fork pull request reviews	分叉拉取请求审查
 Fork pull requests run untrusted code inside your network	分叉拉取请求会在你的网络内运行不受信任的代码
-Setup test runs	设置测试运行
+Setup test runs	初始化测试运行
 Project default	项目默认
 Max sandboxes must be a whole number between 1 and 10,000	最大沙盒数必须是 1 到 10,000 之间的整数
 Unavailable in privileged Docker mode	在特权 Docker 模式下不可用
@@ -354,11 +354,11 @@ Docks are in an early pilot, ask Capy to turn them on	Dock 处于早期试点阶
 Default placement	默认放置
 Where new threads start when no project or thread overrides placement	当没有项目或线程覆盖放置时，新线程的启动位置
 Default for this organization	此组织的默认值
-Sets allowed routes on the chosen dock or pool to all routes except fork reviews	将所选 Dock 或池的允许路由设置为除分叉评审外的所有路由
+Sets allowed routes on the chosen dock or pool to all routes except fork reviews	将所选 Dock 或池的允许路由设置为除分叉审查外的所有路由
 Runs on Capy's cloud and bills cloud machine time when no dock can place the thread	当没有 Dock 可以放置线程时，在 Capy 的云上运行并计费云机器时间
 Refuses new threads until a dock is available	在有可用 Dock 之前拒绝新线程
-New threads, crews, automations, reviews, snapshot builds, and moves refuse Capy's cloud	新线程、团队、自动化、评审、快照构建和移动都拒绝 Capy 的云
-Refuse Capy's cloud for new threads, crews, automations, reviews, snapshot builds, and moves	为新线程、团队、自动化、评审、快照构建和移动拒绝 Capy 的云
+New threads, crews, automations, reviews, snapshot builds, and moves refuse Capy's cloud	新线程、团队、自动化、审查、快照构建和移动都拒绝 Capy 的云
+Refuse Capy's cloud for new threads, crews, automations, reviews, snapshot builds, and moves	为新线程、团队、自动化、审查、快照构建和移动拒绝 Capy 的云
 Pick an organization dock or pool default first	先选择一个组织 Dock 或池默认值
 Hosts your organization runs, where threads get their own containers	你的组织运行的主机，线程在其中获得自己的容器
 Loading docks	正在加载 Dock
@@ -369,18 +369,18 @@ Add a dock and connect it from a Docker host, then members pick it in the Machin
 An organization admin adds docks, and ready ones appear in the Machine menu	组织管理员添加 Dock，就绪的 Dock 会出现在“机器”菜单中
 Edit pool	编辑池
 Keep all work on your infrastructure?	将所有工作保留在你的基础设施上？
-New threads, crews, automations, reviews, snapshot builds, and moves will refuse Capy's cloud	新线程、团队、自动化、评审、快照构建和移动将拒绝 Capy 的云
+New threads, crews, automations, reviews, snapshot builds, and moves will refuse Capy's cloud	新线程、团队、自动化、审查、快照构建和移动将拒绝 Capy 的云
 Removes the pool and keeps its member docks intact	移除池并保留其成员 Dock
 Could not update the organization default	无法更新组织默认值
 Add instruction	添加指令
 Could not refresh instructions	无法刷新指令
-This permanently removes the instruction from future reviews	这会从未来的评审中永久移除该指令
+This permanently removes the instruction from future reviews	这会从未来的审查中永久移除该指令
 Could not delete the instruction	无法删除指令
 Could not update the instruction	无法更新指令
 Could not save the instruction	无法保存指令
 Edit instruction	编辑指令
 Pull request comment	拉取请求评论
-Instructions for reviews paid by your organization	由你的组织付费的评审指令
+Instructions for reviews paid by your organization	由你的组织付费的审查指令
 Instruction type	指令类型
 Source repository	源仓库
 Choose repository	选择仓库
@@ -392,7 +392,7 @@ How should Review use this file?	Review 应如何使用此文件？
 Describe what Review should check, including examples or exceptions	描述 Review 应检查的内容，包括示例或例外
 Add repository	添加仓库
 Add a repository, or All repositories, for this instruction to apply	添加仓库或“所有仓库”以应用此指令
-Only manual reviews paid by this organization	仅由本组织付费的手动评审
+Only manual reviews paid by this organization	仅由本组织付费的手动审查
 Manual only	仅手动
 Paths are gitignore patterns, comma-separated; empty means every file	路径是 gitignore 模式，以逗号分隔；留空表示每个文件
 Active instruction	启用指令
@@ -407,15 +407,15 @@ Only High findings block approval	仅高严重性问题会阻止批准
 Loading auto-approve rules	正在加载自动批准规则
 Could not save auto-approve settings	无法保存自动批准设置
 Per-repository auto-approve rules	按仓库的自动批准规则
-Another organization holds this repository’s review billing	另一个组织持有此仓库的评审账单
+Another organization holds this repository’s review billing	另一个组织持有此仓库的审查账单
 Only organization admins can change these rules	只有组织管理员可以更改这些规则
 Keep editing	继续编辑
 Could not load auto-approve settings	无法加载自动批准设置
 Approve clean pull requests	批准无问题的拉取请求
-Submits a GitHub approval when a review finishes with no blocking findings	当评审完成且没有阻止性问题时提交 GitHub 批准
+Submits a GitHub approval when a review finishes with no blocking findings	当审查完成且没有阻止性问题时提交 GitHub 批准
 Lowest finding severity that requires human approval	需要人工批准的最低问题严重性
 Matching files in	匹配的文件位于
-are reviewed normally, never auto-approved	会正常评审，永远不会自动批准
+are reviewed normally, never auto-approved	会正常审查，永远不会自动批准
 Case-sensitive gitignore patterns, nested paths anchor to root	区分大小写的 gitignore 模式，嵌套路径锚定到根目录
 No excluded paths for	没有排除路径：
 CODEOWNERS, GitHub workflows, infra files, and lockfiles always need human approval	CODEOWNERS、GitHub 工作流、基础设施文件和锁文件始终需要人工批准
@@ -425,8 +425,8 @@ Your draft has not been saved	你的草稿尚未保存
 Discard draft and reload	丢弃草稿并重新加载
 Previous repository	上一个仓库
 Next repository	下一个仓库
-Pull requests that match a rule are not reviewed	匹配规则的拉取请求不会被评审
-Files matching these patterns are not reviewed; a pull request that only touches them is skipped	匹配这些模式的文件不会被评审；仅涉及这些文件的拉取请求会被跳过
+Pull requests that match a rule are not reviewed	匹配规则的拉取请求不会被审查
+Files matching these patterns are not reviewed; a pull request that only touches them is skipped	匹配这些模式的文件不会被审查；仅涉及这些文件的拉取请求会被跳过
 Could not load rules	无法加载规则
 Could not add the rule	无法添加规则
 Could not save the rule	无法保存规则
@@ -460,61 +460,61 @@ Could not load admins	无法加载管理员
 Open Members to try again	打开“成员”以重试
 No admins available	没有可用的管理员
 View all members	查看所有成员
-Choose the review tier for each pull request; higher tiers cost more per round	为每个拉取请求选择评审层级；更高层级每轮费用更高
-Could not update the review tier	无法更新评审层级
+Choose the review tier for each pull request; higher tiers cost more per round	为每个拉取请求选择审查层级；更高层级每轮费用更高
+Could not update the review tier	无法更新审查层级
 A personal switch; the organization's filters still apply	个人开关；组织的过滤器仍然适用
-Could not update reviews on your pull requests	无法更新你的拉取请求的评审
-Turning off auto review	正在关闭自动评审
+Could not update reviews on your pull requests	无法更新你的拉取请求的审查
+Turning off auto review	正在关闭自动审查
 Turning on status checks	正在开启状态检查
 Turning off status checks	正在关闭状态检查
-Turning on fork PR reviews	正在开启分叉 PR 评审
-Turning off fork PR reviews	正在关闭分叉 PR 评审
-Undoing auto review changes	正在撤销自动评审更改
+Turning on fork PR reviews	正在开启分叉 PR 审查
+Turning off fork PR reviews	正在关闭分叉 PR 审查
+Undoing auto review changes	正在撤销自动审查更改
 Undoing status check changes	正在撤销状态检查更改
 Undoing fork PR changes	正在撤销分叉 PR 更改
-Could not update automatic reviews	无法更新自动评审
-Could not update fork pull request reviews	无法更新分叉拉取请求评审
+Could not update automatic reviews	无法更新自动审查
+Could not update fork pull request reviews	无法更新分叉拉取请求审查
 Could not update the status check	无法更新状态检查
 No changes needed	无需更改
 Nothing to undo	没有可撤销的内容
-Your organization pays for the automatic reviews it enables	你的组织为其启用的自动评审付费
+Your organization pays for the automatic reviews it enables	你的组织为其启用的自动审查付费
 Could not load repository settings	无法加载仓库设置
-Where Capy reviews pull requests	Capy 评审拉取请求的位置
+Where Capy reviews pull requests	Capy 审查拉取请求的位置
 Enabled repositories	已启用的仓库
-No repositories are reviewed yet	还没有评审任何仓库
+No repositories are reviewed yet	还没有审查任何仓库
 Select all matching writable repositories	选择所有匹配的可写仓库
-Turn on auto review for all selected repositories first	先为所有所选仓库开启自动评审
+Turn on auto review for all selected repositories first	先为所有所选仓库开启自动审查
 Actions for	操作：
-Auto review for	自动评审：
+Auto review for	自动审查：
 Status check for	状态检查：
 Fork PRs for	分叉 PR：
-How thorough Capy is, what it skips, and what it follows	Capy 的评审彻底程度、跳过内容和遵循内容
-No project repositories are eligible for automatic reviews	没有项目仓库符合自动评审条件
+How thorough Capy is, what it skips, and what it follows	Capy 的审查彻底程度、跳过内容和遵循内容
+No project repositories are eligible for automatic reviews	没有项目仓库符合自动审查条件
 Remaining repositories are billed by another organization	其余仓库由另一个组织计费
 All project repositories are already enabled	所有项目仓库都已启用
-Add a repository to automatic reviews	将仓库添加到自动评审
+Add a repository to automatic reviews	将仓库添加到自动审查
 Could not load repositories	无法加载仓库
-Loading review tiers	正在加载评审层级
-Review model is managed by Capy	评审模型由 Capy 管理
-Review tier mode	评审层级模式
-First review tier	首次评审层级
-Pushes after the first review; a smaller diff usually needs less	首次评审后的推送；较小的差异通常需要更少
-Follow-up review tier	后续评审层级
-Choose the first-review and follow-up levels yourself	自行选择首次评审和后续评审级别
-Pick the first-review and follow-up levels	选择首次评审和后续评审级别
+Loading review tiers	正在加载审查层级
+Review model is managed by Capy	审查模型由 Capy 管理
+Review tier mode	审查层级模式
+First review tier	首次审查层级
+Pushes after the first review; a smaller diff usually needs less	首次审查后的推送；较小的差异通常需要更少
+Follow-up review tier	后续审查层级
+Choose the first-review and follow-up levels yourself	自行选择首次审查和后续审查级别
+Pick the first-review and follow-up levels	选择首次审查和后续审查级别
 Platform default	平台默认
 Configured model	已配置模型
-Same as first review	与首次评审相同
+Same as first review	与首次审查相同
 About the GitHub status check	关于 GitHub 状态检查
 GitHub status	GitHub 状态
-Posts capy/review on GitHub for reviews your organization pays for	为你的组织付费的评审在 GitHub 上发布 capy/review
-A green “Review complete” check means the review finished, even if findings are open	绿色的“Review complete”检查表示评审已完成，即使仍有未解决的问题
-Does not start a review or approve the pull request	不会启动评审或批准拉取请求
+Posts capy/review on GitHub for reviews your organization pays for	为你的组织付费的审查在 GitHub 上发布 capy/review
+A green “Review complete” check means the review finished, even if findings are open	绿色的“Review complete”检查表示审查已完成，即使仍有未解决的问题
+Does not start a review or approve the pull request	不会启动审查或批准拉取请求
 Another organization	另一个组织
-Another organization holds this repository's review billing	另一个组织持有此仓库的评审账单
-Turn on automatic reviews first	先开启自动评审
-Review pull requests from forks automatically	自动评审来自分叉的拉取请求
-Connect your GitHub account to control reviews on your own pull requests	连接你的 GitHub 账户以控制你自己拉取请求的评审
+Another organization holds this repository's review billing	另一个组织持有此仓库的审查账单
+Turn on automatic reviews first	先开启自动审查
+Review pull requests from forks automatically	自动审查来自分叉的拉取请求
+Connect your GitHub account to control reviews on your own pull requests	连接你的 GitHub 账户以控制你自己拉取请求的审查
 Loading guides	正在加载指南
 Writes a guide when someone opens the pull request in Capy	当有人在 Capy 中打开拉取请求时编写指南
 Could not update guides	无法更新指南

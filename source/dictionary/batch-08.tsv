@@ -65,7 +65,7 @@ Capy project	Capy 项目
 Capy reads the sign-in URL, entity ID and certificate from it	Capy 会从中读取登录 URL、实体 ID 和证书
 Capy remembers what you teach it across threads: your preferences and lessons about your projects.	Capy 会跨线程记住你教给它的内容：你的偏好以及关于项目的经验。
 Capy stores the selected sessions in these projects and a model provider summarizes them	Capy 会将选中的会话存储在这些项目中，并由模型提供商进行摘要
-Capy writes your setup scripts so new threads start ready to run	Capy 会编写设置脚本，让新线程启动后即可运行
+Capy writes your setup scripts so new threads start ready to run	Capy 会编写初始化脚本，让新线程启动后即可运行
 Capy's review checks the endpoints and services a pull request touches against live telemetry and notes whether production degrades when it merges.	Capy 的审查会将拉取请求涉及的端点和服务与实时遥测进行比对，并记录合并后生产环境是否出现退化。
 CapySandbox machines	CapySandbox 机器
 CapySandbox prod cluster	CapySandbox 生产集群
@@ -366,7 +366,7 @@ Second e2b cluster (SLC)	第二个 e2b 集群（SLC）
 Security	安全
 Select only models served by Capy credits	仅选择由 Capy 额度提供的模型
 Send code	发送验证码
-Send it to start setup	发送以开始设置
+Send it to start setup	发送以开始初始化
 Send test notification	发送测试通知
 Sends a reasoning effort with each request	每次请求都会发送推理强度
 Sends images to the model instead of a text description	向模型发送图像而不是文本描述
@@ -394,7 +394,7 @@ Signed out, it reconnects when you sign back in	已退出登录，重新登录�
 Skip this step	跳过此步骤
 Slack	Slack
 Snapshot encryption	快照加密
-Spend and tokens	支出和令牌
+Spend and tokens	支出和 Token
 Spent	已花费
 Spread usage across my subscriptions	在我的订阅之间分摊用量
 Staff models	员工模型
@@ -430,9 +430,9 @@ Thread pane	线程面板
 Threads and members	线程和成员
 Threads move between subscriptions that serve the same model, keeping each thread on one while its cache is warm	线程会在提供同一模型的订阅之间移动，同时在线程缓存预热期间保持在同一订阅上
 Together AI	Together AI
-Token counts show for new usage	新用量会显示令牌计数
-Token fee, charged until Sep 10, 2026	令牌费用，收取至 2026 年 9 月 10 日
-Token type	令牌类型
+Token counts show for new usage	新用量会显示 Token 计数
+Token fee, charged until Sep 10, 2026	Token 费用，收取至 2026 年 9 月 10 日
+Token type	Token 类型
 Trust a passkey first	先信任一个通行密钥
 Trusted-passkey deadline	受信任通行密钥截止时间
 Try features before they ship	在功能正式发布前试用
@@ -499,7 +499,7 @@ model ID	模型 ID
 organization ID	组织 ID
 password, lock, protection	password, lock, protection
 served as	服务为
-setup key	设置密钥
+setup key	初始化密钥
 user ID	用户 ID
 user-settings, people, person, member, cog	user-settings, people, person, member, cog
 you@company.com	you@company.com

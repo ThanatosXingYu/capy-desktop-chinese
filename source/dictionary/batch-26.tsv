@@ -139,7 +139,7 @@ Walkthrough after the fix	修复后的导览
 Message delivered with 1 file.	消息已送达，含 1 个文件。
 Rebasing onto the release branch	正在变基到发布分支
 Keep it a draft	保持为草稿
-Mark it ready for review	标记为可供评审
+Mark it ready for review	标记为可供审查
 Which suites should run there?	应在那里运行哪些测试套件？
 Only the event-store tests	仅事件存储测试
 The full package suite	完整包测试套件
@@ -204,7 +204,7 @@ Report delivered	报告已送达
 Nothing needs you today.	今天没有需要你处理的事项。
 And the rest of the crew	以及团队其余成员
 Inspecting the recording	正在检查录音
-Reviewing recent changes	正在评审最近更改
+Reviewing recent changes	正在审查最近更改
 Running the auth tests	正在运行认证测试
 Checking types	正在检查类型
 Waiting for the crew	正在等待团队
@@ -272,7 +272,7 @@ Listing crew PRs	正在列出团队 PR
 is the tooltip fix merged?	提示框修复合并了吗？
 and a list that runs past 9?	以及超过 9 项的列表？
 Signing in to GitHub and npm	正在登录 GitHub 和 npm
-Checks green, review clean	检查通过，评审干净
+Checks green, review clean	检查通过，审查干净
 is the ring fix ready?	环形修复准备好了吗？
 Dispatching the desktop build	正在分派桌面构建
 Reading the thread now	正在读取线程
@@ -303,14 +303,14 @@ Message delivered to the user.	消息已送达用户。
 ok how do we fix this	好，我们怎么修复这个
 Updating incident and coverage	正在更新事件和覆盖范围
 Verifying the fix	正在验证修复
-Shipping and reviewing the PR	正在发布并评审 PR
+Shipping and reviewing the PR	正在发布并审查 PR
 Verifying the generic fix	正在验证通用修复
 No matches found	未找到匹配项
 Running full repository checks	正在运行完整仓库检查
 Mapping VM capability behaviors	正在映射 VM 能力行为
 Extending compatibility coverage	正在扩展兼容性覆盖
 Verifying expanded policy	正在验证扩展策略
-Updating and reviewing the PR	正在更新并评审 PR
+Updating and reviewing the PR	正在更新并审查 PR
 Awaiting VM snapshot approval	正在等待 VM 快照批准
 Tracing merged incident history	正在追踪已合并的事件历史
 Sent messages to 1 of 1 tasks	已向 1/1 个任务发送消息
@@ -367,7 +367,7 @@ Pick the Redis window size	选择 Redis 窗口大小
 Smooths bursts, 6 times the keys	平滑突发，键数量 6 倍
 Flag config	标志配置
 Edited in the flags dashboard	在标志仪表板中编辑
-Reviewed like any other change	像其他更改一样评审
+Reviewed like any other change	像其他更改一样审查
 Pick who gets the Acme heads-up	选择谁收到 Acme 提醒
 I email their on-call directly	我直接给他们的值班人员发邮件
 Rate limits page	速率限制页面
@@ -463,7 +463,7 @@ Cache the machine boot image	缓存机器启动镜像
 Codex is used up	Codex 已用尽
 Anthropic team key	Anthropic 团队密钥
 Git connection failed	Git 连接失败
-Importer split is up for review.	导入器拆分已提交评审。
+Importer split is up for review.	导入器拆分已提交审查。
 Exported the article as a PDF	已将文章导出为 PDF
 Cloud phones v2	云手机 v2
 Running the digest tests	正在运行摘要测试
@@ -485,7 +485,7 @@ Tabs keep their scroll	标签页保持滚动位置
 Slack reply threading	Slack 回复线程
 Replies stay in the Slack thread	回复留在 Slack 线程中
 Machine snapshot builds	机器快照构建
-Review findings triage	评审发现分诊
+Review findings triage	审查发现分诊
 Onboarding plan step	引导计划步骤
 Desktop tray menu	桌面托盘菜单
 The tray lists working threads	托盘列出进行中的线程
@@ -500,7 +500,7 @@ Nothing on the hot path changed.	热路径上没有任何变化。
 Fix flaky machine reconnect test	修复不稳定的机器重连测试
 Automations digest email copy	自动化摘要邮件文案
 Command palette skeleton	命令面板骨架
-PR review checklist automation	PR 评审检查清单自动化
+PR review checklist automation	PR 审查检查清单自动化
 Comp cycle planning	薪酬周期规划
 Q3 payroll review	Q3 薪资审查
 Severance terms, EU contractors	遣散条款，欧盟承包商

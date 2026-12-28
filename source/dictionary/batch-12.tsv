@@ -30,7 +30,7 @@ Review and add	审查并添加
 Rotate key	轮换密钥
 Rules and files Capy follows on every review	Capy 每次审查时遵循的规则和文件
 Run threads on infrastructure your organization controls	在组织控制的基础设施上运行线程
-Running Setup again	正在重新运行设置
+Running Setup again	正在重新运行初始化
 Runs	运行
 Runs at	运行于
 Runs on	运行于
@@ -41,7 +41,7 @@ Search servers	搜索服务器
 Search shared plugins	搜索共享插件
 Search variables	搜索变量
 Sending…	正在发送…
-Setup step database for picnic failed, Capy keeps working, commands that need database may fail until it passes	picnic 的设置步骤数据库失败，Capy 会继续工作，需要数据库的命令在通过前可能会失败
+Setup step database for picnic failed, Capy keeps working, commands that need database may fail until it passes	picnic 的初始化步骤数据库失败，Capy 会继续工作，需要数据库的命令在通过前可能会失败
 Share with people	与人们共享
 Side chat	侧边聊天
 Sign in to add	登录以添加
@@ -51,7 +51,7 @@ Status check	状态检查
 Stop watching	停止监视
 Sync	同步
 That project no longer exists	该项目已不存在
-The JWT auth role machines log in with, one per project so another project's setup never replaces it	机器登录使用的 JWT 认证角色，每个项目一个，以免其他项目的设置覆盖它
+The JWT auth role machines log in with, one per project so another project's setup never replaces it	机器登录使用的 JWT 认证角色，每个项目一个，以免其他项目的初始化覆盖它
 The dependency reader app is not configured for this organization	此组织未配置依赖读取应用
 This offer has already been used	此优惠已被使用
 This update needs a newer version of Capy	此更新需要更新版本的 Capy

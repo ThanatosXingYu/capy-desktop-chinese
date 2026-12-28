@@ -40,7 +40,7 @@ Open Capy	打开 Capy
 Move to cloud	移到云端
 Accept	接受
 Version	版本
-Tokens	令牌
+Tokens	Token
 Comment	评论
 Preview	预览
 Copy	复制
@@ -123,7 +123,7 @@ Unpin	取消固定
 Amount	金额
 Start a thread	开始线程
 Admin	管理员
-Setup guide	设置指南
+Setup guide	初始化指南
 Link account	关联账号
 Not reached	未达到
 Automate	自动化
@@ -195,7 +195,7 @@ Private to Capy	仅 Capy 可见
 Preview unavailable	预览不可用
 Signing you in to the preview	正在为你登录预览
 Checking your session	正在检查会话
-Run Setup again	重新运行设置
+Run Setup again	重新运行初始化
 Wake machine	唤醒机器
 This goal is no longer tracked	此目标不再跟踪
 Cancelling	正在取消
@@ -283,7 +283,7 @@ Seen	已读
 Pool	池
 Send feedback	发送反馈
 Baked	已烘焙
-Let Capy write the setup	让 Capy 编写设置
+Let Capy write the setup	让 Capy 编写初始化
 GitHub repository	GitHub 仓库
 Clear all	全部清除
 Enabled	已启用

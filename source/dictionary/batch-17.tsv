@@ -1,10 +1,10 @@
 # English	Chinese (Simplified)
-Capy Agent and reviews	Capy Agent 和评审
+Capy Agent and reviews	Capy Agent 和审查
 Capy Agent	Capy Agent
-Capy Agent and reviews share one pool	Capy Agent 和评审共用一个池
-Capy Agent and reviews draw from separate pools	Capy Agent 和评审从不同的池中扣除
+Capy Agent and reviews share one pool	Capy Agent 和审查共用一个池
+Capy Agent and reviews draw from separate pools	Capy Agent 和审查从不同的池中扣除
 Capy Agent is charged to paid credits	Capy Agent 从付费额度中扣除
-Reviews are charged to paid credits	评审从付费额度中扣除
+Reviews are charged to paid credits	审查从付费额度中扣除
 , resets	，重置
 Covered work keeps running on the organization balance after its allowance is spent	覆盖的工作在额度用完后会继续使用组织余额运行
 Requires a plan or balance before covered work can continue	需要套餐或余额才能继续覆盖的工作
@@ -122,7 +122,7 @@ Copy public key	复制公钥
 Commit identity, signatures, and branch names	提交身份、签名和分支名称
 Verified on GitHub	已在 GitHub 上验证
 Registration pending	注册待处理
-Manual setup required	需要手动设置
+Manual setup required	需要手动初始化
 Public signing key copied	公钥已复制
 Signing key	签名密钥
 The GPG key Capy signs your commits with	Capy 用于签名你提交的 GPG 密钥
@@ -135,17 +135,17 @@ Use lowercase letters, numbers, or interior hyphens	使用小写字母、数字�
 Prefix for new Capy branches	新 Capy 分支的前缀
 Personal overrides for threads you start; Org default inherits the organization setting	你启动的线程的个人覆盖；组织默认继承组织设置
 Organization default for all members; personal overrides win	所有成员的组织默认值；个人覆盖优先
-Drafts stay unpublished until you ask for a ready pull request	草稿保持未发布，直到你请求可评审的拉取请求
+Drafts stay unpublished until you ask for a ready pull request	草稿保持未发布，直到你请求可审查的拉取请求
 Adds an Open in Capy button to pull requests Capy opens	为 Capy 打开的拉取请求添加“在 Capy 中打开”按钮
-Reviews and comments from people	来自人员的评审和评论
-When checks fail or settle on a pull request Capy opened	当 Capy 打开的拉取请求检查失败或稳定时
+Reviews and comments from people	来自人员的审查和评论
+When checks fail or settle on a pull request Capy opened	当 Capy 打开的拉取请求检查失败或静置时
 When an open pull request becomes conflicted	当打开的拉取请求出现冲突时
-Review bots	评审机器人
-Reviews and comments from listed bots	来自所列机器人的评审和评论
+Review bots	审查机器人
+Reviews and comments from listed bots	来自所列机器人的审查和评论
 Your list	你的列表
 Bot list source	机器人列表来源
 Maximum 20 bots	最多 20 个机器人
-No review bots	没有评审机器人
+No review bots	没有审查机器人
 Only listed GitHub bots can leave feedback Capy acts on	只有列出的 GitHub 机器人可以留下 Capy 会处理的反馈
 Seen on your pull requests	在你的拉取请求中看到
 Conflict updates wake threads active within this many days	冲突更新会唤醒在此天数内活跃的线程
@@ -177,13 +177,13 @@ Changes not available for this version	此版本没有更改
 No file changes	没有文件更改
 Purge deleted name	清除已删除的名称
 Can't purge this name	无法清除此名称
-Removes the name from this drive's row history permanently	从此驱动器的行历史中永久移除此名称
-Versions saved before this drive moved to row storage keep the name until they expire	此驱动器迁移到行存储之前保存的版本会保留该名称直到过期
-Raises the drive's tombstone floor, so replicas behind it remount cold	提高驱动器的墓碑下限，因此落后的副本会冷重挂载
+Removes the name from this drive's row history permanently	从此 Drive 的行历史中永久移除此名称
+Versions saved before this drive moved to row storage keep the name until they expire	此 Drive 迁移到行存储之前保存的版本会保留该名称直到过期
+Raises the drive's tombstone floor, so replicas behind it remount cold	提高 Drive 的墓碑下限，因此落后的副本会冷重挂载
 No undo, a purge has no inverse by design	无法撤销，清除操作按设计不可逆
 Still held by	仍被持有者
 No deleted name at this path	此路径没有已删除的名称
-This drive's format can't purge names yet	此驱动器的格式尚不支持清除名称
+This drive's format can't purge names yet	此 Drive 的格式尚不支持清除名称
 Add instructions	添加指令
 Upload files	上传文件
 Upload folder	上传文件夹
@@ -214,12 +214,12 @@ Could not load this folder	无法加载此文件夹
 Could not open the file viewer	无法打开文件查看器
 Couldn't load	无法加载
 Search Capy Drive	搜索 Capy Drive
-No drives match	没有匹配的驱动器
-No drives	没有驱动器
+No drives match	没有匹配的 Drive
+No drives	没有 Drive
 Loading more	正在加载更多
-Couldn't load every drive	无法加载所有驱动器
+Couldn't load every drive	无法加载所有 Drive
 Folder contents	文件夹内容
-Filter drives	过滤驱动器
+Filter drives	过滤 Drive
 Archived only	仅已归档
 Display options	显示选项
 Loading server	正在加载服务器
@@ -297,13 +297,13 @@ Variables cleared	变量已清除
 Could not save the variables	无法保存变量
 Posts as Capy ·	以 Capy 身份发布 ·
 Only images can be attached to GitHub comments	GitHub 评论只能附加图片
-Line numbers are from the reviewed commit and may have moved. Fix with a minimal change and run the relevant checks. Adapt any suggested code to the current code.	行号来自被评审的提交，可能已移动。请以最小更改修复并运行相关检查。将任何建议代码适配到当前代码。
+Line numbers are from the reviewed commit and may have moved. Fix with a minimal change and run the relevant checks. Adapt any suggested code to the current code.	行号来自被审查的提交，可能已移动。请以最小更改修复并运行相关检查。将任何建议代码适配到当前代码。
 requested changes	请求更改
-review dismissed	评审已驳回
+review dismissed	审查已驳回
 Suggested fix	建议修复
-Review context details	评审上下文详情
+Review context details	审查上下文详情
 File context	文件上下文
-Review rule	评审规则
+Review rule	审查规则
 Source no longer covered	来源不再覆盖
 No additional description	没有额外描述
 Loading context	正在加载上下文
@@ -316,7 +316,7 @@ Production telemetry	生产遥测
 No summary was recorded for this read	此读取没有记录摘要
 Context is not available to you	你无法获取此上下文
 Still in project memory	仍在项目记忆中
-Renamed or retired since this review	自此次评审后已重命名或停用
+Renamed or retired since this review	自此次审查后已重命名或停用
 Open the entry in Drive to read it	在 Drive 中打开条目以阅读
 Prompt copied	提示词已复制
 Resolved on GitHub	已在 GitHub 上解决
@@ -325,11 +325,11 @@ Could not update the finding	无法更新发现的问题
 View outdated discussion on GitHub	在 GitHub 上查看过时的讨论
 · outdated	· 已过时
 · Not posted to GitHub	· 未发布到 GitHub
-Review re-requested	已重新请求评审
-Review dismissed	评审已驳回
+Review re-requested	已重新请求审查
+Review dismissed	审查已驳回
 change request	更改请求
 On this pull request	在此拉取请求上
-Team review requested	已请求团队评审
+Team review requested	已请求团队审查
 Mention someone on GitHub	在 GitHub 上提及某人
 Add to chat	添加到聊天
 Could not resolve the selected file	无法解析所选文件
@@ -394,7 +394,7 @@ Not on the machine either	机器上也没有
 Capy Drive hasn't captured it and the machine doesn't have it	Capy Drive 尚未捕获，机器上也没有
 File not found	未找到文件
 Checking its history	正在检查其历史
-Its removal has aged out of this drive's history	其移除记录已超出此驱动器的历史范围
+Its removal has aged out of this drive's history	其移除记录已超出此 Drive 的历史范围
 File renamed	文件已重命名
 View Linear issues you can access, read-only for your account	查看你可以访问的 Linear 问题，对你的账户只读
 Personal Linear read access	个人 Linear 读取访问
@@ -464,7 +464,7 @@ A build is running	构建正在运行
 Turn on Bake snapshots to build	开启“烘焙快照”以构建
 Build now	立即构建
 Bake snapshots	烘焙快照
-After Setup, so new machines restore instead of rebuilding	在设置之后，新机器会恢复而不是重新构建
+After Setup, so new machines restore instead of rebuilding	在初始化之后，新机器会恢复而不是重新构建
 Snapshots enabled	快照已启用
 Each smaller disk tier bakes its own snapshot on the next scheduled build	每个较小的磁盘层级会在下次计划构建时烘焙自己的快照
 Machine sizes	机器大小
@@ -479,7 +479,7 @@ Organization is unavailable	组织不可用
 Logo saved	标志已保存
 No servers yet	还没有服务器
 Not configured	未配置
-Setup file not applied	设置文件未应用
+Setup file not applied	初始化文件未应用
 Move to lazy	移至延迟
 Move to primary	移至主要
 In snapshot	在快照中
@@ -536,8 +536,8 @@ less than 1 min left	剩余不到 1 分钟
 Phone added to this thread ·	手机已添加到此线程 ·
 the Captain and its crew	Captain 及其团队
 Delete for everyone	为所有人删除
-Waiting for the answer of the drive's user on	正在等待驱动器用户在以下位置回答
-A newer version of these files from the drive, and the changes that come with it, cannot reach	来自驱动器的这些文件的新版本及其附带更改无法到达
+Waiting for the answer of the drive's user on	正在等待 Drive 用户在以下位置回答
+A newer version of these files from the drive, and the changes that come with it, cannot reach	来自 Drive 的这些文件的新版本及其附带更改无法到达
 until this is answered.	直到此问题得到回答。
 (top level)	（顶层）
 The deleted files changed, look at the list again before you answer	已删除的文件发生了变化，回答前请再次查看列表
@@ -547,7 +547,7 @@ Sync failed, retrying	同步失败，正在重试
 Checking for changes less often	正在降低检查更改的频率
 Getting newer files	正在获取较新的文件
 Many files deleted, needs an answer	许多文件被删除，需要回答
-Access to the drive lost	驱动器访问权限丢失
+Access to the drive lost	Drive 访问权限丢失
 Update Capy to sync a linked ~/.capy	更新 Capy 以同步链接的 ~/.capy
 A file is over the size limit	有文件超过大小限制
 Too many files	文件过多
@@ -555,11 +555,11 @@ A file could not be read	有文件无法读取
 Organization storage full	组织存储已满
 File list too large	文件列表过大
 Holds files Capy did not put there	包含 Capy 未放入的文件
-Another drive is in this folder	此文件夹中有另一个驱动器
+Another drive is in this folder	此文件夹中有另一个 Drive
 Folder not found	未找到文件夹
 Not synced yet	尚未同步
 In sync	已同步
-Behind the drive	落后于驱动器
+Behind the drive	落后于 Drive
 Not syncing	未同步
 Device workspace	设备工作区
 Could not restore the worktree	无法恢复工作树
@@ -581,8 +581,8 @@ Keeping the machine awake	正在保持机器唤醒
 The machine could not be kept awake	无法保持机器唤醒
 Keep awake cancelled	保持唤醒已取消
 Keep awake could not be cancelled	无法取消保持唤醒
-Setup is running again	设置正在重新运行
-Setup could not run again	设置无法重新运行
+Setup is running again	初始化正在重新运行
+Setup could not run again	初始化无法重新运行
 Loading service user	正在加载服务用户
 Service user unavailable	服务用户不可用
 Loading service-user details	正在加载服务用户详情

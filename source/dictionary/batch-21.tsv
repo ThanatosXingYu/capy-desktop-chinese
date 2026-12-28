@@ -24,7 +24,7 @@ Dropped a preview guest answer	丢弃了预览访客回答
 Dropped a preview guest event	丢弃了预览访客事件
 Resize developer tools	调整开发者工具大小
 PreviewGuests is not mounted above this view	PreviewGuests 未挂载在此视图上方
-Edit setup	编辑设置
+Edit setup	编辑初始化
 Workload Identity Federation, no keys stored	工作负载身份联合，不存储密钥
 IAM roles with web identity, no keys stored	使用 Web 身份的 IAM 角色，不存储密钥
 HashiCorp Vault JWT auth, no keys stored	HashiCorp Vault JWT 身份验证，不存储密钥
@@ -54,8 +54,8 @@ Allow notifications for this site to turn on push	允许此站点的通知以开
 Pull request pushed	拉取请求已推送
 Workflow run	工作流运行
 Issue comment	问题评论
-Review comment	评审评论
-Review thread	评审线程
+Review comment	审查评论
+Review thread	审查线程
 Done pressed on the desktop	在桌面上按下了完成
 Capy stopped waiting on the desktop	Capy 停止在桌面上等待
 A member	成员
@@ -73,7 +73,7 @@ Lets Capy click and type in apps	允许 Capy 在应用中点击和输入
 Lets Capy show live windows and take screenshots	允许 Capy 显示实时窗口并截图
 Lets Capy show live windows and take screenshots, reopen Capy after allowing	允许 Capy 显示实时窗口并截图，允许后请重新打开 Capy
 Open on Mac	在 Mac 上打开
-Open computer use setup	打开电脑使用设置
+Open computer use setup	打开电脑使用初始化
 This link is incomplete	此链接不完整
 Open the link from the email again	请再次打开邮件中的链接
 Your account is locked	你的账户已锁定

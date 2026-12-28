@@ -12,7 +12,7 @@ Capy Lite	Capy Lite
 Capy Pro	Capy Pro
 Your plan runs no cloud machines	你的套餐不包含云机器
 Under a minute	不到一分钟
-review credits	评审额度
+review credits	审查额度
 Under 1 left	剩余不足 1
 No machine minutes left, paid from your balance	机器分钟已用完，将从余额扣费
 Under 1 h	不足 1 小时
@@ -48,9 +48,9 @@ No machine minutes on your own computer.	在你自己的电脑上没有机器分
 Another purchase is still processing, try again in a minute	另一笔购买仍在处理中，请一分钟后再试
 Purchase already submitted, finish any open payment page then check back	购买已提交，请完成任何打开的支付页面后再查看
 Purchase already submitted, check your balance and invoices before buying again	购买已提交，再次购买前请检查余额和发票
-Starts when you finish setup, no card needed	完成设置后开始，无需银行卡
+Starts when you finish setup, no card needed	完成初始化后开始，无需银行卡
 Hours left	剩余小时
-Reviews left	剩余评审
+Reviews left	剩余审查
 Paper Shaders: parent element must be an HTMLElement	Paper Shaders：父元素必须是 HTMLElement
 Paper Shaders: WebGL is not supported in this browser	Paper Shaders：此浏览器不支持 WebGL
 Tried to render before program or gl was initialized	在 program 或 gl 初始化之前尝试渲染
@@ -62,9 +62,9 @@ Invalid hex color	无效的十六进制颜色
 in the last 30 days	在过去 30 天内
 Covers the	覆盖
 Covers all	覆盖全部
-Covers the review you ran	覆盖你运行的评审
+Covers the review you ran	覆盖你运行的审查
 Covers about	约覆盖
-reviews at Medium effort	次中等强度评审
+reviews at Medium effort	次中等强度审查
 On top of everything above, $	在上述所有内容之上，$
 On top of everything above	在上述所有内容之上
 Down from $	原价 $
@@ -84,7 +84,7 @@ From your usage	根据你的用量
 Stay on	继续使用
 , nothing changes today	，今天不会有任何变化
 The new	新的
-review credits are yours from today	评审额度从今天起归你所有
+review credits are yours from today	审查额度从今天起归你所有
 You stay on	你继续使用
 until then, and nothing changes today	直到那时，今天不会有任何变化
 Your credits carried over	你的额度已结转
@@ -103,7 +103,7 @@ Refreshed design system	焕新的设计系统
 Find and pasted keys	查找与粘贴的密钥
 Use **Find** with **Match case** in chat, diffs, and terminals, and store a pasted API key as a variable with **Store for this thread**	在聊天、差异和终端中使用带**区分大小写**的**查找**，并用**为此线程存储**将粘贴的 API 密钥存为变量
 A faster web app	更快的 Web 应用
-The web app loads about a third less code at startup, streaming replies render about twice as fast, and Review settings load in under 100 ms	Web 应用启动时加载的代码减少约三分之一，流式回复渲染速度约提升一倍，评审设置加载时间低于 100 毫秒
+The web app loads about a third less code at startup, streaming replies render about twice as fast, and Review settings load in under 100 ms	Web 应用启动时加载的代码减少约三分之一，流式回复渲染速度约提升一倍，审查设置加载时间低于 100 毫秒
 Captains that work like a group chat, smoother scrolling and faster diffs, a faster agent and Drive, and Design Mode on desktop	像群聊一样工作的 Captain，更流畅的滚动和更快的差异，更快的代理和 Drive，以及桌面端的设计模式
 Captains v2	Captain v2
 Talk with your Captain and its crew in a group chat with reactions and replies, and answer every request in one **Needs you** card	在群聊中与你的 Captain 及其团队交流，支持表情回应和回复，并在一张**需要你**卡片中回答每个请求
@@ -139,7 +139,7 @@ Group threads your way	按你的方式分组线程
 Passkeys for two-step sign-in	两步登录的通行密钥
 A sidebar that opens on your Captains, a model picker with favorites, threads that move between your computers, and SAML single sign-on	打开即显示 Captain 的侧边栏，带收藏的模型选择器，可在你的电脑之间移动的线程，以及 SAML 单点登录
 A Captains-first sidebar	Captain 优先的侧边栏
-The sidebar opens on your Captains and what each one needs from you, and **Threads** is one click away with **Working** and **Settled**	侧边栏打开即显示你的 Captain 以及每个 Captain 需要你处理的事项，**线程**一键可达，含**进行中**和**已结束**
+The sidebar opens on your Captains and what each one needs from you, and **Threads** is one click away with **Working** and **Settled**	侧边栏打开即显示你的 Captain 以及每个 Captain 需要你处理的事项，**线程**一键可达，含**进行中**和**已静置**
 Favorite models	收藏模型
 Single sign-on and passkeys	单点登录与通行密钥
 Admins connect Okta, Microsoft Entra ID, or any SAML provider themselves, and you can require a passkey to sign in	管理员可自行连接 Okta、Microsoft Entra ID 或任何 SAML 提供商，你可以要求使用通行密钥登录
@@ -183,9 +183,9 @@ A new thread chat	新的线程聊天
 Replies split into sections you can reply to, and a message you send while Capy works steers it	回复分为可回复的多个部分，你在 Capy 工作时发送的消息会引导它
 Connect your Paper account, and Capy reads and edits your design files in any thread	连接你的 Paper 账户，Capy 可在任何线程中读取和编辑你的设计文件
 The canvas beside the thread	线程旁的画布
-Plugins from the Capy marketplace, a guide on every reviewed pull request, and your own models on a provider key	来自 Capy 市场的插件，每个已评审拉取请求上的指南，以及使用提供商密钥的自定义模型
+Plugins from the Capy marketplace, a guide on every reviewed pull request, and your own models on a provider key	来自 Capy 市场的插件，每个已审查拉取请求上的指南，以及使用提供商密钥的自定义模型
 Add a plugin from the **Marketplace**, and its MCP servers and skills are ready in every thread	从**市场**添加插件，其 MCP 服务器和技能在每个线程中都可用
-Guided review	引导式评审
+Guided review	引导式审查
 Custom models	自定义模型
 Threads without a project	无项目的线程
 Tasks are now subagents, the GPT-6 models get their full context on Codex, the desktop app starts faster, and Billing shows machine memory	任务现在称为子代理，GPT-6 模型在 Codex 上获得完整上下文，桌面应用启动更快，账单显示机器内存
@@ -203,10 +203,10 @@ Pull request status in the sidebar	侧边栏中的拉取请求状态
 Thread menu shortcuts	线程菜单快捷键
 Phone layout fixes	手机布局修复
 Tables scroll sideways with the first column pinned, and list rows open their detail page on a phone	表格横向滚动时固定第一列，列表行在手机上打开其详情页
-Ordered model connections, reviews from the pull view, and filters in the command menu	有序模型连接、从拉取视图评审，以及命令菜单中的过滤器
+Ordered model connections, reviews from the pull view, and filters in the command menu	有序模型连接、从拉取视图审查，以及命令菜单中的过滤器
 Model connections	模型连接
-Review pull requests in Capy	在 Capy 中评审拉取请求
-A **Review** button in the pull view comments, requests changes, or approves as you, and each file carries a **Reviewed** checkbox	拉取视图中的**评审**按钮以你的身份评论、请求更改或批准，每个文件都有**已评审**复选框
+Review pull requests in Capy	在 Capy 中审查拉取请求
+A **Review** button in the pull view comments, requests changes, or approves as you, and each file carries a **Reviewed** checkbox	拉取视图中的**审查**按钮以你的身份评论、请求更改或批准，每个文件都有**已审查**复选框
 Command menu filters	命令菜单过滤器
 Edit a sent message	编辑已发送的消息
 MCP server pages, background file transfers, and keep awake on Mac	MCP 服务器页面、后台文件传输，以及 Mac 上的保持唤醒
@@ -214,8 +214,8 @@ MCP server pages	MCP 服务器页面
 The **MCP** page adds a server by URL or command and shows its tools, health, and owner	**MCP** 页面可通过 URL 或命令添加服务器，并显示其工具、健康状态和所有者
 Background file transfers	后台文件传输
 Keep awake on Mac	Mac 上的保持唤醒
-Desktop notifications for threads that finish or need you, and review actions on local pull requests	线程完成或需要你时的桌面通知，以及本地拉取请求上的评审操作
-Local pull request review	本地拉取请求评审
+Desktop notifications for threads that finish or need you, and review actions on local pull requests	线程完成或需要你时的桌面通知，以及本地拉取请求上的审查操作
+Local pull request review	本地拉取请求审查
 A **Diff** tab and ready, draft, close, reopen, and merge actions on local pull requests	本地拉取请求上的**差异**标签页以及就绪、草稿、关闭、重新打开和合并操作
 Linux window fixes	Linux 窗口修复
 The Capy icon and name in the dock, and the window on Wayland	停靠栏中的 Capy 图标和名称，以及 Wayland 上的窗口
@@ -224,8 +224,8 @@ The desktop app for macOS, Windows, and Linux, with threads that run in folders 
 Threads in local folders	本地文件夹中的线程
 Signed builds for macOS and Windows, and an AppImage and .deb for Linux on x64 and arm64	macOS 和 Windows 的签名构建，以及适用于 x64 和 arm64 Linux 的 AppImage 和 .deb
 One cloud machine per thread	每个线程一台云机器
-CI and review follow-up	CI 和评审跟进
-A thread wakes on CI results, review comments, and merges on its pull requests	线程会在其拉取请求的 CI 结果、评审评论和合并时唤醒
+CI and review follow-up	CI 和审查跟进
+A thread wakes on CI results, review comments, and merges on its pull requests	线程会在其拉取请求的 CI 结果、审查评论和合并时唤醒
 Download the app	下载应用
 Runs on your machine	在你的机器上运行
 Seamless cloud handoff	无缝云端交接
@@ -243,13 +243,13 @@ About $	约 $
 Dismiss offer	关闭优惠
 , cancel anytime	，可随时取消
 Plans are unavailable right now, try again in a moment	套餐当前不可用，请稍后再试
-Reviews on every PR	每个 PR 上的评审
+Reviews on every PR	每个 PR 上的审查
 Agent machines	代理机器
 Monthly credits, buy more anytime	每月额度，可随时购买更多
 Buy credits anytime	随时购买额度
 This is your current plan	这是你当前的套餐
 , past this machine time is paid from your credits	，超出此部分的机器时间从你的额度扣费
-Review effort	评审强度
+Review effort	审查强度
 No charge preview	免费预览
 Plan change failed	套餐更改失败
 billed monthly	按月计费
@@ -310,7 +310,7 @@ reasoning effort	推理强度
 ultrafast mode	极速模式
 Machine configuration	机器配置
 Thread configuration	线程配置
-Setup and snapshots	设置与快照
+Setup and snapshots	初始化与快照
 As checked out on this	检出状态为此
 Search emoji	搜索表情
 Search or type a name	搜索或输入名称
@@ -406,8 +406,8 @@ Hide crew threads	隐藏团队线程
 Show crew threads	显示团队线程
 Remove from pinned	从固定中移除
 Remove from folder	从文件夹移除
-Could not settle	无法结束
-Could not un-settle	无法取消结束
+Could not settle	无法静置
+Could not un-settle	无法取消静置
 Title regenerated	标题已重新生成
 Title unchanged	标题未更改
 Title regeneration failed	标题重新生成失败
@@ -483,8 +483,8 @@ Cannot combine an upgrade with a streaming success response	不能将升级与�
 Multiple streaming success responses are not supported	不支持多个流式成功响应
 HEAD endpoints cannot declare streaming success responses	HEAD 端点不能声明流式成功响应
 encodeToWithHeaders cannot wrap an upgrade	encodeToWithHeaders 不能包装升级
-Capy repository Setup	Capy 仓库设置
-One repository's Setup, committed at .capy/setup.json on the branch the project works from. Capy reads it on every push to that branch and saves it as the repository's Setup entry.	单个仓库的设置，提交在项目工作分支的 .capy/setup.json。Capy 在每次推送到该分支时读取它，并将其保存为仓库的设置条目。
+Capy repository Setup	Capy 仓库初始化
+One repository's Setup, committed at .capy/setup.json on the branch the project works from. Capy reads it on every push to that branch and saves it as the repository's Setup entry.	单个仓库的初始化，提交在项目工作分支的 .capy/setup.json。Capy 在每次推送到该分支时读取它，并将其保存为仓库的初始化条目。
 A size name from the machine's provider; see machine_list.	来自机器提供商的大小名称；参见 machine_list。
 Shell script that prepares a fresh filesystem, such as installing dependencies and warming caches. Runs once on a fresh clone and in a snapshot build; the snapshot captures its result. Null to run nothing.	准备全新文件系统的 Shell 脚本，例如安装依赖和预热缓存。在全新克隆和快照构建时运行一次；快照会捕获其结果。为 null 则不运行。
 Shell script that brings a checkout current after its HEAD moved, such as reinstalling changed dependencies. Runs only when the checked-out commit differs from the one the snapshot captured. Null to run nothing.	在 HEAD 移动后使检出保持最新的 Shell 脚本，例如重新安装已更改的依赖。仅当检出的提交与快照捕获的提交不同时运行。为 null 则不运行。
@@ -502,7 +502,7 @@ Shell commands to run for this hook, in order.	此钩子按顺序运行的 Shell
 Agent types this hook applies to. Omit to apply it to every agent that runs the tool.	此钩子适用的代理类型。省略则应用于运行该工具的每个代理。
 Hooks that run before a tool executes, keyed by tool name such as `bash`, `edit`, or `write`.	工具执行前运行的钩子，以工具名称（如 `bash`、`edit` 或 `write`）为键。
 Hooks that run after a tool executes, keyed by tool name.	工具执行后运行的钩子，以工具名称为键。
-One ordered Setup edit. Repositories are keyed by owner/repo, commands by name within a repository, startup lists by repository, hooks by phase and tool, and scripts and timeouts by repository and phase.	一次有序的设置编辑。仓库以 owner/repo 为键，命令以仓库内的名称为键，启动列表以仓库为键，钩子以阶段和工具为键，脚本和超时以仓库和阶段为键。
+One ordered Setup edit. Repositories are keyed by owner/repo, commands by name within a repository, startup lists by repository, hooks by phase and tool, and scripts and timeouts by repository and phase.	一次有序的初始化编辑。仓库以 owner/repo 为键，命令以仓库内的名称为键，启动列表以仓库为键，钩子以阶段和工具为键，脚本和超时以仓库和阶段为键。
 URL of the JSON Schema this file follows; editors use it for completion.	此文件遵循的 JSON Schema 的 URL；编辑器用它进行补全。
 The file format version. Always 1.	文件格式版本。始终为 1。
 Entries that run on every boot after the phases, in order, each in its own terminal session. Empty for none.	每次启动后在阶段之后按顺序运行的条目，每个在其自己的终端会话中运行。为空表示没有。
@@ -513,7 +513,7 @@ Strict RFC6901 JSON pointer into the parsed body, up to 1024 characters. Empty s
 a JSON-serializable request body	可 JSON 序列化的请求体
 Set when the reaction answers no waiting message: is_final was not true, two or more messages wait, or a later one does.	当表情回应未回答任何等待消息时设置：is_final 不为 true、有两条或更多消息在等待，或之后有消息在等待。
 Transcript handoff refetch failed, keeping the live turn	对话记录交接重新获取失败，保留实时轮次
-Tool failed; see the settled program result	工具失败；请查看已结束的程序结果
+Tool failed; see the settled program result	工具失败；请查看已落定的程序结果
 Thread read failed, the turn stays open	线程读取失败，轮次保持打开
 Stale turn refetch failed, the transcript holds the failure	过期轮次重新获取失败，对话记录保留该失败
 ambiguous target	目标不明确
@@ -531,9 +531,9 @@ In 1 hour	1 小时后
 Tomorrow morning	明天早上
 Your subscription	你的订阅
 The provider did not give a reset time	提供商未提供重置时间
-Workspace setup	工作区设置
-Reviewing push	正在评审推送
-Review requested at	评审请求于
+Workspace setup	工作区初始化
+Reviewing push	正在审查推送
+Review requested at	审查请求于
 Always allowed	始终允许
 Couldn't run the script	无法运行脚本
 Script failed	脚本失败
@@ -569,7 +569,7 @@ pull request overview	拉取请求概览
 pr walkthrough	PR 导览
 branch conversation	分支对话
 upload attachment	上传附件
-review changes	评审更改
+review changes	审查更改
 search terminal	搜索终端
 search messages	搜索消息
 search changes	搜索更改
@@ -615,18 +615,18 @@ octocat approved your pull request scrapybara/capy#217.	octocat 批准了你的�
 The user saved packages/web/src/features/thread/update-row.tsx	用户保存了 packages/web/src/features/thread/update-row.tsx
 The user saved /home/user/.capy/work/joke.md	用户保存了 /home/user/.capy/work/joke.md
 The bot vercel[bot] commented on your pull request scrapybara/capy#217: Deployed	机器人 vercel[bot] 评论了你的拉取请求 scrapybara/capy#217：Deployed
-The bot dependabot[bot] reviewed your pull request scrapybara/capy#217.	机器人 dependabot[bot] 评审了你的拉取请求 scrapybara/capy#217。
+The bot dependabot[bot] reviewed your pull request scrapybara/capy#217.	机器人 dependabot[bot] 审查了你的拉取请求 scrapybara/capy#217。
 Bust copied 1 file from /home/user/.capy/work/freestyle/token.json into SCO-51398	Bust 将 1 个文件从 /home/user/.capy/work/freestyle/token.json 复制到 SCO-51398
 Bust copied 3 files from SCO-51397 into /home/user/.capy/work/freestyle	Bust 将 3 个文件从 SCO-51397 复制到 /home/user/.capy/work/freestyle
 Your pull request scrapybara/capy#217 was merged.	你的拉取请求 scrapybara/capy#217 已合并。
 Pull request scrapybara/capy#217 (Menu rows) on capy/menu now conflicts with its base branch develop.	capy/menu 上的拉取请求 scrapybara/capy#217（Menu rows）现在与其基础分支 develop 冲突。
-The review of scrapybara/capy#217 failed before finishing: no machine checkout was available.	scrapybara/capy#217 的评审在完成前失败：没有可用的机器检出。
+The review of scrapybara/capy#217 failed before finishing: no machine checkout was available.	scrapybara/capy#217 的审查在完成前失败：没有可用的机器检出。
 workflow_run in scrapybara/capy: Deploy staging on develop concluded failure.	scrapybara/capy 中的 workflow_run：develop 上的 Deploy staging 结论为 failure。
 Deploy staging	部署预发布环境
 Webhook request for your watch "deploy finished", operation op_1.	你的监视“deploy finished”的 Webhook 请求，操作 op_1。
 deploy finished	部署完成
 Merge order	合并顺序
-Typed rows (SCO-63067) moved it to in review on FAN-550 "Untyped wake rows".	Typed rows (SCO-63067) 将其在 FAN-550“Untyped wake rows”上移动到评审中。
+Typed rows (SCO-63067) moved it to in review on FAN-550 "Untyped wake rows".	Typed rows (SCO-63067) 将其在 FAN-550“Untyped wake rows”上移动到审查中。
 Untyped wake rows	无类型唤醒行
 Typed rows (SCO-63067)	Typed rows (SCO-63067)
 CI is incomplete on your pull request scrapybara/capy#217 at 9c1e7f2 after 45 minutes	你的拉取请求 scrapybara/capy#217 在 9c1e7f2 上的 CI 在 45 分钟后仍不完整

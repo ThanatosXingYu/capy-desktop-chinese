@@ -114,7 +114,7 @@ A presigned URL. PUT the file's bytes to it with exactly the declared `Content-T
 with ads isn't available in your region,	含广告版在你所在地区不可用，
 Purchase didn't go through, try again or contact support	购买未成功，请重试或联系支持
 Purchase didn't go through	购买未成功
-Follow Capy's default review tier	遵循 Capy 的默认评审层级
+Follow Capy's default review tier	遵循 Capy 的默认审查层级
 and its remaining credits end now, with no refund	其剩余额度立即终止，且不予退款
 , plus $	，另加 $
 You'd have saved $	你本可节省 $
@@ -122,7 +122,7 @@ You're on the new	你已使用新的
 We couldn't confirm the payment	我们无法确认支付
 Type `/swarm` or `/goal` and a Captain runs crew waves toward a target, within spend, memory, and model limits you approve first	输入 `/swarm` 或 `/goal`，Captain 会在你先批准的支出、记忆和模型限制内，朝目标运行团队波次
 Edit and save Drive files in a thread's side pane, and when two threads add to the same file, both keep their lines	在线程侧边栏中编辑和保存 Drive 文件，当两个线程向同一文件添加内容时，双方都保留各自的行
-A finished thread opens at rest, and the rows you're reading stay on screen while a thread settles	已完成的线程打开时处于静止状态，线程结束时你正在阅读的行会留在屏幕上
+A finished thread opens at rest, and the rows you're reading stay on screen while a thread settles	已完成的线程打开时处于静止状态，线程静置时你正在阅读的行会留在屏幕上
 Move a thread between the cloud and your computers, and start one on a computer that doesn't have the project yet	在线程在云端和你的电脑之间移动，并在尚未拥有该项目的电脑上启动线程
 Add and remove labels from the pull view, and open every preview deployment a pull request has	在拉取视图中添加和移除标签，并打开拉取请求的每个预览部署
 A thread's child agents are now called subagents in the app, the CLI, Slack, and the docs	线程的子代理现在在应用、CLI、Slack 和文档中称为子代理

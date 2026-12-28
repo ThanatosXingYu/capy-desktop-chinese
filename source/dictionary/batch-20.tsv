@@ -8,7 +8,7 @@ GitHub login the pull request was opened as: the linked GitHub account, or the C
 Present when the App's bot authored the pull request because the acting user has no linked GitHub account (unlinked) or the linked account needs to be re-authorized (auth_required).	当操作者没有关联的 GitHub 账户（unlinked）或关联账户需要重新授权（auth_required）而由 App 机器人创建拉取请求时存在。
 Paths git still reports as changed after the commit, present when only the staged set was committed.	提交后 git 仍报告为已更改的路径，仅在只提交暂存集时存在。
 Present when the PR was published through the placement device's local GitHub sign-in instead of the GitHub App.	当 PR 通过放置设备的本地 GitHub 登录而不是 GitHub App 发布时存在。
-The standing subscription on this pull request, through which its checks, reviews, and merge wake this run; cancel it to stop.	此拉取请求上的长期订阅，其检查、评审和合并会唤醒此运行；取消它以停止。
+The standing subscription on this pull request, through which its checks, reviews, and merge wake this run; cancel it to stop.	此拉取请求上的长期订阅，其检查、审查和合并会唤醒此运行；取消它以停止。
 Present while CI on this head has not finished (verdict none or running, or a failure with checks still pending): whether this thread is woken when it finishes.	当此头部的 CI 尚未完成（结论为 none 或 running，或失败但仍有检查待处理）时存在：完成时是否唤醒此线程。
 Timestamp of the first message this call created. Absent only on a files-only post whose share response carried no message coordinate.	此调用创建的第一条消息的时间戳。仅在仅文件的帖子且共享响应未携带消息坐标时缺失。
 Root timestamp to pass as thread_ts on a later reply into the same thread. Equals message_ts for a new top-level post; equals the input thread_ts for a reply.	稍后回复同一线程时作为 thread_ts 传入的根时间戳。新顶层帖子等于 message_ts；回复等于输入的 thread_ts。
@@ -18,10 +18,10 @@ When its undrained input arrived, ISO-8601 UTC.	其未排空输入到达的时�
 The key the thread's agent withdraws it by: the ask id it chose, or a tool request's kind-prefixed key.	线程代理撤回它所用的键：它选择的请求 ID，或工具请求的带类型前缀的键。
 Part of output; counts only what the provider reports.	输出的一部分；仅统计提供商报告的内容。
 Usage priced at Capy's rate on every route, charged or not, in US dollars.	按 Capy 费率在所有路由上计价的用量，无论是否计费，单位为美元。
-US dollars charged to the organization: the full price on the paid and internal routes, and only the token fee on the byok and subscription routes.	向组织收取的美元：付费和内部路由为全价，byok 和订阅路由仅收取令牌费用。
-Every input token, cached or not, plus output tokens.	每个输入令牌（无论是否缓存）加上输出令牌。
+US dollars charged to the organization: the full price on the paid and internal routes, and only the token fee on the byok and subscription routes.	向组织收取的美元：付费和内部路由为全价，byok 和订阅路由仅收取 Token 费用。
+Every input token, cached or not, plus output tokens.	每个输入 Token（无论是否缓存）加上输出 Token。
 Model calls the ledger metered.	账本计量的模型调用次数。
-The same usage split by kind, model, and charge route; a route with tokens and $0.00 names why nothing was priced or charged.	按类型、模型和计费路由拆分的相同用量；有令牌但为 $0.00 的路由会说明为何未计价或未计费。
+The same usage split by kind, model, and charge route; a route with tokens and $0.00 names why nothing was priced or charged.	按类型、模型和计费路由拆分的相同用量；有 Token 但为 $0.00 的路由会说明为何未计价或未计费。
 This thread or subagent alone, without its subagents.	仅此线程或子代理，不含其子代理。
 The key of the Linear issue this thread is linked to (PIC-41).	此线程关联的 Linear 问题的键（PIC-41）。
 Why the crew changes, for the record; the threads do not see it.	团队变化的原因，仅作记录；线程不会看到。
@@ -30,15 +30,15 @@ The sender's relation to this thread: `parent` or `ancestor` owns this subagent,
 On user entries another agent sent: the thread or subagent that sent it. Absent on messages a person, an integration, or an automation sent, and on the opening task a parent gives its subagent.	在另一个代理发送的用户条目上：发送它的线程或子代理。人员、集成或自动化发送的消息以及父级给子代理的初始任务上缺失。
 On user entries whose sender named no model: the model the message selected and the default that supplied it.	在发送者未指定模型的用户条目上：消息选择的模型以及提供它的默认值。
 On user entries: the files the message carried. On assistant entries: the files the agent delivered with the message, not every file its turn touched.	在用户条目上：消息携带的文件。在助手条目上：代理随消息交付的文件，而不是其轮次触及的每个文件。
-On assistant entries: the Capy Drive files the agent delivered by reference, each with its drive location, path, the drive version at delivery, and the id of its copy in `attachments`.	在助手条目上：代理通过引用交付的 Capy Drive 文件，每个都包含其驱动器位置、路径、交付时的驱动器版本以及其在 `attachments` 中的副本 ID。
-Opaque exclusive event-ID cursor for after. Stable across compaction. Null when no newer events remain. An unchanged cursor means unsettled messages still block forward paging. Retry after they settle.	用于 after 的不透明独占事件 ID 游标。在压缩后保持稳定。没有更新事件时为 null。游标不变表示未结算的消息仍阻止向前分页。结算后重试。
+On assistant entries: the Capy Drive files the agent delivered by reference, each with its drive location, path, the drive version at delivery, and the id of its copy in `attachments`.	在助手条目上：代理通过引用交付的 Capy Drive 文件，每个都包含其 Drive 位置、路径、交付时的 Drive 版本以及其在 `attachments` 中的副本 ID。
+Opaque exclusive event-ID cursor for after. Stable across compaction. Null when no newer events remain. An unchanged cursor means unsettled messages still block forward paging. Retry after they settle.	用于 after 的不透明独占事件 ID 游标。在压缩后保持稳定。没有更新事件时为 null。游标不变表示未静置的消息仍阻止向前分页。静置后重试。
 Opaque exclusive event-ID cursor for before. Stable across compaction. Null when no older events remain.	用于 before 的不透明独占事件 ID 游标。在压缩后保持稳定。没有更旧事件时为 null。
 Target model catalog id, optional reasoning mode, and mode flags.	目标模型目录 ID、可选推理模式和模式标志。
 Also switch active descendant subagents (up to 250 per call) to the target model. Defaults to false.	同时将活跃的后代子代理（每次调用最多 250 个）切换到目标模型。默认为 false。
 Reload amount	充值金额
 Computer use access	电脑使用访问权限
 VM size	VM 大小
-Setup sections	设置部分
+Setup sections	初始化部分
 Open pull requests as drafts	以草稿形式打开拉取请求
 Unknown person	未知人员
 Deleted service user	删除了服务用户
@@ -86,7 +86,7 @@ this offer's Max plan went to another organization	此优惠的 Max 套餐已给
 the billing provider could not start Max	账单提供商无法启动 Max
 the credits never expire	额度永不过期
 Capy Max	Capy Max
-Never expire, for Agent and Review	永不过期，用于 Agent 和评审
+Never expire, for Agent and Review	永不过期，用于 Agent 和审查
 Not available, this account already used a credit offer	不可用，此账户已使用过额度优惠
 Pick the organization that gets this deal, it cannot be moved later	选择获得此优惠的组织，之后无法移动
 Organization for this deal	此优惠的组织
@@ -280,7 +280,7 @@ Trust your new passkey	信任你的新通行密钥
 Set up two-step verification	设置两步验证
 A passkey on your account isn't trusted yet, trust or remove it in Security	你账户上的通行密钥尚未受信任，请在安全中信任或移除它
 You'll need it at your next sign-in	下次登录时需要它
-Dismiss setup	关闭设置
+Dismiss setup	关闭初始化
 To do	待办
 Ship a PR with Capy	使用 Capy 提交 PR
 Feedback sent	反馈已发送
@@ -332,19 +332,19 @@ Their copies follow your version, each teammate reviews what needs them	他们�
 Rolling back	正在回滚
 Admins manage this plugin, one of them applies it	管理员管理此插件，其中一位会应用它
 Its tools, connection, and keys are removed	其工具、连接和密钥会被移除
-No Setup yet	还没有设置
+No Setup yet	还没有初始化
 Snapshot building	快照构建中
 Last build failed	上次构建失败
 Snapshot ready	快照就绪
 Not built yet	尚未构建
 Snapshots off	快照已关闭
-This thread has no project, so there is no Setup to show	此线程没有项目，因此没有可显示的设置
+This thread has no project, so there is no Setup to show	此线程没有项目，因此没有可显示的初始化
 Changed in this thread	在此线程中更改
 No scripts yet. Add them in project settings or ask Capy.	还没有脚本。请在项目设置中添加或询问 Capy。
 No startup entries yet. Add them in project settings or ask Capy.	还没有启动项。请在项目设置中添加或询问 Capy。
 No commands yet. Add them in project settings or ask Capy.	还没有命令。请在项目设置中添加或询问 Capy。
 This machine	此机器
-Back to Setup	返回设置
+Back to Setup	返回初始化
 Open in settings	在设置中打开
 Build not found	未找到构建
 Overlapping text edits are not supported	不支持重叠的文本编辑
@@ -405,7 +405,7 @@ A persistent Captain steers a swarm in isolated VMs, checks every run, and flags
 I think if I could have it my way, nobody would use Capy but us, because we could outpace everybody.	我想如果按我的方式来，除了我们没人会用 Capy，因为我们可以超越所有人。
 Landseer Enga	Landseer Enga
 more merged PRs a week after adopting Capy	采用 Capy 后每周更多已合并 PR
-Catch up to 4x more bugs than other review bots	比其他评审机器人多捕获最多 4 倍的错误
+Catch up to 4x more bugs than other review bots	比其他审查机器人多捕获最多 4 倍的错误
 The engineering culture changed at Goblins once we adopted Capy, we just ship way more.	采用 Capy 后 Goblins 的工程文化改变了，我们交付得多得多。
 Matt Reed	Matt Reed
 Founding Engineer, Goblins	Goblins 创始工程师
@@ -414,13 +414,13 @@ Bring your own subscriptions and keys	带上你自己的订阅和密钥
 Connect ChatGPT, Copilot, SuperGrok, or API keys on any plan, even Free, with no markup	在任何套餐（甚至免费版）上连接 ChatGPT、Copilot、SuperGrok 或 API 密钥，无加价
 Back to capy.ai	返回 capy.ai
 The member leaderboard returns shortly	成员排行榜很快恢复
-Token counts are temporarily unavailable	令牌计数暂时不可用
+Token counts are temporarily unavailable	Token 计数暂时不可用
 Cost still ranks members by billed spend	成本仍按计费支出对成员排序
-Input tokens, cache reads and writes included	输入令牌，包含缓存读取和写入
-Input tokens served from cache	从缓存提供的输入令牌
+Input tokens, cache reads and writes included	输入 Token，包含缓存读取和写入
+Input tokens served from cache	从缓存提供的输入 Token
 Cache read	缓存读取
-Input plus output tokens	输入加输出令牌
-Total tokens	总令牌
+Input plus output tokens	输入加输出 Token
+Total tokens	总 Token
 Model spend billed to Capy credits	计入 Capy 额度的模型支出
 Machine time billed to Capy credits	计入 Capy 额度的机器时间
 Subscription and BYOK usage, recorded but not billed to Capy credits	订阅和 BYOK 用量，已记录但不计入 Capy 额度
@@ -439,7 +439,7 @@ Sign in to the Capy desktop app	登录 Capy 桌面应用
 The Capy desktop app asked to sign in with your passkey, continue only if you just chose Continue with a passkey in the app	Capy 桌面应用请求使用你的通行密钥登录，仅当你刚在应用中选择了“使用通行密钥继续”时才继续
 Use your browser instead	改用浏览器
 Security keys work only in your browser	安全密钥仅在浏览器中工作
-Another drive	另一个驱动器
+Another drive	另一个 Drive
 A deleted project	已删除的项目
 A deleted automation	已删除的自动化
 Search shared files	搜索共享文件
@@ -448,7 +448,7 @@ Could not read the share links for this organization	无法读取此组织的共
 Nothing shared yet	还没有共享内容
 Share a file from its page in Capy Drive and it appears here	在 Capy Drive 中从文件页面共享它，它会显示在这里
 Matches cover page	匹配封面页
-Not in drive	不在驱动器中
+Not in drive	不在 Drive 中
 Open in Capy Drive	在 Capy Drive 中打开
 Open link	打开链接
 Who can open	谁可以打开
@@ -499,7 +499,7 @@ Values appear once the step above is filled	填写上述步骤后会出现值
 provider values	提供商值
 Map it to a role in your vendor	将其映射到你供应商中的角色
 This link is not available	此链接不可用
-It may have been removed, or the file is no longer in the drive	它可能已被移除，或文件已不在驱动器中
+It may have been removed, or the file is no longer in the drive	它可能已被移除，或文件已不在 Drive 中
 You cannot open this link	你无法打开此链接
 It is shared only with people in the organization that owns the file, or only with the person who made it	它仅与拥有该文件的组织中的人共享，或仅与创建它的人共享
 Sign in to open this link	登录以打开此链接
@@ -529,12 +529,12 @@ Could not update Slack sync	无法更新 Slack 同步
 Could not link to Slack	无法关联到 Slack
 Linked to Slack	已关联到 Slack
 Build failed	构建失败
-Clone and run Setup	克隆并运行设置
+Clone and run Setup	克隆并运行初始化
 Remove credentials	移除凭据
 Create snapshot	创建快照
 No steps recorded	未记录步骤
 Waiting for the first step	正在等待第一步
-Setup phases	设置阶段
+Setup phases	初始化阶段
 Full log unavailable	完整日志不可用
 No output yet	还没有输出
 No output recorded for this step	此步骤未记录输出
@@ -560,10 +560,10 @@ No servers match	没有匹配的服务器
 Let Capy set up a server	让 Capy 设置服务器
 Connect tools and services Capy can use	连接 Capy 可以使用的工具和服务
 Loading servers	正在加载服务器
-Setup scripts and commands, read from this repository	从此仓库读取的设置脚本和命令
-Setup scripts and commands for this repository	此仓库的设置脚本和命令
+Setup scripts and commands, read from this repository	从此仓库读取的初始化脚本和命令
+Setup scripts and commands for this repository	此仓库的初始化脚本和命令
 Last build,	上次构建，
-Discard Setup changes?	放弃设置更改？
+Discard Setup changes?	放弃初始化更改？
 This page has unsaved script or command edits	此页面有未保存的脚本或命令编辑
 Once on a new machine and in every snapshot build	在新机器上和每次快照构建时运行一次
 After a snapshot restore, when the branch has newer commits	快照恢复后，当分支有较新提交时运行

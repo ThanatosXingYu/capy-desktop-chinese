@@ -28,10 +28,10 @@ No worktrees yet	尚无工作树
 Search worktrees	搜索工作树
 Changes unknown	更改未知
 Clerk session token unavailable	Clerk 会话令牌不可用
-Head back to setup and try again	返回设置并重试
-Return to setup	返回设置
+Head back to setup and try again	返回初始化并重试
+Return to setup	返回初始化
 Completing your GitHub connection	正在完成你的 GitHub 连接
-Ordered Setup edits applied atomically to the named version.	有序设置编辑以原子方式应用于指定版本。
+Ordered Setup edits applied atomically to the named version.	有序初始化编辑以原子方式应用于指定版本。
 Read the story	阅读故事
 on capy.ai, opens in a new tab	在 capy.ai 上，在新标签页打开
 What Capy does	Capy 能做什么

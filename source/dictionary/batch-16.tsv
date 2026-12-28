@@ -20,20 +20,20 @@ component tree	组件树
 Collapse before / after	折叠前/后
 Expand before / after	展开前/后
 Requested changes	请求更改
-Loading reviewers	正在加载评审者
-Could not confirm the accepted pull review	无法确认已接受的拉取评审
-Review refused	评审被拒绝
+Loading reviewers	正在加载审查者
+Could not confirm the accepted pull review	无法确认已接受的拉取审查
+Review refused	审查被拒绝
 Show findings	显示发现的问题
-View review chat	查看评审聊天
-Started by repository auto review	由仓库自动评审启动
-Review requested	已请求评审
+View review chat	查看审查聊天
+Started by repository auto review	由仓库自动审查启动
+Review requested	已请求审查
 Show fewer	收起
-Rerun Capy review	重新运行 Capy 评审
-Run Capy review	运行 Capy 评审
-Choose review tier	选择评审层级
-Review failed	评审失败
+Rerun Capy review	重新运行 Capy 审查
+Run Capy review	运行 Capy 审查
+Choose review tier	选择审查层级
+Review failed	审查失败
 No issues found	未发现问题
-Review complete	评审完成
+Review complete	审查完成
 New thread with PR	使用 PR 新建线程
 Could not unlink thread	无法取消线程关联
 Branch copied	分支名已复制
@@ -43,7 +43,7 @@ Jump to chapter	跳转到章节
 Diff unavailable	差异不可用
 These commits are no longer on GitHub	这些提交已不在 GitHub 上
 Commit diff unavailable	提交差异不可用
-files reviewed	个文件已评审
+files reviewed	个文件已审查
 Comment before force merging	强制合并前评论
 Comment before merging	合并前评论
 Enable auto-merge	启用自动合并
@@ -80,8 +80,8 @@ Copy link to guide	复制指南链接
 GitHub link copied	GitHub 链接已复制
 Copy GitHub link	复制 GitHub 链接
 Copy branch name	复制分支名称
-Marked ready for review	已标记为可评审
-Mark ready for review	标记为可评审
+Marked ready for review	已标记为可审查
+Mark ready for review	标记为可审查
 Converted to draft	已转换为草稿
 Convert to draft	转换为草稿
 Merge pull request	合并拉取请求
@@ -101,9 +101,9 @@ Could not add the subscriber	无法添加订阅者
 No one to hand it to	没有可移交的人
 In this thread	在此线程中
 setting up from snapshot	正在从快照设置
-setup degraded	设置已降级
-Waiting for Setup	正在等待设置
-Setup degraded	设置已降级
+setup degraded	初始化已降级
+Waiting for Setup	正在等待初始化
+Setup degraded	初始化已降级
 Starts on the first run	在首次运行时启动
 Organization dock	组织 Dock
 Standing rule	长期规则
@@ -185,7 +185,7 @@ Only this model is added	仅添加此模型
 This ask is no longer open	此请求已不再开放
 The answer did not send	答案未发送
 Could not send answers	无法发送答案
-MCP setup	MCP 设置
+MCP setup	MCP 初始化
 Finish or cancel your edit first	请先完成或取消编辑
 Stop recording first	请先停止录制
 The suggestion did not close	建议未关闭
@@ -195,13 +195,13 @@ Save & next	保存并继续
 Only people added	仅已添加的人员
 Couldn't load this conversation	无法加载此对话
 Connect GitHub to reveal details	连接 GitHub 以显示详情
-Unlocks cloud machines, pull request truth, checks, and Capy review	解锁云机器、拉取请求真实状态、检查和 Capy 评审
-Unlocks live pull request state, checks, and Capy review	解锁实时拉取请求状态、检查和 Capy 评审
+Unlocks cloud machines, pull request truth, checks, and Capy review	解锁云机器、拉取请求真实状态、检查和 Capy 审查
+Unlocks live pull request state, checks, and Capy review	解锁实时拉取请求状态、检查和 Capy 审查
 Capy acts as you on GitHub	Capy 在 GitHub 上以你的身份操作
 Connect your GitHub account	连接你的 GitHub 账户
 Grant the App access to these repos	授予该应用访问这些仓库的权限
 Install the GitHub App	安装 GitHub App
-Turns on checks and Capy review	开启检查和 Capy 评审
+Turns on checks and Capy review	开启检查和 Capy 审查
 Opening GitHub	正在打开 GitHub
 Install GitHub App	安装 GitHub App
 Not covered	未覆盖
@@ -244,20 +244,20 @@ Type to search pull requests	输入以搜索拉取请求
 New thread:	新线程：
 Loading the next step	正在加载下一步
 1 repository	1 个仓库
-Reviews stay off, finish in Settings → Review	评审保持关闭，请在设置 → 评审中完成
-Review tier stays on the platform default, finish in Settings → Review	评审层级保持平台默认值，请在设置 → 评审中完成
+Reviews stay off, finish in Settings → Review	审查保持关闭，请在设置 → 审查中完成
+Review tier stays on the platform default, finish in Settings → Review	审查层级保持平台默认值，请在设置 → 审查中完成
 Sign in with GitHub to pick repositories	使用 GitHub 登录以选择仓库
 Checking which repositories Capy can reach	正在检查 Capy 可以访问哪些仓库
 Capy can't reach a repository yet	Capy 还无法访问任何仓库
-An admin of this organization turns reviews on	此组织的管理员开启评审
-Connect GitHub and Capy reviews every pull request	连接 GitHub，Capy 会评审每个拉取请求
+An admin of this organization turns reviews on	此组织的管理员开启审查
+Connect GitHub and Capy reviews every pull request	连接 GitHub，Capy 会审查每个拉取请求
 Runs on your plan's credits	使用你套餐的额度运行
 Runs on Capy credits, not your subscription	使用 Capy 额度运行，而不是你的订阅
 Runs on your Capy credits	使用你的 Capy 额度运行
-Uses credits, your subscription doesn't cover reviews	使用额度，你的订阅不覆盖评审
+Uses credits, your subscription doesn't cover reviews	使用额度，你的订阅不覆盖审查
 Uses credits from any plan	使用任何套餐的额度
-Pick how often Capy reviews each repository	选择 Capy 评审每个仓库的频率
-Review tier	评审层级
+Pick how often Capy reviews each repository	选择 Capy 审查每个仓库的频率
+Review tier	审查层级
 Could not start the Slack connection	无法启动 Slack 连接
 Connect Slack	连接 Slack
 Slack is connected	Slack 已连接
@@ -296,7 +296,7 @@ Replace background	替换背景
 Make Capy look like yours	让 Capy 看起来像你的风格
 A few things worth turning on	几项值得开启的功能
 All optional, and all in Settings later	全部可选，之后都可以在设置中找到
-Code review is where most teams start	大多数团队从代码评审开始
+Code review is where most teams start	大多数团队从代码审查开始
 Mention @Capy in any channel	在任何频道中提及 @Capy
 Assign issues to Capy	将问题分配给 Capy
 Add them by email	通过邮箱添加他们
@@ -318,7 +318,7 @@ Capy can reach 1 repository	Capy 可以访问 1 个仓库
 Only the repositories you pick	仅你选择的仓库
 Change the list any time from GitHub	随时在 GitHub 中更改列表
 Changes arrive as pull requests	更改以拉取请求形式到达
-Each on its own branch, ready for review	每个更改在各自分支上，准备好评审
+Each on its own branch, ready for review	每个更改在各自分支上，准备好审查
 No token on the machine	机器上没有令牌
 Git goes through Capy, tokens stay on our servers	Git 通过 Capy 进行，令牌保留在我们的服务器上
 Already on GitHub	已在 GitHub 上
@@ -342,7 +342,7 @@ You can invite people later either way	无论哪种方式，你之后都可以�
 Just me	只有我
 Your repos, your plan	你的仓库，你的套餐
 My team	我的团队
-Shared threads and reviews	共享线程和评审
+Shared threads and reviews	共享线程和审查
 Have an invite?	有邀请吗？
 You can change both in Settings later	之后都可以在设置中更改
 People you choose	你选择的人
@@ -361,8 +361,8 @@ Change organization picture	更改组织图片
 Adjust organization picture	调整组织图片
 Could not update the organization picture	无法更新组织图片
 Could not rename the organization	无法重命名组织
-Teammates see this on threads and reviews	队友会在线程和评审中看到此内容
-Shown on your threads and reviews	显示在你的线程和评审中
+Teammates see this on threads and reviews	队友会在线程和审查中看到此内容
+Shown on your threads and reviews	显示在你的线程和审查中
 What should we call you?	我们该怎么称呼你？
 Unlocks after your first full-price payment	首次全价付款后解锁
 Your credits are on the way	你的额度正在路上
@@ -373,15 +373,15 @@ This invitation is no longer available	此邀请已不可用
 This organization is no longer available to join	此组织已无法加入
 Could not save sharing, change it in Settings → Organization	无法保存共享设置，请在设置 → 组织中更改
 Could not update the workspace	无法更新工作区
-Could not finish setup, try again	无法完成设置，请重试
+Could not finish setup, try again	无法完成初始化，请重试
 Your trial has started	你的试用已开始
-Setup complete without the trial offer	设置完成，未使用试用优惠
+Setup complete without the trial offer	初始化完成，未使用试用优惠
 This organization already used its intro offer, or the offer has no claims remaining	此组织已使用过介绍优惠，或优惠已无名额
 Capy Max added	已添加 Capy Max
 Credits are still processing	额度仍在处理中
-Setup complete without new promotional credits	设置完成，未获得新的促销额度
+Setup complete without new promotional credits	初始化完成，未获得新的促销额度
 This account or organization already claimed a promotion	此账户或组织已领取过促销
-Setup complete without promotional credits	设置完成，未获得促销额度
+Setup complete without promotional credits	初始化完成，未获得促销额度
 This promotion has no claims remaining	此促销已无名额
 This organization already redeemed this promotion	此组织已兑换过此促销
 This promotion could not be redeemed	无法兑换此促销
@@ -525,9 +525,9 @@ Removed sponsored allowance	移除了赞助额度
 Restored sponsored allowance	恢复了赞助额度
 Enabled paid fallthrough	启用了付费兜底
 Disabled paid fallthrough	禁用了付费兜底
-Enabled token fee	启用了令牌费用
-Disabled token fee	禁用了令牌费用
-Set token fee rate	设置了令牌费率
+Enabled token fee	启用了 Token 费用
+Disabled token fee	禁用了 Token 费用
+Set token fee rate	设置了 Token 费率
 Claimed promo credit	领取了促销额度
 Skipped part of a partner offer	跳过了部分合作伙伴优惠
 Granted credits	授予了额度
@@ -641,36 +641,36 @@ Turned plugin on for everyone	为所有人开启了插件
 Turned plugin off for everyone	为所有人关闭了插件
 Connected plugin server	连接了插件服务器
 Disconnected plugin server	断开了插件服务器
-Changed repository review settings	更改了仓库评审设置
-Changed the review approval policy	更改了评审批准策略
-Set review defaults	设置了评审默认值
-Changed review feedback	更改了评审反馈
-Set review author policy	设置了评审作者策略
-Changed own review setting	更改了自己的评审设置
+Changed repository review settings	更改了仓库审查设置
+Changed the review approval policy	更改了审查批准策略
+Set review defaults	设置了审查默认值
+Changed review feedback	更改了审查反馈
+Set review author policy	设置了审查作者策略
+Changed own review setting	更改了自己的审查设置
 Set model allowance	设置了模型额度
 Removed model allowance	移除了模型额度
-Created review filter rule	创建了评审过滤规则
-Updated review filter rule	更新了评审过滤规则
-Deleted review filter rule	删除了评审过滤规则
-Added review ignore paths	添加了评审忽略路径
-Updated review ignore paths	更新了评审忽略路径
-Removed review ignore paths	移除了评审忽略路径
-Added review context	添加了评审上下文
-Updated review context	更新了评审上下文
-Deleted review context	删除了评审上下文
-Offered review billing	提供了评审账单
-Took over review billing	接管了评审账单
-Triaged review findings	分诊了评审发现的问题
-Set review route override	设置了评审路由覆盖
-Removed review route override	移除了评审路由覆盖
+Created review filter rule	创建了审查过滤规则
+Updated review filter rule	更新了审查过滤规则
+Deleted review filter rule	删除了审查过滤规则
+Added review ignore paths	添加了审查忽略路径
+Updated review ignore paths	更新了审查忽略路径
+Removed review ignore paths	移除了审查忽略路径
+Added review context	添加了审查上下文
+Updated review context	更新了审查上下文
+Deleted review context	删除了审查上下文
+Offered review billing	提供了审查账单
+Took over review billing	接管了审查账单
+Triaged review findings	分诊了审查发现的问题
+Set review route override	设置了审查路由覆盖
+Removed review route override	移除了审查路由覆盖
 Cancelled shadow eval job	取消了影子评估任务
-Generated shadow review comparison report	生成了影子评审对比报告
-Cancelled shadow review comparison report	取消了影子评审对比报告
+Generated shadow review comparison report	生成了影子审查对比报告
+Cancelled shadow review comparison report	取消了影子审查对比报告
 Created shadow eval schedule	创建了影子评估计划
 Updated shadow eval schedule	更新了影子评估计划
 Paused shadow eval schedule	暂停了影子评估计划
 Resumed shadow eval schedule	恢复了影子评估计划
 Stopped shadow eval schedule	停止了影子评估计划
-Set review subscription owner	设置了评审订阅所有者
+Set review subscription owner	设置了审查订阅所有者
 Created project	创建了项目
 Updated project	更新了项目

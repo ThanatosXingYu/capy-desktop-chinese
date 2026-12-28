@@ -1,0 +1,808 @@
+# English	Chinese (Simplified)
+# Capy 0.14.x 新增与变更词条
+Per-script timeout overrides in seconds. Omit to use the defaults.	按脚本覆盖超时时间（秒）。省略则使用默认值。
+Per-script timeout overrides in seconds. Set initialize higher for slow one-time work like a heavy dependency install. Omit to use the defaults.	按脚本覆盖超时时间（秒）。对于耗时的一次性工作（如安装大型依赖），可将 initialize 设得更高。省略则使用默认值。
+Cancel editing	取消编辑
+Cancel reply	取消回复
+Check matching deliveries or closed batches against the automation prompt before running. Defaults to true. Set false to use webhook conditions alone.	运行前将匹配的投递或已关闭批次与自动化提示词进行核对。默认为 true。设为 false 则仅使用 Webhook 条件。
+Check or workflow conclusions to match, e.g. success, failure.	要匹配的检查或工作流结论，例如 success、failure。
+Check run names to match.	要匹配的检查运行名称。
+Check the Authorization header	检查 Authorization 请求头
+Checked CI on	已检查 CI，时间
+Checked out drive version	已检出 Drive 版本
+Checking out drive version	正在检出 Drive 版本
+Checks passed	检查已通过
+Cherry-pick the fix onto a fresh branch	将修复 cherry-pick 到新分支
+Clearing the organization percentage requires a crew limit in GB	清除组织百分比需要设置以 GB 为单位的团队上限
+Clearing the organization percentage requires a crew limit in GB or null	清除组织百分比需要设置以 GB 为单位的团队上限或 null
+Connection attempt aborted	连接尝试已中止
+could not reconnect, url or token not saved	无法重新连接，URL 或令牌未保存
+Desktop context menu	桌面上下文菜单
+Draft pull requests cannot merge	草稿拉取请求无法合并
+Exact time	精确时间
+Expand pane	展开面板
+External MCP server keys to disable for this automation's runs.	此自动化运行时要禁用的外部 MCP 服务器密钥。
+External MCP server keys to enable for this automation's runs, beyond the project defaults. A key may not appear in both lists.	此自动化运行时除项目默认值外要启用的外部 MCP 服务器密钥。同一密钥不能同时出现在两个列表中。
+Extra machines	额外机器
+Filters that narrow which GitHub events start a run. A condition matches when the event matches any of its listed values.	缩小哪些 GitHub 事件会启动运行的筛选条件。当事件匹配其列出的任一值时，条件即匹配。
+Filters that narrow which incoming requests start a run. A condition matches when the request matches any of its listed values.	缩小哪些传入请求会启动运行的筛选条件。当请求匹配其列出的任一值时，条件即匹配。
+Filters that narrow which Linear events start a run. A condition matches when the event matches any of its listed values.	缩小哪些 Linear 事件会启动运行的筛选条件。当事件匹配其列出的任一值时，条件即匹配。
+Filters that narrow which Sentry events start a run. A condition matches when the event matches any of its listed values.	缩小哪些 Sentry 事件会启动运行的筛选条件。当事件匹配其列出的任一值时，条件即匹配。
+Filters that narrow which Slack events start a run. A condition matches when the event matches any of its listed values.	缩小哪些 Slack 事件会启动运行的筛选条件。当事件匹配其列出的任一值时，条件即匹配。
+Full repository name, e.g. owner/repo.	完整仓库名称，例如 owner/repo。
+GitHub login names of the actor that fired the event: the pusher, commenter, reviewer, or merger.	触发事件的参与者的 GitHub 登录名：推送者、评论者、审查者或合并者。
+Include messages from bots. Defaults to false.	包含来自机器人的消息。默认为 false。
+Installed dependencies	已安装的依赖
+Issue levels to match, e.g. error, warning.	要匹配的问题级别，例如 error、warning。
+Issue priorities to match.	要匹配的问题优先级。
+Issue statuses to match after the change.	更改后要匹配的问题状态。
+Issue statuses to match before the change.	更改前要匹配的问题状态。
+Launch goal	启动目标
+Linear cycle ids to match.	要匹配的 Linear 周期 ID。
+Linear project ids to match.	要匹配的 Linear 项目 ID。
+Linear team ids or keys to match.	要匹配的 Linear 团队 ID 或键。
+Linear user ids of the actor that fired the event.	触发事件的参与者的 Linear 用户 ID。
+Linear user ids of the assignee to match.	要匹配的负责人的 Linear 用户 ID。
+Linear workspace ids to match.	要匹配的 Linear 工作区 ID。
+Looked up	已查找
+Match human messages, bot messages, or both.	匹配人类消息、机器人消息或两者。
+Match top-level messages, replies, or both.	匹配顶层消息、回复或两者。
+Match when any of these labels is present.	当存在这些标签中的任意一个时匹配。
+Message timestamps to match on a reaction trigger: only reactions on those messages. Name their channel in channels.	表情回应触发器要匹配的消息时间戳：仅限这些消息上的回应。请在 channels 中指定其频道。
+Model billing	模型计费
+Model limit reached	已达到模型上限
+Moving workspace	正在移动工作区
+Moving workspace to cloud	正在将工作区移动到云端
+No folder yet	还没有文件夹
+On a reaction watch, also wake when someone removes a reaction. Defaults to false.	在表情回应监视中，当有人移除回应时也唤醒。默认为 false。
+Open full	打开完整内容
+open on GitHub	在 GitHub 上打开
+Parent message timestamps to match: only replies in those threads, never a top-level message.	要匹配的父消息时间戳：仅限这些线程中的回复，绝不匹配顶层消息。
+Plan, balance, and invoices for this organization	此组织的套餐、余额和发票
+Private project	私有项目
+Pull guide	拉取指南
+Pull request states to match.	要匹配的拉取请求状态。
+Ran a command	运行了命令
+Ran a shell loop	运行了 shell 循环
+Read drive history	读取了 Drive 历史
+Reading drive history	正在读取 Drive 历史
+Reading presentation	正在读取演示文稿
+Remove limit	移除上限
+Remove relation	移除关联
+Review states to match, e.g. approved, changes_requested.	要匹配的审查状态，例如 approved、changes_requested。
+Run it	运行
+Run only when the message text contains one of these substrings. At most 20 values of at most 250 characters each.	仅当消息文本包含这些子字符串之一时运行。最多 20 个值，每个最多 250 个字符。
+Run only when the request body contains one of these substrings. At most 20 values of at most 250 characters each.	仅当请求体包含这些子字符串之一时运行。最多 20 个值，每个最多 250 个字符。
+Seconds to group a burst of messages into one run. Defaults to 0 - no grouping, one run per matched message immediately.	将一批突发消息合并为一次运行的秒数。默认为 0——不合并，每条匹配的消息立即运行一次。
+Sentry project slugs or ids to match.	要匹配的 Sentry 项目 slug 或 ID。
+Setting up	正在初始化
+Settled automatically	已自动静置
+Skip when the message text contains one of these substrings. At most 20 values of at most 250 characters each.	当消息文本包含这些子字符串之一时跳过。最多 20 个值，每个最多 250 个字符。
+Skip when the request body contains one of these substrings. At most 20 values of at most 250 characters each.	当请求体包含这些子字符串之一时跳过。最多 20 个值，每个最多 250 个字符。
+Slack channel ids (C...) to match. Not #channel-names.	要匹配的 Slack 频道 ID（C...）。不是 #频道名。
+Slack team ids (T...) to match. Not workspace names. A subscription fills in the organization's connected workspace when omitted.	要匹配的 Slack 团队 ID（T...）。不是工作区名称。省略时，订阅会填入组织已连接的工作区。
+Slack user ids (U...) of the actor that fired the event.	触发事件的参与者的 Slack 用户 ID（U...）。
+Slack user ids (U...) to match: the message author on a message trigger, the person who added the reaction on a reaction trigger.	要匹配的 Slack 用户 ID（U...）：消息触发器为消息作者，回应触发器为添加回应的人。
+Spend limit reached	已达到支出上限
+The pull request number.	拉取请求编号。
+The viewer's favorite models in order, each a saved model, effort, and modes, with one entry per model. Absent until the viewer first saves favorites.	查看者按顺序排列的收藏模型，每项包含已保存的模型、推理强度和模式，每个模型一条记录。查看者首次保存收藏前不存在。
+Thread code like FRO-12	线程代码，例如 FRO-12
+Took a screenshot of	截取了以下内容的屏幕截图
+Two to five words naming what this tier buys, such as "Pilot wave" or "Full 3-wave pass". Never repeat spend totals or headroom math.	用两到五个词说明此层级提供的价值，例如“Pilot wave”或“Full 3-wave pass”。切勿重复支出总额或余量计算。
+Wake to open the terminal, 5 minutes prepaid	唤醒以打开终端，预付 5 分钟
+When both options.width and options.height are provided, options.fit must also be provided.	同时提供 options.width 和 options.height 时，也必须提供 options.fit。
+A held revoke was not posted	暂缓的撤销未发布
+A newer version is available	有可用的新版本
+A stronger agent for long threads	适合长线程的更强大代理
+Across projects	跨项目
+Add a note	添加备注
+Add relation	添加关联
+Add to comment	添加到评论
+Added label	已添加标签
+Added state	已添加状态
+Adding label	正在添加标签
+Adding state	正在添加状态
+Adjust limits	调整上限
+After this many days without activity	无活动达到这么多天后
+Agent ended the call	代理结束了通话
+Agent's last copy	代理的最后一份副本
+All CI checks passed	所有 CI 检查已通过
+All funded models	所有已资助模型
+All pull requests	所有拉取请求
+Allowed dock access to personal data	允许 Dock 访问个人数据
+Applies only to this repository	仅适用于此仓库
+Ask an organization admin to choose a plan	请组织管理员选择套餐
+Asks with screenshots	附带截图的提问
+At least	至少
+At most	至多
+Attached GPU	已附加 GPU
+Attached in another tab	已在另一个标签页中附加
+Attached Windows machine	已附加 Windows 机器
+Attaching GPU	正在附加 GPU
+Attaching Windows machine	正在附加 Windows 机器
+Auth, privacy & permissions	认证、隐私与权限
+Authorized, checking tools	已授权，正在检查工具
+Auto-reload enabled	已启用自动充值
+Auto-reload failed, Capy credits used up	自动充值失败，Capy 额度已用完
+Auto-reload turned off	已关闭自动充值
+Available only to this project's threads	仅对此项目的线程可用
+Available through your email domain	通过你的邮箱域名可用
+Available to the agent	代理可用
+Background compaction	后台压缩
+Balance over time	余额随时间变化
+Billed annually	按年计费
+Blocked by a rule on GitHub	被 GitHub 上的规则阻止
+Branch is out of date with the base branch	分支已落后于基础分支
+Browsed Slack emojis	浏览了 Slack 表情
+Browsing Slack emojis	正在浏览 Slack 表情
+Browser key is missing	缺少浏览器密钥
+Browser key is not usable	浏览器密钥不可用
+Browser key was not deleted	浏览器密钥未删除
+Browser key was not revoked	浏览器密钥未撤销
+Build and test on Windows	在 Windows 上构建并测试
+Build and test with Xcode	使用 Xcode 构建并测试
+Building mobile app	正在构建移动应用
+Can merge now	现在可以合并
+Can't connect	无法连接
+Can't open models	无法打开模型
+Can't open this organization's models	无法打开此组织的模型
+Cancelled mobile build	已取消移动构建
+Cancelled operation	已取消操作
+Cancelled publication by calling unpublish	通过调用 unpublish 取消了发布
+Cancelled webhook batch	已取消 Webhook 批次
+Cancelling mobile build	正在取消移动构建
+Cancelling operation	正在取消操作
+Cancelling webhook batch	正在取消 Webhook 批次
+Cannot stream on this device	此设备无法串流
+Capy cloud	Capy 云
+Capy default	Capy 默认
+Changed branches	已更改分支
+Changed matched files	已更改匹配的文件
+Changed permissions on	更改了以下对象的权限
+Changed remotes	已更改远程
+Changing branches	正在更改分支
+Changing matched files	正在更改匹配的文件
+Changing permissions on	正在更改以下对象的权限
+Changing remotes	正在更改远程
+Chart sheet	图表工作表
+Checked file hashes	已检查文件哈希
+Checked operation	已检查操作
+Checked out setup	已检出初始化
+Checked processes	已检查进程
+Checked remotes	已检查远程
+Checked the machine	已检查机器
+Checked the time	已检查时间
+Checked types	已检查类型
+Checked UI plugin	已检查 UI 插件
+Checked working directory	已检查工作目录
+Checking CI on	正在检查 CI，时间
+Checking file hashes	正在检查文件哈希
+Checking operation	正在检查操作
+Checking out setup	正在检出初始化
+Checking processes	正在检查进程
+Checking remotes	正在检查远程
+Checking the machine	正在检查机器
+Checking the time	正在检查时间
+Checking UI plugin	正在检查 UI 插件
+Checking working directory	正在检查工作目录
+Checks are failing	检查未通过
+Checks running	检查运行中
+Choose folder	选择文件夹
+Clear filter	清除筛选
+Clear unused lint suppressions	清除未使用的 lint 抑制
+Cleared own reaction	清除了自己的回应
+Close issue	关闭问题
+Close thread panel	关闭线程面板
+Cloud blocked	云已阻止
+Cloud machines	云机器
+Command line	命令行
+Committed changes	已提交更改
+Committing changes	正在提交更改
+Compacted the conversation	已压缩对话
+Compared files	已比较文件
+Comparing files	正在比较文件
+Computer key is not usable	电脑密钥不可用
+Concurrent machines	并发机器
+Configured snapshots	已配置快照
+Configuring snapshots	正在配置快照
+Confirming held drive deletions	正在确认暂缓的 Drive 删除
+Connect Paper to view this file	连接 Paper 以查看此文件
+Contact Capy support to turn them back on	联系 Capy 支持以重新开启
+Continue in your browser to open this page	在浏览器中继续以打开此页面
+Continues this thread on your own computer	在你自己的电脑上继续此线程
+Converting to draft	正在转换为草稿
+Copied, open a thread to paste it	已复制，打开线程即可粘贴
+Copy link to latest	复制最新版本链接
+Could not accept	无法接受
+Could not cancel	无法取消
+Could not change who can see the issue	无法更改谁可以查看此问题
+Could not close the issue	无法关闭此问题
+Could not connect	无法连接
+Could not inspect second factor response	无法检查双因素响应
+Could not load issues	无法加载问题
+Could not load preview access	无法加载预览访问权限
+Could not open key storage	无法打开密钥存储
+Could not open your browser	无法打开你的浏览器
+Could not read a clone folder	无法读取克隆文件夹
+Could not read this presentation	无法读取此演示文稿
+Could not read this slide	无法读取此幻灯片
+Could not remove device	无法移除设备
+Could not remove the due date	无法移除截止日期
+Could not rename the issue	无法重命名此问题
+Could not reopen the issue	无法重新打开此问题
+Could not save GitHub comments	无法保存 GitHub 评论
+Could not send comments	无法发送评论
+Could not set the due date	无法设置截止日期
+Could not unsettle	无法取消静置
+Could not update thread settings	无法更新线程设置
+Could not withdraw access to personal data	无法撤销对个人数据的访问
+Couldn't load files	无法加载文件
+Couldn't load matches	无法加载匹配项
+Couldn't load more files	无法加载更多文件
+Couldn't load the full conversation	无法加载完整对话
+Couldn't open the canvas	无法打开画布
+Created and started	已创建并启动
+Created folder	已创建文件夹
+Created goal	已创建目标
+Creating automation	正在创建自动化
+Creating folder	正在创建文件夹
+Creating goal	正在创建目标
+Creating tag	正在创建标签
+Credentials rejected	凭据被拒绝
+Custom budget	自定义预算
+Custom limit in GB	自定义上限（GB）
+Data, persistence & sync	数据、持久化与同步
+Default size	默认大小
+Delete page	删除页面
+Deleted branch	已删除分支
+Deleted label	已删除标签
+Deleted state	已删除状态
+Deleting automation	正在删除自动化
+Deleting branch	正在删除分支
+Deleting folder	正在删除文件夹
+Deleting label	正在删除标签
+Deleting state	正在删除状态
+Deleting tag	正在删除标签
+Deployment: dev	部署：dev
+Desktop app unavailable	桌面应用不可用
+Device not paired for this org	此设备未为此组织配对
+Device reconnected	设备已重新连接
+Device removed	设备已移除
+Disabled issues	已禁用问题
+Disabled snapshots	已禁用快照
+Disabling snapshots	正在禁用快照
+Discard and close	放弃并关闭
+Don't have the app?	还没有应用？
+Done when	完成条件
+Download it to open it with the password	下载后使用密码打开
+Draft pull requests cannot auto-merge	草稿拉取请求无法自动合并
+Drive storage	Drive 存储
+Due next week	下周到期
+Due this month	本月到期
+Due this week	本周到期
+Due tomorrow	明天到期
+Edit memory	编辑记忆
+Edited image	已编辑图片
+Editing image	正在编辑图片
+Embedded content	嵌入内容
+Embedded object	嵌入对象
+Enabled issues	已启用问题
+Enabled snapshots	已启用快照
+Enabling snapshots	正在启用快照
+Ended the turn	已结束回合
+Ending the turn	正在结束回合
+Enter a pattern or remove the filter	输入模式或移除筛选
+Enter a valid pattern	输入有效模式
+Enter a whole number of at least 1	输入至少为 1 的整数
+Enter amount	输入金额
+Enter instructions	输入指令
+Enter one of the recovery codes you saved	输入你保存的恢复代码之一
+Enter your password	输入密码
+Est. value	估算值
+Everything, e2e included	全部，包括端到端测试
+Explanations and checks that found no issue	未发现问题的说明与检查
+Exposed apps	已公开的应用
+Extend what Capy can do with your tools	用你的工具扩展 Capy 的能力
+Fetched refs	已获取引用
+Fetching next region	正在获取下一个区域
+Fetching refs	正在获取引用
+Filed issue	已提交问题
+Filing issue	正在提交问题
+Final balance	最终余额
+Finding Canvas sections	正在查找 Canvas 区块
+Finding files	正在查找文件
+Finding files in	正在查找文件于
+Finish the changes to test them	完成更改以进行测试
+First connected	首次连接
+Flushed webhook batch	已刷新 Webhook 批次
+Flushing webhook batch	正在刷新 Webhook 批次
+Folder is linked from another device	文件夹已从另一台设备链接
+Folder is not served by the device daemon	文件夹未由设备守护进程提供
+Follow-up model	后续模型
+Follow-up model managed by Capy	后续模型由 Capy 管理
+Follow-up reasoning	后续推理强度
+Follow-up tier	后续层级
+Fork with summary	带摘要分叉
+Found Canvas sections	已找到 Canvas 区块
+Found files	已找到文件
+Found files in	已找到文件于
+Free models only	仅免费模型
+Free models with ads thread limit	免费模型含广告线程限制
+Free, supported by ads	免费，由广告支持
+Full HD	全高清
+Generated image	已生成图片
+Generating image	正在生成图片
+GitHub comments	GitHub 评论
+GitHub connection canceled	GitHub 连接已取消
+Go to content this preview cannot draw	转到此预览无法绘制的内容
+Got disconnected during reconnection attempt	在重连尝试期间断开连接
+Got disconnected without active agent present	在没有活动代理的情况下断开连接
+Guest kernel	客户机内核
+Guest runs	客户机运行
+Hand over cancelled	交接已取消
+Hand over declined	交接被拒绝
+Hard stop when reached	达到时硬停止
+Hardware VM	硬件虚拟机
+Hardware VM per pod	每个 Pod 一台硬件虚拟机
+Hardware VM, minimal devices	硬件虚拟机，最少设备
+Hardware VM, more devices	硬件虚拟机，更多设备
+Held revokes were not posted	暂缓的撤销未发布
+Hide the legacy label first	先隐藏旧版标签
+Hide them again	再次隐藏它们
+Hide tracked changes	隐藏修订
+Hold for now	暂时保留
+Hold the page back for another round	暂缓页面以进行下一轮
+Host kernel	主机内核
+How it is measured	如何计量
+Humans only	仅人类
+If it stopped, Capy is restarting it	如果它停止了，Capy 正在重启它
+Ignored files and untracked files over 2 MiB	已忽略的文件和超过 2 MiB 的未跟踪文件
+Imported from	导入自
+In flight	进行中
+Inspected desktop	已检查桌面
+Inspecting desktop	正在检查桌面
+Install queued on phone	已在手机上排队安装
+Installed on phone	已安装在手机上
+Installed, no repositories selected yet	已安装，尚未选择仓库
+Installed, not linked here yet	已安装，尚未在此链接
+Installing dependencies	正在安装依赖
+Installing on phone	正在手机上安装
+Isolation boundary	隔离边界
+Issue actions	问题操作
+Issue file	问题文件
+Issues are now off	问题现已关闭
+Issues to investigate	待调查的问题
+Jump to	跳转到
+Keep the current limits	保留当前上限
+Kept to chain	保留在链中
+Largest diff	最大差异
+Launch without limit	不设上限启动
+Leads parked	线索已搁置
+Left the crew of	离开了以下团队
+Limits are not loaded	上限未加载
+Limits changed	上限已更改
+Limits did not load	上限未加载
+Link pull request	链接拉取请求
+Link thread	链接线程
+Listed automations	已列出自动化
+Listed branches	已列出分支
+Listed CI runs	已列出 CI 运行
+Listed drive share links	已列出 Drive 分享链接
+Listed folders	已列出文件夹
+Listed machines	已列出机器
+Listed ports	已列出端口
+Listed projects	已列出项目
+Listed Sentry events	已列出 Sentry 事件
+Listed Slack channels	已列出 Slack 频道
+Listed snapshots	已列出快照
+Listed tags	已列出标签
+Listed tracked files	已列出跟踪的文件
+Listed tree	已列出目录树
+Listed webhook batches	已列出 Webhook 批次
+Listing automations	正在列出自动化
+Listing branches	正在列出分支
+Listing CI runs	正在列出 CI 运行
+Listing drive share links	正在列出 Drive 分享链接
+Listing folders	正在列出文件夹
+Listing machines	正在列出机器
+Listing ports	正在列出端口
+Listing Sentry events	正在列出 Sentry 事件
+Listing Slack channels	正在列出 Slack 频道
+Listing snapshots	正在列出快照
+Listing tags	正在列出标签
+Listing tracked files	正在列出跟踪的文件
+Listing tree	正在列出目录树
+Listing webhook batches	正在列出 Webhook 批次
+Load failed	加载失败
+Loading chart	正在加载图表
+Loading machine limits	正在加载机器上限
+Loading models	正在加载模型
+Loading thread	正在加载线程
+Looked for	已查找
+Looking up	正在查找
+Looking up tool docs	正在查找工具文档
+Lowest severity to post	要发布的最低严重级别
+Machine hosting hold	机器托管暂停
+Machine limits did not load	机器上限未加载
+Machine not starting	机器未启动
+Manage repository access	管理仓库访问权限
+Managed worktrees	托管工作树
+Managing worktrees	正在管理工作树
+Marking ready for review	正在标记为可审查
+Merge rate	合并率
+Merge-conflict max thread age in days	合并冲突线程最长保留天数
+Message ID copied	消息 ID 已复制
+Message text wasn't saved	消息文本未保存
+Message thread	消息线程
+Message too large (can send a maximum of	消息过大（最多可发送
+Meta line	元信息行
+Microphone permission denied	麦克风权限被拒绝
+Minimum severity	最低严重级别
+Missing permissions	缺少权限
+Monthly spend limit reached	已达到每月支出上限
+Needs reconnect	需要重新连接
+Needs sign-in	需要登录
+Next step	下一步
+Next version	下一版本
+No access	无访问权限
+No CI checks reported	未报告 CI 检查
+No command	无命令
+No credits	无额度
+No folders for this project	此项目没有文件夹
+No issues need you	没有需要你处理的问题
+No machine cap	无机器上限
+No matches in recent files	最近文件中没有匹配项
+No matches yet	还没有匹配项
+No matching remote	没有匹配的远程
+No matching values	没有匹配的值
+No organization machine capacity	没有组织机器容量
+No passkey was created	未创建通行密钥
+No passkey was used	未使用通行密钥
+No preview for this chart type	此图表类型没有预览
+No project repositories found in that folder	该文件夹中未找到项目仓库
+No review needed	无需审查
+No side threads yet	还没有侧边线程
+No slides in this presentation	此演示文稿中没有幻灯片
+No values	没有值
+None of these	这些都不是
+Not in organization catalog	不在组织目录中
+Not in this Captain's artifacts yet	还不在此 Captain 的产物中
+Not in this Captain's drive yet	还不在此 Captain 的 Drive 中
+Nothing is listening	没有服务在监听
+Nothing is saved until you press Save	按下保存前不会保存任何内容
+Nothing is spent until you launch	启动前不会产生任何费用
+Off, no thread can use its tools	关闭，任何线程都无法使用其工具
+Office file previews	Office 文件预览
+Offline, never seen	离线，从未见过
+On hold	已暂停
+One-line install	单行安装
+Open a tab	打开标签页
+Open as its own thread	作为独立线程打开
+Open Capy on	在以下位置打开 Capy
+Open GitHub thread	打开 GitHub 线程
+Open the thread	打开线程
+Opened on phone	已在手机上打开
+Opening on phone	正在手机上打开
+Opening the desktop	正在打开桌面
+Opening the preview	正在打开预览
+Opening the terminal	正在打开终端
+Orchestrator logs	编排器日志
+Order total	订单总额
+Other findings stay in Capy	其他发现保留在 Capy 中
+Owner, unsubscribed	所有者，已取消订阅
+Packed files	已打包文件
+Packing files	正在打包文件
+Page deleted	页面已删除
+Page not found	页面未找到
+Pair a computer first	先配对一台电脑
+Pairing broken	配对已损坏
+Pairing revoked	配对已撤销
+Pane connection	面板连接
+Parent folder	父文件夹
+Participant disconnected	参与者已断开连接
+Past month	过去一个月
+Past week	过去一周
+Paste PR numbers	粘贴 PR 编号
+Pause and resume	暂停与恢复
+People with access	有访问权限的人
+Per finding	每项发现
+Per month	每月
+Per year	每年
+Personal default	个人默认
+Phone added to this thread	手机已添加到此线程
+Pick another folder	选择其他文件夹
+Pick folder	选择文件夹
+Plans, BYOK, and free	套餐、BYOK 和免费
+Possible risks to verify	待验证的可能风险
+Post every issue	发布所有问题
+Post Medium and High issues	发布中和高严重级别问题
+Post only High issues	仅发布高严重级别问题
+Previewed UI plugin	已预览 UI 插件
+Previewing UI plugin	正在预览 UI 插件
+Previous version	上一版本
+Private projects	私有项目
+Private to this thread	仅此线程可见
+Process ended	进程已结束
+Proposed a hand-off	已提议交接
+Proposing a hand-off	正在提议交接
+Pull guide review	拉取指南审查
+Pull requests by day	按天统计的拉取请求
+Pull requests this thread opens show up here	此线程打开的拉取请求会显示在这里
+Pull requests your crew opens show up here	你的团队打开的拉取请求会显示在这里
+Pulled changes	已拉取更改
+Pulling changes	正在拉取更改
+Putting phone to sleep	正在让手机休眠
+Queried GitHub	已查询 GitHub
+Raise or remove the spend limit to resume	提高或移除支出上限以恢复
+Ran a shell script	运行了 shell 脚本
+Re-request review	重新请求审查
+Re-review requested at	重新审查请求于
+Read a file	读取了文件
+Read appearance	读取了外观设置
+Read CI run	读取了 CI 运行
+Read comments on	读取了以下内容的评论
+Read commit	读取了提交
+Read environment	读取了环境
+Read findings on	读取了以下内容的发现
+Read from GitHub	从 GitHub 读取
+Read git log	读取了 git 日志
+Read mobile build logs	读取了移动构建日志
+Read phone logs	读取了手机日志
+Read Sentry issue	读取了 Sentry 问题
+Read snapshot build	读取了快照构建
+Read themes in review	读取了审查中的主题
+Read-only dependency access	只读依赖访问
+Read-only tools	只读工具
+Reading a file	正在读取文件
+Reading appearance	正在读取外观设置
+Reading CI run	正在读取 CI 运行
+Reading comments on	正在读取以下内容的评论
+Reading commit	正在读取提交
+Reading environment	正在读取环境
+Reading findings on	正在读取以下内容的发现
+Reading from GitHub	正在从 GitHub 读取
+Reading git log	正在读取 git 日志
+Reading layout	正在读取布局
+Reading mobile build logs	正在读取移动构建日志
+Reading phone logs	正在读取手机日志
+Reading snapshot build	正在读取快照构建
+Reading themes in review	正在读取审查中的主题
+Reading values	正在读取值
+Recently opened	最近打开
+Recorded a sample of	记录了以下内容的样本
+Recorded customer problem	记录了客户问题
+Recorded GTM decision	记录了 GTM 决策
+Recorded theme review	记录了主题审查
+Recording a sample of	正在记录以下内容的样本
+Recording customer problem	正在记录客户问题
+Recording GTM decision	正在记录 GTM 决策
+Recording theme review	正在记录主题审查
+Refused: Subagent 3 has no machine attached	已拒绝：子代理 3 未附加机器
+Registration refused	注册被拒绝
+Remote https	远程 https
+Remove all	全部移除
+Remove limits	移除上限
+Removed files	已移除文件
+Removed GPU	已移除 GPU
+Removed Windows machine	已移除 Windows 机器
+Removing files	正在移除文件
+Removing GPU	正在移除 GPU
+Removing own reaction	正在移除自己的回应
+Removing phone	正在移除手机
+Removing Windows machine	正在移除 Windows 机器
+Renamed folder	已重命名文件夹
+Renamed tag	已重命名标签
+Renaming folder	正在重命名文件夹
+Renaming tag	正在重命名标签
+Reopened review thread on	重新打开了以下内容的审查线程
+Reopening review thread on	正在重新打开以下内容的审查线程
+Reordered states	已重新排序状态
+Reordering states	正在重新排序状态
+Replace value	替换值
+Replaced machine	已替换机器
+Replaced phone	已替换手机
+Replacing machine	正在替换机器
+Replacing phone	正在替换手机
+Replied on	回复于
+Replied to comment on	回复了以下内容的评论
+Replying on	正在回复于
+Replying to	正在回复
+Replying to comment on	正在回复以下内容的评论
+Report a sign-in change	报告登录变更
+Reported back	已回报
+Reporting back	正在回报
+Reran CI	重新运行了 CI
+Rerunning CI	正在重新运行 CI
+Resize panes side by side	并排调整面板大小
+Resize stacked panes	调整堆叠面板大小
+Resolved git refs	已解析 git 引用
+Resolved review thread on	解决了以下内容的审查线程
+Resolving git refs	正在解析 git 引用
+Retired shared memory	已停用共享内存
+Retiring shared memory	正在停用共享内存
+Review the changes and allow access again	查看更改并再次允许访问
+Revised visual	已修改视觉稿
+Run GPU workloads	运行 GPU 工作负载
+Running apps, terminals and browser sessions	正在运行应用、终端和浏览器会话
+Runs start at the set time	运行在设定时间开始
+Runs this thread on your own computer	在你自己的电脑上运行此线程
+Sandbox runtime	沙盒运行时
+Save to test these changes	保存以测试这些更改
+Saved memory	已保存记忆
+Saved plugin	已保存插件
+Saved settings	已保存设置
+Saved setup from file	已从文件保存初始化
+Saved, not sent yet. Click to unsave	已保存，尚未发送。点击取消保存
+Saving memory	正在保存记忆
+Saving plugin	正在保存插件
+Saving setup from file	正在从文件保存初始化
+Scan a folder	扫描文件夹
+Scan another folder	扫描其他文件夹
+Screen & System Audio Recording	屏幕与系统音频录制
+Search subagents, PRs and tabs	搜索子代理、PR 和标签页
+Search threads, goals, PRs and tabs	搜索线程、目标、PR 和标签页
+Searched the marketplace	已搜索市场
+Selected docks only	仅所选 Dock
+Selected no memory topics	未选择记忆主题
+Selecting memory topics	正在选择记忆主题
+Server-sent events	服务器发送事件
+Service user default	服务用户默认
+Service-user description	服务用户描述
+Service-user description saved	服务用户描述已保存
+Service-user ID	服务用户 ID
+Service-user role changed	服务用户角色已更改
+Session ended	会话已结束
+Set up repositories	设置仓库
+Setting minimum severity	正在设置最低严重级别
+Settle idle threads	静置空闲线程
+Settle when pull requests are done	拉取请求完成时静置
+Settling is your choice	是否静置由你决定
+Show hidden rows and columns	显示隐藏的行和列
+Show thumbnails	显示缩略图
+Show tracked changes	显示修订
+Sibling file	同级文件
+Sign in first	请先登录
+Sign in with another account	使用其他账户登录
+Sign-in failed	登录失败
+Signal connection aborted	信号连接已中止
+Skill file replaced with Capy's copy	技能文件已替换为 Capy 的副本
+Slack default	Slack 默认
+Slack emoji	Slack 表情
+Slack or Linear	Slack 或 Linear
+Slack users	Slack 用户
+Smallest diff	最小差异
+Some messages could not be read	部分消息无法读取
+Sorry, got pulled away. I'm here now	抱歉，刚才有事离开。我现在回来了
+Spend, all sources	支出，所有来源
+Split, narrow pane	拆分，窄面板
+Staged changes	已暂存的更改
+Staging changes	正在暂存更改
+Standing limits removed	已移除常设上限
+Standing renewal	常设续期
+Start & send in Slack	在 Slack 中开始并发送
+Start no goal and keep the current limits	不启动目标并保留当前上限
+Start no goals and keep the current limits	不启动目标并保留当前上限
+Starting a snapshot build	正在启动快照构建
+Starting a snapshot test build	正在启动快照测试构建
+Stashed changes	已贮藏的更改
+Stashing changes	正在贮藏更改
+State, races & lifecycle	状态、竞态与生命周期
+Still missing	仍然缺失
+Stop, the staging deploy is still going	停止，预发布部署仍在进行
+Stopped a process	已停止进程
+Stopped mobile device	已停止移动设备
+Stopping a process	正在停止进程
+Stopping mobile device	正在停止移动设备
+Submitted review	已提交审查
+Submitting review	正在提交审查
+Suggesting from Explore	正在从 Explore 推荐
+Superseded by a newer push	已被更新的推送取代
+Switched model on	已切换模型于
+Switched to Capy credits	已切换到 Capy 额度
+Switching model on	正在切换模型于
+Take back	收回
+Team board	团队看板
+Template upload	模板上传
+Terminal changed during text capture	文本捕获期间终端已更改
+Terminal is not initialized	终端未初始化
+Terminal output	终端输出
+Test Android apps	测试 Android 应用
+Test changes	测试更改
+Test could not run	测试无法运行
+Test iOS apps	测试 iOS 应用
+Testing the saved settings	正在测试已保存的设置
+Testing your changes	正在测试你的更改
+That emoji can't be used as a reaction	该表情不能用作回应
+The agent can also use	代理还可以使用
+The archived thread's grant was not revoked	已归档线程的授权未被撤销
+The canvas shows your own Paper session	画布显示你自己的 Paper 会话
+The Captain's written view is put away	Captain 的书面视图已收起
+The computer confirmed another key	电脑确认了另一个密钥
+The computer sent no confirmation	电脑未发送确认
+The device could not run this action	设备无法执行此操作
+The machine can't start	机器无法启动
+The machine isn't serving a terminal	机器未提供终端
+The machine stopped responding	机器停止响应
+The other device sent an unreadable answer	另一台设备发送了无法读取的应答
+The page did not come back	页面未返回
+The page did not delete	页面未删除
+The reaction did not send	回应未发送
+The reaction was not removed	回应未被移除
+The saved settings	已保存的设置
+The server listed no tools	服务器未列出任何工具
+The view did not come back	视图未返回
+The view did not reset	视图未重置
+This browser could not sign	此浏览器无法签名
+This Captain has no crew or machines yet	此 Captain 还没有团队或机器
+This Captain's crew machines	此 Captain 的团队机器
+This chart could not be read	无法读取此图表
+This command has no terminal to open	此命令没有可打开的终端
+This command's terminal is not available	此命令的终端不可用
+This device cannot sign	此设备无法签名
+This device has no usable key	此设备没有可用的密钥
+This goal is not available	此目标不可用
+This move needs credits or a plan	此移动需要额度或套餐
+This page was deleted	此页面已被删除
+This preview was unpublished	此预览已取消发布
+This project	此项目
+This service user's cloud machines	此服务用户的云机器
+Thread grant	线程授权
+Threads across the organization	整个组织的线程
+Tightened limits on	收紧了以下对象的上限
+Tightening limits on	正在收紧以下对象的上限
+Time range	时间范围
+Triggered automation	已触发自动化
+Triggering automation	正在触发自动化
+Two-step sign-in on desktop	桌面端两步登录
+Two-step verification added	已添加两步验证
+Unarchive the Captain to adjust its limits	取消归档 Captain 以调整其上限
+Undoing minimum severity changes	正在撤销最低严重级别更改
+Unknown style:	未知样式：
+Unrecognized configuration shape	无法识别的配置结构
+Untitled project	未命名项目
+Updated appearance	已更新外观设置
+Updated goal	已更新目标
+Updated label	已更新标签
+Updated machine	已更新机器
+Updated profile	已更新个人资料
+Updated state	已更新状态
+Updated todos	已更新待办
+Updating appearance	正在更新外观设置
+Updating automation	正在更新自动化
+Updating goal	正在更新目标
+Updating label	正在更新标签
+Updating machine	正在更新机器
+Updating profile	正在更新个人资料
+Updating state	正在更新状态
+Updating todos	正在更新待办
+Use plain colors for text and background	文本和背景使用纯色
+Use your passkey to confirm	使用通行密钥确认
+Used phone	使用了手机
+User ended conversation	用户结束了对话
+Using phone	正在使用手机
+View limits	查看上限
+View reset to default	视图已重置为默认
+Waited for	等待了
+Waiting for a slot	正在等待空闲名额
+Waiting on crew	正在等待团队
+Waking the machine and preparing the app	正在唤醒机器并准备应用
+Watched CI run	已监视 CI 运行
+Watched for	已监视
+Watching CI run	正在监视 CI 运行
+Watching for	正在监视
+Web and desktop	网页与桌面
+What moved the number	什么改变了这个数字
+Whole-reply controls	整条回复控制
+Withdraw access	撤销访问
+Withdraw access to your data?	撤销对你数据的访问？
+Withdrew dock access to personal data	撤销了 Dock 对个人数据的访问
+Won't move, and won't be available afterwards	不会移动，之后也将不可用
+Workspace state is not transferable:	工作区状态不可转移：
+Yearly cost by plan	按套餐统计的年度费用
+You stay the owner until then	在此之前你仍是所有者
+You, Capy co-author	你，Capy 共同作者
+You're in another organization now	你现在位于另一个组织
+Your changes	你的更改
+Your machines	你的机器
+Your own Linux kernel	你自己的 Linux 内核
+Your session expired. Sign in again.	你的会话已过期。请重新登录。

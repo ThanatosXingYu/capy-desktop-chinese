@@ -35,7 +35,7 @@ Code language	代码语言
 Search languages	搜索语言
 Install GitHub app	安装 GitHub 应用
 Could not start the GitHub installation	无法启动 GitHub 安装
-Install the app to give Capy your repositories, pull requests, CI, and review callbacks	安装应用以让 Capy 访问你的仓库、拉取请求、CI 和评审回调
+Install the app to give Capy your repositories, pull requests, CI, and review callbacks	安装应用以让 Capy 访问你的仓库、拉取请求、CI 和审查回调
 Account actions	账户操作
 Could not start the dependency reader installation	无法启动依赖读取器安装
 Could not start the secondary app installation	无法启动辅助应用安装
@@ -48,7 +48,7 @@ Disconnect workspace app?	断开工作区应用？
 Disconnect workspace app	断开工作区应用
 Members lose access to the repositories of every linked account	成员将失去对所有关联账户仓库的访问权限
 Disconnect dependency reader	断开依赖读取器
-Project setup stops reading private dependency repositories	项目设置将停止读取私有依赖仓库
+Project setup stops reading private dependency repositories	项目初始化将停止读取私有依赖仓库
 Disconnect secondary app	断开辅助应用
 Repository reads stop falling back when the workspace app is rate limited	当工作区应用被限流时，仓库读取将停止回退
 an unavailable installation	不可用的安装
@@ -392,7 +392,7 @@ Add one, and turbo on its machines reads your team's Remote Cache	添加一个�
 Its machines lose their Remote Cache login within 30 minutes	其机器会在 30 分钟内失去 Remote Cache 登录
 your policy in Vercel stays	你在 Vercel 中的策略会保留
 Checked from a machine	从机器检查
-Setup steps	设置步骤
+Setup steps	初始化步骤
 Reading cloud credentials	正在读取云凭据
 Project not found	未找到项目
 Check failed	检查失败
@@ -407,7 +407,7 @@ From Capy credits	来自 Capy 额度
 Not billed	未计费
 Nothing billed by Capy in selected period	所选期间 Capy 未计费任何内容
 Nothing ran on your own plans or keys in selected period	所选期间没有在你的套餐或密钥上运行任何内容
-No tokens in selected period	所选期间没有令牌
+No tokens in selected period	所选期间没有 Token
 Plan and purchased credits	套餐和购买的额度
 Manage billing	管理账单
 Threads on Capy models switch to Particle-1 at no charge	使用 Capy 模型的线程会免费切换到 Particle-1
@@ -434,7 +434,7 @@ Plan allowance	套餐额度
 Breakdown view	明细视图
 Rank members by	成员排序依据
 Sort threads	线程排序
-Model tokens on every route: Capy credits, plans, and API keys	所有路由上的模型令牌：Capy 额度、套餐和 API 密钥
+Model tokens on every route: Capy credits, plans, and API keys	所有路由上的模型 Token：Capy 额度、套餐和 API 密钥
 Total billed is what the org actually pays: model, image, and machine spend on Capy credits	总账单是组织实际支付的金额：模型、图片和机器在 Capy 额度上的支出
 Cloud Macs use	云 Mac 使用
 machine minutes per minute, then cost $	机器分钟/分钟，然后费用 $
@@ -541,9 +541,9 @@ None observed	未观察到
 Could not load merged pull requests by tool	无法加载按工具统计的已合并拉取请求
 Merged pull requests by tool are temporarily unavailable	按工具统计的已合并拉取请求暂时不可用
 Tools in this chart	此图表中的工具
-merged in the counted repositories. Tools come from GitHub reviews, comments, pull request and commit authors, and co-author trailers; skipped, quota, and trial notices do not count	在统计的仓库中合并。工具来自 GitHub 评审、评论、拉取请求和提交作者以及共同作者尾注；跳过、配额和试用通知不计入
+merged in the counted repositories. Tools come from GitHub reviews, comments, pull request and commit authors, and co-author trailers; skipped, quota, and trial notices do not count	在统计的仓库中合并。工具来自 GitHub 审查、评论、拉取请求和提交作者以及共同作者尾注；跳过、配额和试用通知不计入
 CI failures	CI 失败
-Capy review findings	Capy 评审发现的问题
+Capy review findings	Capy 审查发现的问题
 Feedback loops are temporarily unavailable	反馈循环暂时不可用
 No feedback loops in selected period	所选期间没有反馈循环
 Agent hours are temporarily unavailable	代理小时数暂时不可用
@@ -634,7 +634,7 @@ Coverage is indeterminate right now, try again	目前无法确定覆盖范围，
 Could not add the repository	无法添加仓库
 Could not remove the repository	无法移除仓库
 Dependency repositories	依赖仓库
-Private repositories setup fetches read-only through the dependency reader app	私有仓库设置通过依赖读取器应用以只读方式获取
+Private repositories setup fetches read-only through the dependency reader app	私有仓库初始化通过依赖读取器应用以只读方式获取
 Could not load the dependency repositories, refresh to retry	无法加载依赖仓库，刷新以重试
 No dependency repositories	没有依赖仓库
 Add dependency repository	添加依赖仓库
@@ -666,7 +666,7 @@ Open dashboard	打开仪表板
 Capy checks Revyl every few seconds and connects on its own once an admin approves	Capy 每隔几秒检查 Revyl，管理员批准后会自动连接
 Check with the admin, then send a new approval request	与管理员确认，然后发送新的批准请求
 A new request sends the admin a fresh link	新请求会向管理员发送新链接
-Setup needs Capy support (reference	设置需要 Capy 支持（参考
+Setup needs Capy support (reference	初始化需要 Capy 支持（参考
 An admin turned mobile off; agents cannot start builds or device sessions until it is turned back on	管理员已关闭移动端；在重新开启之前，代理无法启动构建或设备会话
 Disconnect Revyl	断开 Revyl
 Could not ask Revyl for approval	无法向 Revyl 请求批准
@@ -841,18 +841,18 @@ The slug of the team that owns the Remote Cache	拥有 Remote Cache 的团队的
 Vercel team slug	Vercel 团队 slug
 The request appears once the step above is filled	填写上述步骤后会出现请求
 Signs in to Vercel with a test token and confirms the cache is read-only	使用测试令牌登录 Vercel 并确认缓存为只读
-Could not save the setup	无法保存设置
+Could not save the setup	无法保存初始化
 Runs once on a fresh machine and while baking a snapshot; the snapshot keeps its result	在新机器上和烘焙快照时运行一次；快照会保留其结果
 Runs when a restored machine's checkout moved to a newer commit	当恢复的机器检出移动到较新提交时运行
 Add startup entry	添加启动项
 Runs on every boot in order, each in its own terminal session, ready when it exits 0 or its port listens	每次启动时按顺序运行，各自在独立的终端会话中，退出码为 0 或端口监听时视为就绪
 Add command	添加命令
 Launched on demand by name, from the thread or by Capy, each in its own terminal session	按名称按需启动，可在线程中或由 Capy 启动，各自在独立的终端会话中
-Setup saved	设置已保存
-Could not save the Setup	无法保存设置
+Setup saved	初始化已保存
+Could not save the Setup	无法保存初始化
 Read from the repository	从仓库读取
 , change the file to edit it	，更改文件以编辑
-the Setup	设置
+the Setup	初始化
 Reload to rebase your edits onto it, they stay in the editor	重新加载以将你的编辑变基到其上，编辑会保留在编辑器中
 No startup entries	没有启动项
 No commands	没有命令
@@ -955,10 +955,10 @@ Open to anyone	对任何人开放
 Open the link to anyone?	将链接开放给任何人？
 No sign-in needed	无需登录
 Only you can open this link	只有你可以打开此链接
-Members who can see this drive can open it	能看到此驱动器的成员可以打开
+Members who can see this drive can open it	能看到此 Drive 的成员可以打开
 Anyone with the link can open it, no account needed	任何拥有链接的人都可以打开，无需账户
 Save the file before sharing it	共享前请保存文件
-You cannot share from this drive	你无法从此驱动器共享
+You cannot share from this drive	你无法从此 Drive 共享
 Could not change who can open the link	无法更改谁可以打开链接
 Link removed	链接已移除
 Could not remove the link	无法移除链接
@@ -966,7 +966,7 @@ Could not create a link	无法创建链接
 Sharing unavailable	共享不可用
 Clipboard unavailable	剪贴板不可用
 Shared with anyone with the link	已与任何拥有链接的人共享
-Shared with members who can see this drive	已与能看到此驱动器的成员共享
+Shared with members who can see this drive	已与能看到此 Drive 的成员共享
 Link not created	未创建链接
 Use a passkey	使用通行密钥
 Use your authenticator app	使用你的身份验证器应用

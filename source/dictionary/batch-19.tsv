@@ -24,7 +24,7 @@ Could not send the variables	无法发送变量
 On this thread	在此线程上
 Sent to this thread's machines now	已立即发送到此线程的机器
 Saved to the project for every thread and sent here now	已保存到项目供每个线程使用，并立即发送到这里
-Open in Setup	在设置中打开
+Open in Setup	在初始化中打开
 You wrote	你写了
 Permission request	权限请求
 Could not deny access	无法拒绝访问
@@ -100,7 +100,7 @@ Forked with a summary from	分叉并附带摘要自
 Handed off to cloud	已交接给云端
 Device offline, handed off to cloud	设备离线，已交接给云端
 Capy moved the workspace to cloud	Capy 将工作区移至云端
-Reviewing push e33254e	正在评审推送 e33254e
+Reviewing push e33254e	正在审查推送 e33254e
 Promoted to Captain as Platform	已提升为 Captain：Platform
 Joined the crew of	加入了团队：
 Machine reconnected	机器已重新连接
@@ -146,7 +146,7 @@ Your Codex connection needs reconnecting: young@example.com, Self Serve Business
 mch_fixture_primary stopped responding while the suite was running	mch_fixture_primary 在测试套件运行时停止响应
 The subscription serving this model is out of usage.	为此模型提供服务的订阅用量已耗尽。
 The connected subscription plan does not include this model.	已连接的订阅套餐不包含此模型。
-2 files (3.4 GB) in the captain-marine drive are not saved to Capy Drive because each is over the 1 GB per-file limit: renders/launch-cut.mov, renders/launch-raw.mov	captain-marine 驱动器中的 2 个文件（3.4 GB）未保存到 Capy Drive，因为每个文件都超过 1 GB 的单文件限制：renders/launch-cut.mov、renders/launch-raw.mov
+2 files (3.4 GB) in the captain-marine drive are not saved to Capy Drive because each is over the 1 GB per-file limit: renders/launch-cut.mov, renders/launch-raw.mov	captain-marine Drive 中的 2 个文件（3.4 GB）未保存到 Capy Drive，因为每个文件都超过 1 GB 的单文件限制：renders/launch-cut.mov、renders/launch-raw.mov
 Credentials missing on this machine	此机器缺少凭据
 Capy keeps retrying	Capy 会继续重试
 Commands that need them may fail until they're back	需要它们的命令在恢复之前可能会失败
@@ -184,11 +184,11 @@ Workspace move to cloud fails after restore	恢复后工作区移至云端失败
 The deploy script needs your Google Cloud login; sign in here and Capy picks up once the command exits	部署脚本需要你的 Google Cloud 登录；在此登录，命令退出后 Capy 会继续
 Sign in to npm and enter the one-time code from your authenticator	登录 npm 并输入身份验证器的一次性代码
 Turned off	已关闭
-Needs setup	需要设置
+Needs setup	需要初始化
 Needs update	需要更新
 Not moved	未移动
 Not updated	未更新
-Setup changed	设置已更改
+Setup changed	初始化已更改
 Chosen when you review	审查时选择
 The model wrote this value; it is shown in full	模型写入了此值；完整显示
 Available in	可用于
@@ -196,12 +196,12 @@ Kept as it is, no key to enter	保持原样，无需输入密钥
 Thread machines	线程机器
 No authentication	无身份验证
 Connection details	连接详情
-Current setup	当前设置
+Current setup	当前初始化
 Review MCP settings	审查 MCP 设置
 Review and connect	审查并连接
 View MCP settings	查看 MCP 设置
 View server	查看服务器
-Finishing setup	正在完成设置
+Finishing setup	正在完成初始化
 Remote server	远程服务器
 The Linear MCP server lets Capy read and update issues from this thread	Linear MCP 服务器允许 Capy 从此线程读取和更新问题
 The organization's account	组织的账户
@@ -228,9 +228,9 @@ Secrets are sealed on save and passed as plaintext only to this process	密钥�
 Secure values are encrypted and sent only while using this server	安全值会加密，仅在使用此服务器时发送
 MCP guide	MCP 指南
 another project	另一个项目
-Could not close MCP setup	无法关闭 MCP 设置
-Could not complete MCP setup	无法完成 MCP 设置
-Could not retry MCP setup	无法重试 MCP 设置
+Could not close MCP setup	无法关闭 MCP 初始化
+Could not complete MCP setup	无法完成 MCP 初始化
+Could not retry MCP setup	无法重试 MCP 初始化
 Tools and skills are listed when you review	审查时会列出工具和技能
 No MCP servers	没有 MCP 服务器
 View plugin	查看插件
@@ -247,7 +247,7 @@ The skill-creator plugin teaches Capy to write and test new skills for this team
 Changed since it was proposed	自提议后已更改
 Could not load this request	无法加载此请求
 This request has expired	此请求已过期
-This setup is private	此设置为私有
+This setup is private	此初始化为私有
 This request is not available	此请求不可用
 Could not dismiss the request	无法关闭请求
 Could not restore the request	无法恢复请求
@@ -372,7 +372,7 @@ Cookies cleared	Cookie 已清除
 URL copied	URL 已复制
 Preview URL copied	预览 URL 已复制
 set up an automation that runs in this thread	设置在此线程中运行的自动化
-saved the Setup	保存了设置
+saved the Setup	保存了初始化
 started a snapshot build	启动了快照构建
 enabled snapshots	启用了快照
 disabled snapshots	禁用了快照
@@ -421,21 +421,21 @@ Context used	已用上下文
 Your plans & keys	你的套餐和密钥
 No model usage	没有模型用量
 This Captain	此 Captain
-Capy token fee	Capy 令牌费用
-Captain tokens	Captain 令牌
+Capy token fee	Capy Token 费用
+Captain tokens	Captain Token
 Captain charged	Captain 计费
 Charged by Capy	由 Capy 计费
 Usage view	用量视图
 crew threads omitted while crew totals are unavailable	团队总计不可用时省略团队线程
 No itemized Captain usage to display	没有可显示的 Captain 明细用量
 No direct Captain usage recorded	未记录直接的 Captain 用量
-Token types	令牌类型
+Token types	Token 类型
 Captain own usage (crew unavailable)	Captain 自身用量（团队不可用）
 One question	一个问题
 Or type an answer	或输入答案
 Changed project repositories	更改了项目仓库
 Restored project	恢复了项目
-Saved setup	保存了设置
+Saved setup	保存了初始化
 Set environment variables	设置了环境变量
 Removed environment variable	移除了环境变量
 Revealed environment variable	显示了环境变量
@@ -461,13 +461,13 @@ Transferred thread	转移了线程
 Demoted Captain	降级了 Captain
 Shared Captain template	共享了 Captain 模板
 Unpublished Captain template	取消发布了 Captain 模板
-Edited drive files	编辑了驱动器文件
-Restored drive version	恢复了驱动器版本
-Archived drive	归档了驱动器
-Unarchived drive	取消归档了驱动器
-Confirmed held drive deletions	确认了暂缓的驱动器删除
-Deleted more than 20 drive files from a device	从设备删除了超过 20 个驱动器文件
-Purged a deleted drive file name	清除了已删除的驱动器文件名
+Edited drive files	编辑了 Drive 文件
+Restored drive version	恢复了 Drive 版本
+Archived drive	归档了 Drive
+Unarchived drive	取消归档了 Drive
+Confirmed held drive deletions	确认了暂缓的 Drive 删除
+Deleted more than 20 drive files from a device	从设备删除了超过 20 个 Drive 文件
+Purged a deleted drive file name	清除了已删除的 Drive 文件名
 Changed auto-reload	更改了自动重新加载
 Changed receipt emails	更改了收据邮件
 Created automation	创建了自动化
@@ -536,23 +536,23 @@ Post investigate findings	发布调查发现
 Post notes	发布备注
 Post status check	发布状态检查
 Memory selection	记忆选择
-Review fork PRs	评审分叉 PR
+Review fork PRs	审查分叉 PR
 Conflict handling	冲突处理
 Conflict max thread age	冲突最大线程时长
 CI mode	CI 模式
 Title prompt	标题提示词
 Title triggers	标题触发器
-Token fee rate	令牌费率
+Token fee rate	Token 费率
 Credits fallback	额度回退
 Members can override fallback	成员可以覆盖回退
 Member credentials	成员凭据
 Model managed by Capy	模型由 Capy 管理
-Reviews own pulls	评审自己的拉取请求
+Reviews own pulls	审查自己的拉取请求
 Tailscale DNS	Tailscale DNS
 Snapshot repositories	快照仓库
 Auto reload	自动重新加载
 Reload threshold	重新加载阈值
-MCP setup update is too large for secure review	MCP 设置更新过大，无法进行安全审查
+MCP setup update is too large for secure review	MCP 初始化更新过大，无法进行安全审查
 Going back	正在后退
 Going forward	正在前进
 Went back	已后退
@@ -629,8 +629,8 @@ Uploading asset for	正在上传资源用于
 Uploaded asset for	已上传资源用于
 Updating findings on	正在更新发现于
 Updated findings on	已更新发现于
-Updating review thread on	正在更新评审线程于
-Updated review thread on	已更新评审线程于
+Updating review thread on	正在更新审查线程于
+Updated review thread on	已更新审查线程于
 Shared · Project	共享 · 项目
 Personal · This project	个人 · 此项目
 Personal · Across projects	个人 · 跨项目
@@ -661,7 +661,7 @@ Stop recording and keep text	停止录音并保留文本
 Processing voice input	正在处理语音输入
 Pasted as text	已作为文本粘贴
 Ask Capy about this	就此询问 Capy
-Leave a review	留下评审
+Leave a review	留下审查
 Add to prompt	添加到提示词
 Send to	发送到
 Send to Capy	发送给 Capy
@@ -697,7 +697,7 @@ Copy Mermaid source	复制 Mermaid 源码
 Could not find this file in the linked folder	在链接文件夹中找不到此文件
 No organization is selected	未选择组织
 PR #	PR #
-Review of	评审：
+Review of	审查：
 requested changes on	请求更改于
 Done pressed on	已按下完成于
 Running a script	正在运行脚本
@@ -715,10 +715,10 @@ Priority support and Slack Connect	优先支持和 Slack Connect
 Running machine memory the organization may hold at once, in GB	组织可同时持有的运行机器内存，单位 GB
 Running machine memory one service user may hold, in GB	一个服务用户可持有的运行机器内存，单位 GB
 The largest machine size the organization may start	组织可启动的最大机器大小
-Distinct file bytes the organization's drives may hold, and the most one drive may hold, in GB	组织驱动器可持有的不同文件字节数，以及单个驱动器可持有的最大值，单位 GB
-Days a replaced drive version stays restorable: every version for one day, then the 20 newest and one per day. The version before a delete of more than 20 paths stays 30 days, or this many when longer	被替换的驱动器版本可恢复的天数：所有版本保留一天，然后保留最新的 20 个和每天一个。删除超过 20 个路径之前的版本保留 30 天，若此值更长则按此值
-GB that only drive history may hold; over it the oldest daily versions go first	仅驱动器历史可持有的 GB 数；超出时最旧的每日版本先被移除
-Memory of the machine each pull request review boots, in GB: 4, 8, 16, 32, 64, or 128	每个拉取请求评审启动的机器内存，单位 GB：4、8、16、32、64 或 128
+Distinct file bytes the organization's drives may hold, and the most one drive may hold, in GB	组织 Drive 可持有的不同文件字节数，以及单个 Drive 可持有的最大值，单位 GB
+Days a replaced drive version stays restorable: every version for one day, then the 20 newest and one per day. The version before a delete of more than 20 paths stays 30 days, or this many when longer	被替换的 Drive 版本可恢复的天数：所有版本保留一天，然后保留最新的 20 个和每天一个。删除超过 20 个路径之前的版本保留 30 天，若此值更长则按此值
+GB that only drive history may hold; over it the oldest daily versions go first	仅 Drive 历史可持有的 GB 数；超出时最旧的每日版本先被移除
+Memory of the machine each pull request review boots, in GB: 4, 8, 16, 32, 64, or 128	每个拉取请求审查启动的机器内存，单位 GB：4、8、16、32、64 或 128
 New cloud machines run on CapySandbox KVM microVMs via capysandbox-api and capysandbox-ingress	新云机器通过 capysandbox-api 和 capysandbox-ingress 在 CapySandbox KVM 微虚拟机上运行
 On staging, route new CapySandbox machines and snapshots for this organization to capysandbox-prod with env_id=staging, disjoint staging KMS keys, and stg- portal slugs on oncapy.net	在预发布环境中，将此组织的新 CapySandbox 机器和快照路由到 capysandbox-prod，使用 env_id=staging、独立的预发布 KMS 密钥和 oncapy.net 上的 stg- 门户 slug
 The DeepSeek V4.1 Flash and GLM-5.3-Flash models that Gravity serves free with ads appear in the model picker, and runs on them are admitted	Gravity 通过广告免费提供的 DeepSeek V4.1 Flash 和 GLM-5.3-Flash 模型会出现在模型选择器中，并允许在其上运行
@@ -727,10 +727,10 @@ Cloud machines fetch from Cloudflare instead of AWS when the environment switch 
 Lets this organization load UI plugins, call plugin UI endpoints, and give agents the plugin UI check and preview tools	允许此组织加载 UI 插件、调用插件 UI 端点，并为代理提供插件 UI 检查和预览工具
 The device gateway accepts engine publishes; off answers each publish with an error and the engine keeps its edits until publishing is back on	设备网关接受引擎发布；关闭时每次发布都会返回错误，引擎会保留其编辑直到发布重新开启
 Memory mounts, prompt injection, and saves on eligible jams	在符合条件的 jam 上挂载记忆、注入提示词并保存
-Review rounds read live telemetry through the organization's read-only MCP servers and record a production-impact note	评审轮次通过组织的只读 MCP 服务器读取实时遥测，并记录生产影响说明
+Review rounds read live telemetry through the organization's read-only MCP servers and record a production-impact note	审查轮次通过组织的只读 MCP 服务器读取实时遥测，并记录生产影响说明
 PR filter rules can be saved with a Repository condition, and the rule editor offers it; off refuses new repository conditions while stored ones keep filtering	PR 过滤规则可以保存 Repository 条件，规则编辑器会提供该条件；关闭时拒绝新的仓库条件，已保存的条件继续过滤
 Superadmins can add and change Explore listings; off refuses every new admin proposal while the review queue keeps deciding the ones already submitted	超级管理员可以添加和更改探索列表；关闭时拒绝所有新的管理员提议，审核队列继续决定已提交的提议
-Asleep E2B pull request review machines delete after 24 hours instead of the deployment's general retention window; off or killed stops the review retention pass without a deploy	休眠的 E2B 拉取请求评审机器在 24 小时后删除，而不是部署的通用保留窗口；关闭或终止会在不部署的情况下停止评审保留处理
+Asleep E2B pull request review machines delete after 24 hours instead of the deployment's general retention window; off or killed stops the review retention pass without a deploy	休眠的 E2B 拉取请求审查机器在 24 小时后删除，而不是部署的通用保留窗口；关闭或终止会在不部署的情况下停止审查保留处理
 The November 2026 pricing menu split: each new organization gets the control or lead menu, inherited from its creator	2026 年 11 月定价菜单拆分：每个新组织获得 control 或 lead 菜单，继承自其创建者
 The thread list and sidebar read from a database replica unless the reader wrote in the last 3 seconds or the replicas lag; off reads the primary	线程列表和侧边栏从数据库副本读取，除非读取者在最近 3 秒内写入或副本滞后；关闭时读取主库
 The Captain list reads from a database replica unless the reader wrote in the last 3 seconds or the replicas lag; off reads the primary	Captain 列表从数据库副本读取，除非读取者在最近 3 秒内写入或副本滞后；关闭时读取主库

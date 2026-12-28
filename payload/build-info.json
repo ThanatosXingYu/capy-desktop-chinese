@@ -1,11 +1,12 @@
 {
-  "version": "1.0.1",
+  "version": "1.1.0",
   "supportedAppVersions": [
+    "0.14.1",
     "0.13.3"
   ],
-  "dictCount": 12321,
+  "dictCount": 13127,
   "ruleCount": 247,
-  "mainCount": 203,
+  "mainCount": 248,
   "mainRuleCount": 40,
   "sources": [
     "source.tsv",
@@ -38,6 +39,7 @@
     "batch-28.tsv",
     "batch-29.tsv",
     "batch-30.tsv",
-    "batch-31.tsv"
+    "batch-31.tsv",
+    "batch-32.tsv"
   ]
 }
