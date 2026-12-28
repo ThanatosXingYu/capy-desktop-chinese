@@ -11,7 +11,7 @@ I'll look at the credits fix while you decide.	你决定时我会查看额度修
 | Captain | broken |	| Captain | 损坏 |
 the four frames, the incident report and the CI log. [Image #2] is the one that clips	四帧、事件报告和 CI 日志。[Image #2] 是被裁剪的那张
 capy#14021 looks fine and FRO-221 is mine. `context-meter.tsx` still flickers, see https://github.com/scrapybara/capy/pull/14036	capy#14021 看起来正常，FRO-221 是我的。`context-meter.tsx` 仍然闪烁，见 https://github.com/scrapybara/capy/pull/14036
-Both pull requests are CI-green, `clean`, and at **0 open review findings (notes included)**, ready for merge approval.	两个拉取请求的 CI 均为绿色、`clean`，且**0 个未解决评审发现（含备注）**，已准备好等待合并批准。
+Both pull requests are CI-green, `clean`, and at **0 open review findings (notes included)**, ready for merge approval.	两个拉取请求的 CI 均为绿色、`clean`，且**0 个未解决审查发现（含备注）**，已准备好等待合并批准。
 1. Pull requests	1. 拉取请求
 2. Token delta and baseline	2. Token 增量和基线
 - **7d production baseline:** 92,821 `request_decision` rows across 18,306 root threads (~23.0 per 100 answered turns).	- **7 天生产基线：** 18,306 个根线程中共 92,821 行 `request_decision`（每 100 个已回答轮次约 23.0 行）。
@@ -254,18 +254,18 @@ Command succeeded. Exit code: 0. Duration: 858 ms.	命令成功。退出码：0�
 **Planning PR creation with thermonuclear gate**	**正在规划带 thermonuclear 门禁的 PR 创建**
 Command succeeded. Exit code: 0. Duration: 484 ms.	命令成功。退出码：0。耗时：484 毫秒。
 **Preparing commits and creating PR**	**正在准备提交并创建 PR**
-**Planning parallel PR review and thermo tasks**	**正在规划并行 PR 评审和 thermo 任务**
+**Planning parallel PR review and thermo tasks**	**正在规划并行 PR 审查和 thermo 任务**
 Todo list updated (4 of 5 complete)	待办列表已更新（4/5 完成）
 Audit PR #9980 correctness and security	审计 PR #9980 正确性和安全性
 Audit PR #9980 structural quality	审计 PR #9980 结构质量
-Started PR review for PR #9980 (Scrapybara/scout#9980). You'll be notified when it completes.	已开始 PR #9980（Scrapybara/scout#9980）的 PR 评审。完成时会通知你。
+Started PR review for PR #9980 (Scrapybara/scout#9980). You'll be notified when it completes.	已开始 PR #9980（Scrapybara/scout#9980）的 PR 审查。完成时会通知你。
 Created 2 tasks (Tasks 1-2) and started all	已创建 2 个任务（任务 1-2）并全部启动
-**Clarifying PR review messaging rules**	**正在澄清 PR 评审消息规则**
+**Clarifying PR review messaging rules**	**正在澄清 PR 审查消息规则**
 **Confirming message_user exceptions for cards**	**正在确认卡片的 message_user 例外**
 CI passed on PR #9980	PR #9980 的 CI 已通过
 Task 1 completed: Audit PR #9980 correctness and security	任务 1 已完成：审计 PR #9980 正确性和安全性
 Task 2 completed: Audit PR #9980 structural quality	任务 2 已完成：审计 PR #9980 结构质量
-**Inspecting Task2 and Capy review**	**正在检查任务 2 和 Capy 评审**
+**Inspecting Task2 and Capy review**	**正在检查任务 2 和 Capy 审查**
 **Designing backward-compatible backend proxy capability**	**正在设计向后兼容的后端代理能力**
 **Planning generic backend proxy capability extension**	**正在规划通用后端代理能力扩展**
 **Assessing test coverage for backend capabilities**	**正在评估后端能力的测试覆盖**
@@ -282,8 +282,8 @@ Command succeeded. Exit code: 0. Duration: 21455 ms.	命令成功。退出码：
 Command succeeded. Exit code: 0. Duration: 4394 ms.	命令成功。退出码：0。耗时：4394 毫秒。
 Command succeeded. Exit code: 0. Duration: 1299 ms.	命令成功。退出码：0。耗时：1299 毫秒。
 Pushed to capy/fixagent-preserve-runs-when on Scrapybara/scout (updated PR #9980)	已推送到 Scrapybara/scout 的 capy/fixagent-preserve-runs-when（更新 PR #9980）
-**Triggering normal PR review after push**	**正在推送后触发常规 PR 评审**
-**Marking PR as ready for human review**	**正在将 PR 标记为可供人工评审**
+**Triggering normal PR review after push**	**正在推送后触发常规 PR 审查**
+**Marking PR as ready for human review**	**正在将 PR 标记为可供人工审查**
 Todo list updated (5 of 5 complete)	待办列表已更新（5/5 完成）
 **Drafting Slack-ready status message**	**正在起草适合 Slack 的状态消息**
 capy is this only for upload_pr_asset or for any new capabilities	capy 这只是针对 upload_pr_asset 还是任何新能力
@@ -297,7 +297,7 @@ capy is this only for upload_pr_asset or for any new capabilities	capy 这只是
 **Fixing dynamic key deletion typing issue**	**正在修复动态键删除类型问题**
 **Evaluating file transfer fallback complexity**	**正在评估文件传输回退复杂度**
 Expanding PR #9980 from the upload-specific repair to an enforceable policy for future optional VM capabilities and request extensions.	将 PR #9980 从上传特定修复扩展到未来可选 VM 能力和请求扩展的可执行策略。
-Push the expanded policy to PR #9980 and rerun review gates	将扩展策略推送到 PR #9980 并重新运行评审门禁
+Push the expanded policy to PR #9980 and rerun review gates	将扩展策略推送到 PR #9980 并重新运行审查门禁
 **Planning inventory usage assessment**	**正在规划清单使用评估**
 Command succeeded. Exit code: 0. Duration: 1510 ms.	命令成功。退出码：0。耗时：1510 毫秒。
 **Investigating file transfer behavior**	**正在调查文件传输行为**
@@ -371,7 +371,7 @@ Command succeeded. Exit code: 0. Duration: 876 ms.	命令成功。退出码：0�
 **Running full pnpm check**	**正在运行完整 pnpm 检查**
 Command succeeded. Exit code: 0. Duration: 36445 ms. Output truncated. Extended output is available while the machine is retained.	命令成功。退出码：0。耗时：36445 毫秒。输出已截断。机器保留期间可获取扩展输出。
 **Preparing snapshot approval request**	**正在准备快照批准请求**
-Build the required VM snapshot, push PR #9980, and rerun review gates	构建所需 VM 快照，推送 PR #9980，并重新运行评审门禁
+Build the required VM snapshot, push PR #9980, and rerun review gates	构建所需 VM 快照，推送 PR #9980，并重新运行审查门禁
 PR #9980 was merged into develop	PR #9980 已合并到 develop
 **Notifying user about stale branch blocker**	**正在通知用户过时分支阻塞**
 **Preparing fresh task on develop branch**	**正在 develop 分支上准备新任务**
@@ -487,7 +487,7 @@ The ledger move is merged; backfill ran clean.	账本迁移已合并；回填运
 Boot cache fix is ready; CI green.	启动缓存修复已就绪；CI 通过。
 You're on the Forest photo with the Forest theme	你正在使用 Forest 照片和 Forest 主题
 14 passed	14 通过
-Opened capy#218. The digest query now skips archived threads, and the new test archives a thread mid-week and checks the next digest. CI is green and Capy review has no open findings, so it's ready for your review.	已提交 capy#218。摘要查询现在跳过已归档线程，新测试在一周中途归档线程并检查下一次摘要。CI 通过且 Capy 评审没有未解决发现，已准备好供你评审。
+Opened capy#218. The digest query now skips archived threads, and the new test archives a thread mid-week and checks the next digest. CI is green and Capy review has no open findings, so it's ready for your review.	已提交 capy#218。摘要查询现在跳过已归档线程，新测试在一周中途归档线程并检查下一次摘要。CI 通过且 Capy 审查没有未解决发现，已准备好供你审查。
 The tree_too_large limit did not trip on the largest drive in staging.	tree_too_large 限制在预发布中最大的 Drive 上未触发。
 The preview build waits on REVYL_API_KEY, REVYL_ORG_ID and REVYL_BUILD_TOKEN	预览构建等待 REVYL_API_KEY、REVYL_ORG_ID 和 REVYL_BUILD_TOKEN
 Merge capy#9013	合并 capy#9013
@@ -515,7 +515,7 @@ Add STRIPE_SECRET_KEY, STRIPE_WEBHOOK_SECRET and STRIPE_PRICE_ID	添加 STRIPE_S
 Port the retry backoff (rows from before)	移植重试退避（之前的行）
 Move billing to the ledger schema (Akhil)	将账单迁移到账本模式（Akhil）
 Akhil's release Captain	Akhil 的发布 Captain
-Machine machine_fixture_wind_down's workspace setup failed: Setup startup entry api failed for scrapybara/capy: exit 1. Repositories, dependencies, or credentials may be missing.	机器 machine_fixture_wind_down 的工作区设置失败：scrapybara/capy 的设置启动条目 api 失败：退出码 1。仓库、依赖或凭据可能缺失。
+Machine machine_fixture_wind_down's workspace setup failed: Setup startup entry api failed for scrapybara/capy: exit 1. Repositories, dependencies, or credentials may be missing.	机器 machine_fixture_wind_down 的工作区初始化失败：scrapybara/capy 的初始化启动条目 api 失败：退出码 1。仓库、依赖或凭据可能缺失。
 Incident INC-212 closed overnight. Leave it out of this week's digest.	事件 INC-212 夜间已关闭。将其排除在本周摘要之外。
 Thread rows that came from Slack should show the channel they started in, next to the model badge.	来自 Slack 的线程行应在模型徽章旁显示其起始频道。
 Workflow ci.yml failed on main in scrapybara/capy	工作流 ci.yml 在 scrapybara/capy 的 main 上失败
@@ -524,7 +524,7 @@ Check merged PRs and open failures since the last sweep; stay quiet when nothing
 All green on main since the 10:00 AM sweep.	自上午 10:00 巡检以来 main 上全部通过。
 State the resume rule in specs/realtime-client.md	在 specs/realtime-client.md 中说明恢复规则
 Read the reconnect test's failure history on CI	阅读重连测试在 CI 上的失败历史
-Watching capy/capy#204 for a review	正在监视 capy/capy#204 的评审
+Watching capy/capy#204 for a review	正在监视 capy/capy#204 的审查
 Watching #releases for the 2.4 announcement	正在监视 #releases 的 2.4 公告
 Replies in #releases	在 #releases 中回复
 CI on capy/capy#204	capy/capy#204 的 CI

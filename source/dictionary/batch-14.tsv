@@ -64,7 +64,7 @@ Search or type an ID	搜索或输入 ID
 Type the ID the provider expects	输入提供商期望的 ID
 No listed model matches	没有匹配的已列出模型
 Search or type a model ID	搜索或输入模型 ID
-Enter a whole number of tokens	输入整数令牌数
+Enter a whole number of tokens	输入整数 Token 数
 At most the context window	最多为上下文窗口
 Below the context window	低于上下文窗口
 New model	新模型
@@ -153,7 +153,7 @@ The models threads can pick, turning one off turns it off for every member, Serv
 The models threads can pick, admins turn them off for every member, Served by shows your own threads	线程可以选择的模型，管理员会对所有成员关闭，提供方显示你自己的线程
 Could not rename the subscription	无法重命名订阅
 Could not move the key	无法移动密钥
-Standard tokens	标准令牌
+Standard tokens	标准 Token
 Model settings saved	模型设置已保存
 Could not update compact at	无法更新压缩阈值
 Icon only	仅图标
@@ -331,8 +331,8 @@ Couldn’t load your other machines	无法加载你的其他机器
 a Capy user	Capy 用户
 Dock unavailable	Dock 不可用
 Other files	其他文件
-Replaces the copy in the drive you pick with the latest version	用最新版本替换你所选驱动器中的副本
-Copies the skill folder into a drive, where you can edit it	将技能文件夹复制到驱动器中，你可以在那里编辑
+Replaces the copy in the drive you pick with the latest version	用最新版本替换你所选 Drive 中的副本
+Copies the skill folder into a drive, where you can edit it	将技能文件夹复制到 Drive 中，你可以在那里编辑
 Every thread in the organization can use it	组织中的每个线程都可以使用
 A project	项目
 Threads in one project can use it	一个项目中的线程可以使用

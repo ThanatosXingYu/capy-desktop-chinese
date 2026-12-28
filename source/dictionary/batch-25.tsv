@@ -95,7 +95,7 @@ a string that will be decoded as JSON	将被解码为 JSON 的字符串
 Cannot serialize Redacted	无法序列化 Redacted
 Take the retry shape from @stream.ts and follow @render-component, but never touch @ANTHROPIC_API_KEY	从 @stream.ts 获取重试结构并遵循 @render-component，但绝不要触碰 @ANTHROPIC_API_KEY
 Here's the failing run plus the repro shot	这是失败的运行以及复现截图
-Quick standup: the reconnect fix is in review, CI is green on the retry branch, and I still need someone to check the staging deploy before we promote. Can you pick up the flaky websocket test after lunch?	快速站会：重连修复正在评审中，重试分支的 CI 已通过，在推广前仍需要有人检查预发布部署。你能在午饭后接手不稳定的 WebSocket 测试吗？
+Quick standup: the reconnect fix is in review, CI is green on the retry branch, and I still need someone to check the staging deploy before we promote. Can you pick up the flaky websocket test after lunch?	快速站会：重连修复正在审查中，重试分支的 CI 已通过，在推广前仍需要有人检查预发布部署。你能在午饭后接手不稳定的 WebSocket 测试吗？
 Never mind, I'll take it from here	没关系，我来接手
 I'm picking this up while you're out, the log is attached	你不在时我来接手，日志已附上
 Couldn't check current spend	无法检查当前支出
@@ -451,7 +451,7 @@ A rounded square, never a circle	圆角方形，绝不是圆形
 Choice tiles	选择磁贴
 GitHub App not installed	未安装 GitHub App
 Machine failed to start	机器启动失败
-Workspace setup degraded	工作区设置降级
+Workspace setup degraded	工作区初始化降级
 Maintenance window	维护窗口
 View checks	查看检查
 Default branch	默认分支
@@ -499,7 +499,7 @@ Text cuts	文本截断
 Bare glyphs	裸字形
 Shortcut hints inline with text	快捷键提示内联在文本中
 On a filled button	在填充按钮上
-Turn on review	开启评审
+Turn on review	开启审查
 On hover	悬停时
 Thread settings	线程设置
 With shortcut	带快捷键
@@ -570,7 +570,7 @@ Danger row, highlighted	危险行，高亮
 Deep reasoning for long tasks	长任务的深度推理
 Thread menu	线程菜单
 Share thread	共享线程
-Billing reviewer	账单评审者
+Billing reviewer	账单审查者
 Mobile app	移动应用
 Adaptive menu	自适应菜单
 Context menu	上下文菜单
@@ -604,7 +604,7 @@ Tool rows	工具行
 Plugin proposal	插件提案
 Terminal request	终端请求
 Feedback request	反馈请求
-Computer use setup	电脑使用设置
+Computer use setup	电脑使用初始化
 Computer picture in picture	电脑画中画
 Video player	视频播放器
 Explicit value drops the tag	显式值移除标签

@@ -53,8 +53,8 @@ Created by	创建者
 PR status	PR 状态
 Rename folder	重命名文件夹
 Folder name	文件夹名称
-Settle	结算
-Un-settle	取消结算
+Settle	静置
+Un-settle	取消静置
 Reference another thread	引用另一个线程
 Skills available to the agent	代理可用的技能
 Encrypted and never shown in the conversation	已加密，绝不会显示在对话中
@@ -65,8 +65,8 @@ Usage limit	用量限制
 Claude plan	Claude 计划
 Your organization is out of credits	你的组织额度已用完
 Cloud machines need credits or a plan	云机器需要额度或计划
-Added when you finish setup	完成设置时添加
-Both start when you finish setup	完成设置时两者都会启动
+Added when you finish setup	完成初始化时添加
+Both start when you finish setup	完成初始化时两者都会启动
 No automatic reviews	不自动审查
 Once	一次
 First review only, when a pull request opens	仅在拉取请求打开时进行首次审查
@@ -88,7 +88,7 @@ Switch at renewal	续订时切换
 When to switch	切换时机
 Swarms and goals for Captains, and a redesigned Capy	面向 Captain 的集群与目标，以及重新设计的 Capy
 Captains v2 and a smoother, faster Capy	Captain v2 以及更流畅、更快的 Capy
-Token efficiency and one Needs you card	令牌效率与统一的“需要你处理”卡片
+Token efficiency and one Needs you card	Token 效率与统一的“需要你处理”卡片
 Issues board, Drive editing, and a faster Capy	问题看板、Drive 编辑以及更快的 Capy
 Thread previews by project, and two-step sign-in on desktop	按项目预览线程，以及桌面端两步登录
 Captains and threads in one sidebar	Captain 与线程合并在一个侧边栏
@@ -232,7 +232,7 @@ Push reaches your phone only from the installed app	推送仅从已安装的应�
 Show me	带我看看
 Thread list	线程列表
 Any	任意
-Not settled	未结算
+Not settled	未静置
 No PR	无 PR
 Filter threads	筛选线程
 Slack channel	Slack 频道

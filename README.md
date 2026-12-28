@@ -2,9 +2,9 @@
 
 为 Capy Desktop（Windows）提供简体中文界面：运行时词典注入 + 主进程引导 + Chromium 中文语言包。**不修改业务 JS bundle**，支持一键安装与还原。
 
-- 适配版本：Capy Desktop **0.13.3**（Electron 45.3.3 / Chromium 156）
-- 补丁版本：v1.0.1
-- 词条规模：渲染进程 12321 条词条 + 247 条动态规则；主进程 203 条词条 + 40 条规则
+- 适配版本：Capy Desktop **0.14.1**（主支持，Electron 45.3.3 / Chromium 156），兼容 **0.13.3**
+- 补丁版本：v1.1.0
+- 词条规模：渲染进程 13127 条词条 + 247 条动态规则；主进程 248 条词条 + 40 条规则
 - 安装方式：解压后双击 `install.bat`（PowerShell 实现，**无需 Node、无需下载 exe**）
 - 还原方式：双击 `restore.bat`
 
@@ -21,7 +21,7 @@
 
 安装器做的事情：
 
-1. 读取 `app.asar` 中的 `package.json` 确认版本（0.13.3）；
+1. 读取 `app.asar` 中的 `package.json` 确认版本（0.14.1 / 0.13.3）；
 2. 备份原始 `_shell.html`、`app.asar` 到 `%LOCALAPPDATA%\Capy-ZH-CN\backup`；
 3. 复制 `payload/zh-cn.js` 到 `resources/renderer/assets/zh-cn.js`；
 4. 在 `_shell.html` 的 `</head>` 前注入脚本标签；
@@ -85,7 +85,7 @@ flowchart LR
 | 部分 | 改动 | 说明 |
 | --- | --- | --- |
 | 渲染进程 | `_shell.html` 注入 `<script src="/assets/zh-cn.js"></script>`；写入 `assets/zh-cn.js` | 现有 CSP 为 `script-src 'self'`，同源外部脚本可正常加载 |
-| 主进程 | 重打包 `app.asar`，在 `out/main/main.js` 顶部前置 bootstrap | 0.13.3 的 asar 完整性校验 fuse 未开启，重打包后可正常启动 |
+| 主进程 | 重打包 `app.asar`，在 `out/main/main.js` 顶部前置 bootstrap | 0.14.1 与 0.13.3 的 asar 完整性校验 fuse 未开启，重打包后可正常启动 |
 | 语言包 | 复制 `locales/zh-CN.pak`，启动时追加 `--lang=zh-CN` | 使用 Electron 45.3.3 对应的 Chromium 中文语言包 |
 
 ## 目录结构
@@ -109,11 +109,12 @@ capy-desktop-chinese/
    ├─ restore.mjs         # Node 版还原（可选）
    ├─ verify.mjs          # Node 版校验（可选）
    ├─ status.mjs          # Node 版状态查看（可选）
+   ├─ audit.mjs           # 词典覆盖率审计（可选）
    ├─ lib/asar.mjs        # asar 解析/重打包
    ├─ lib/patch.mjs       # 补丁核心逻辑
-   └─ dictionary/         # 词典与规则
+   ├─ dictionary/         # 词典与规则
       ├─ source.tsv        # 核心词条（英文<TAB>中文）
-      ├─ batch-02..31.tsv  # 分批词条
+      ├─ batch-02..32.tsv  # 分批词条
       ├─ rules.json        # 渲染进程动态规则
       ├─ main.json         # 主进程词条
       └─ main-rules.json   # 主进程动态规则
@@ -160,6 +161,15 @@ node source/restore.mjs --kill
 ```
 
 也可以通过环境变量 `CAPY_APP_DIR` 指定安装目录。`--no-strict` 可跳过版本白名单限制。
+
+### 审计词典覆盖率
+
+```bash
+node source/audit.mjs --app-dir "C:\Path\To\Capy" --out audit-missing.tsv
+node source/audit.mjs --json --no-write
+```
+
+审计脚本会扫描安装目录的渲染进程与主进程 bundle，统计词典覆盖率，并把未覆盖的候选 UI 字符串输出为 TSV；`--json` 输出机器可读摘要。
 
 ### 渲染进程引擎说明
 

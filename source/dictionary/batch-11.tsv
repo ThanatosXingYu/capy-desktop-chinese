@@ -16,7 +16,7 @@ GitHub, Linear, Slack, and the MCP servers your org connected	GitHub、Linear、
 Header names use letters, digits, and dashes	请求头名称使用字母、数字和短横线
 Its avatar and alias are removed, and Slack stops resolving its name	其头像和别名会被移除，Slack 将停止解析其名称
 Machine connected	机器已连接
-Manage projects, setup, snapshots, and environment variables, or create new projects from repositories	管理项目、设置、快照和环境变量，或从仓库创建新项目
+Manage projects, setup, snapshots, and environment variables, or create new projects from repositories	管理项目、初始化、快照和环境变量，或从仓库创建新项目
 Marketing, account, and billing email	营销、账号和账单邮件
 Never connected	从未连接
 No identity provider connected	未连接身份提供商

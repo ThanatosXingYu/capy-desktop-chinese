@@ -83,7 +83,7 @@ Slack support queue, refunds, and onboarding calls	Slack 支持队列、退款�
 Public docs at docs.capy.ai and the API reference	docs.capy.ai 上的公共文档和 API 参考
 Security hunts across the sandbox and proxy surfaces	跨沙箱和代理表面的安全狩猎
 Block Party, the browser party game	Block Party，浏览器派对游戏
-The person is reviewing the token changes and has an unanswered access request	此人正在评审 token 更改，且有一个未回答的访问请求
+The person is reviewing the token changes and has an unanswered access request	此人正在审查 token 更改，且有一个未回答的访问请求
 Toast stacking regression on mixed heights	混合高度下的 Toast 堆叠回归
 Waiting for the desktop build to publish	正在等待桌面构建发布
 Two merge words outstanding, both listed in NOTES.md.	有两个合并许可尚未给出，均列在 NOTES.md 中。
@@ -102,7 +102,7 @@ Locating the flash recording in drive	正在 Drive 中定位闪存录像
 Nothing new for the person this round	本轮没有新事项需要此人处理
 Add the staging Slack signing secret	添加预发布 Slack 签名密钥
 The webhook replay test signs its requests with it	Webhook 重放测试用它签名请求
-Checks are green and review is clean. It fixes the retry backoff	检查通过且评审干净。它修复了重试退避
+Checks are green and review is clean. It fixes the retry backoff	检查通过且审查干净。它修复了重试退避
 Keeps it open until you say merge	保持打开直到你说合并
 Fix the retry backoff in the webhook sender and ship it	修复 Webhook 发送器中的重试退避并发布
 Checking report R-42 in the browser	正在浏览器中检查报告 R-42
@@ -116,7 +116,7 @@ Both staging runs need a deck, Akhil owns the ticket	两次预发布运行都需
 Anything before I clear the hold?	在我解除暂停之前还有什么吗？
 The hold stops both staging runs until someone clears it	暂停会阻止两次预发布运行，直到有人解除
 Decide on the ring fix in the context meter before the release	发布前决定上下文计量器中的环形修复
-Green and reviewed, one line in the context meter	通过且已评审，上下文计量器中的一行
+Green and reviewed, one line in the context meter	通过且已审查，上下文计量器中的一行
 The retry runs once and takes about an hour	重试运行一次，约需一小时
 gh pr checks 14036	gh pr checks 14036
 the usage chip tooltip clips when the pane is split, can you get that fixed?	分屏时用量标签提示框会被裁剪，你能修好吗？
@@ -131,12 +131,12 @@ is 14008 safe to take before the credits fix lands?	14008 在额度修复落地�
 The credits retry is ready too. It runs once, so pick the day.	额度重试也准备好了。它只运行一次，请选择日期。
 Checking on the credits fix and the retry backoff in the billing worker	正在检查账单 worker 中的额度修复和重试退避
 can you check why the nightly eval went red?	你能检查为什么夜间评估变红了吗？
-did the review findings on the drive fix get resolved?	Drive 修复的评审发现解决了吗？
+did the review findings on the drive fix get resolved?	Drive 修复的审查发现解决了吗？
 can Akhil take the credits retry?	Akhil 能接手额度重试吗？
 The nightly eval went red on one flaky browser test. I reran it and it passed.	夜间评估因一个不稳定的浏览器测试变红。我重跑后通过了。
 Staging is on the new build. Nothing failed on the way out.	预发布已使用新构建。发布过程中没有失败。
-Both findings are resolved and the review came back clean on the second round.	两个发现都已解决，第二轮评审结果干净。
-The iOS build passed review and waits on the release train.	iOS 构建已通过评审，正在等待发布列车。
+Both findings are resolved and the review came back clean on the second round.	两个发现都已解决，第二轮审查结果干净。
+The iOS build passed review and waits on the release train.	iOS 构建已通过审查，正在等待发布列车。
 As item 3. says, the cache stays.	如第 3 项所说，缓存保留。
 Block Party screens smooth and playable	Block Party 屏幕流畅可玩
 A full playthrough of each screen, every frame under 16.7 ms	每个屏幕完整通关，每帧低于 16.7 毫秒
@@ -174,7 +174,7 @@ Bartholomew Featherstonehaugh	Bartholomew Featherstonehaugh
 it can, but the pill under it would need to move left by the width of the model chip	可以，但其下方的胶囊需要向左移动模型标签的宽度
 Akhil Gupta	Akhil Gupta
 Does this also stop the flicker when the model switches mid-turn?	这也能阻止轮次中途切换模型时的闪烁吗？
-kicking off the onboarding checklist copy review, three options are in the doc	正在启动引导检查清单文案评审，文档中有三个选项
+kicking off the onboarding checklist copy review, three options are in the doc	正在启动引导检查清单文案审查，文档中有三个选项
 Hana Novak	Hana Novak
 option B reads best to me, the verbs are clearer	我觉得选项 B 读起来最好，动词更清晰
 agree B is clearer, but A is shorter and fits the mobile card	同意 B 更清晰，但 A 更短，适合移动端卡片
@@ -217,7 +217,7 @@ could be the safe area inset, it changed last week	可能是安全区域内边�
 only landscape matters for this one	这个只有横屏重要
 Rough v11 of the launch film is up, 56 seconds with the new outro	发布影片粗略 v11 已上线，56 秒，带新片尾
 can a crew thread build the group look on iOS	团队线程能构建 iOS 上的群组外观吗
-Back after the reset. The ring fix is green and waiting on review.	重置后回来了。环形修复已通过，等待评审。
+Back after the reset. The ring fix is green and waiting on review.	重置后回来了。环形修复已通过，等待审查。
 run the billing suite on the ledger branch	在账本分支上运行账单测试套件
 now port the retry backoff to the scheduler	现在将重试退避移植到调度器
 do it, and tell me when the checks pass	去做，检查通过时告诉我
@@ -234,8 +234,8 @@ Send every image shape as placed and attached galleries.	按放置和附加的�
 Tracing upload asset introduction history	正在追踪上传资产引入历史
 Inspecting upload asset commit and PR	正在检查上传资产提交和 PR
 Tracing compatibility failure lifecycle history	正在追踪兼容性失败生命周期历史
-Inspecting PR compatibility review discussion	正在检查 PR 兼容性评审讨论
-Inspecting upload asset PR review rationale	正在检查上传资产 PR 评审理由
+Inspecting PR compatibility review discussion	正在检查 PR 兼容性审查讨论
+Inspecting upload asset PR review rationale	正在检查上传资产 PR 审查理由
 what was that PR for, who made it	那个 PR 是做什么的，谁做的
 Inspecting PR ownership and stated purpose	正在检查 PR 所有权和声明目的
 Designing tool-local compatibility fallback	正在设计工具本地兼容性回退
@@ -243,7 +243,7 @@ Trace dispatch settlement and design a tool-local upload compatibility failure	�
 Implementing retained-VM fallback	正在实现保留 VM 回退
 Add regression coverage and update the retained-VM incident record	添加回归覆盖并更新保留 VM 事件记录
 Install dependencies, format, and run focused checks	安装依赖、格式化并运行重点检查
-Create the PR and run automated review	创建 PR 并运行自动评审
+Create the PR and run automated review	创建 PR 并运行自动审查
 Checking repository state before edits	编辑前检查仓库状态
 this should be the case for every tool that we add	我们添加的每个工具都应如此
 Designing generic capability fallback	正在设计通用能力回退
@@ -252,14 +252,14 @@ Updating incidents and regression coverage	正在更新事件和回归覆盖
 Add generic regression coverage and update the retained-VM incident record	添加通用回归覆盖并更新保留 VM 事件记录
 Install dependencies, format, and run focused and repository checks	安装依赖、格式化并运行重点和仓库检查
 Checking incident IDs and code history	正在检查事件 ID 和代码历史
-Reviewing generic compatibility fix diff	正在评审通用兼容性修复差异
+Reviewing generic compatibility fix diff	正在审查通用兼容性修复差异
 Checking dependency and tool availability	正在检查依赖和工具可用性
 Indexing new VM lifecycle incident	正在索引新 VM 生命周期事件
 Installing workspace dependencies before verification	验证前安装工作区依赖
 Running retained VM compatibility tests	正在运行保留 VM 兼容性测试
 Validating incident record and indexes	正在验证事件记录和索引
 Formatting compatibility fix and incident record	正在格式化兼容性修复和事件记录
-Reviewing formatted compatibility changes	正在评审格式化后的兼容性更改
+Reviewing formatted compatibility changes	正在审查格式化后的兼容性更改
 Revalidating incident indexes and formatting	正在重新验证事件索引和格式
 Formatting final compatibility adjustment	正在格式化最终兼容性调整
 Testing final retained VM behavior	正在测试最终保留 VM 行为
@@ -267,11 +267,11 @@ Type checking backend compatibility changes	正在类型检查后端兼容性更
 Linting backend compatibility changes	正在 lint 后端兼容性更改
 Checking final incident and patch integrity	正在检查最终事件和补丁完整性
 Inspecting final diff before pull request	提交拉取请求前检查最终差异
-Review is currently running. Check back when it completes.	评审正在运行。完成后请回来查看。
-Formatting review follow-up clarifications	正在格式化评审跟进澄清
-Type checking review follow-up changes	正在类型检查评审跟进更改
-Validating final review follow-up patch	正在验证最终评审跟进补丁
-Capy review passed with 0 findings	Capy 评审通过，0 个发现
+Review is currently running. Check back when it completes.	审查正在运行。完成后请回来查看。
+Formatting review follow-up clarifications	正在格式化审查跟进澄清
+Type checking review follow-up changes	正在类型检查审查跟进更改
+Validating final review follow-up patch	正在验证最终审查跟进补丁
+Capy review passed with 0 findings	Capy 审查通过，0 个发现
 we need to extend this to any other new vm cap in future	我们需要将来将其扩展到任何其他新 VM 能力
 Inventory every VM capability and classify required versus optional fallback behavior	盘点每个 VM 能力并分类必需与可选回退行为
 Implementing typed capability policy	正在实现类型化能力策略
@@ -287,7 +287,7 @@ Testing centralized capability negotiation paths	正在测试集中式能力协�
 Testing generic VM capability advertisement	正在测试通用 VM 能力通告
 Checking expanded capability policy diff	正在检查扩展能力策略差异
 Formatting expanded VM capability policy	正在格式化扩展 VM 能力策略
-Reviewing formatted capability policy diff	正在评审格式化后的能力策略差异
+Reviewing formatted capability policy diff	正在审查格式化后的能力策略差异
 Formatting final capability policy changes	正在格式化最终能力策略更改
 Testing final capability policy integration	正在测试最终能力策略集成
 Testing final VM capability negotiation	正在测试最终 VM 能力协商
@@ -297,8 +297,8 @@ Generalize optional VM capability fallbacks	泛化可选 VM 能力回退
 Rebuilding generalized policy on develop	正在 develop 上重建泛化策略
 Implement and verify the generalized optional VM capability policy on a fresh branch	在全新分支上实现并验证泛化可选 VM 能力策略
 Build the required VM snapshot after explicit approval	明确批准后构建所需 VM 快照
-Shipping and reviewing follow-up PR	正在发布并评审跟进的 PR
-Create a fresh follow-up PR and rerun CI and review gates	创建新的跟进 PR 并重新运行 CI 和评审门禁
+Shipping and reviewing follow-up PR	正在发布并审查跟进的 PR
+Create a fresh follow-up PR and rerun CI and review gates	创建新的跟进 PR 并重新运行 CI 和审查门禁
 Inspecting follow-up branch and incident collision	正在检查跟进分支和事件冲突
 Run the toast suite and fix whatever fails.	运行 Toast 测试套件并修复所有失败项。
 Waiting for the snapshot subagent	正在等待快照子代理
@@ -309,7 +309,7 @@ Summarise where the toast work landed.	总结 Toast 工作落地情况。
 Pull the facts before writing it up.	撰写前先拉取事实。
 Building the app, then booting a device to walk onboarding.	正在构建应用，然后启动设备走查引导。
 iPhone 17 Pro added to this thread	iPhone 17 Pro 已添加到此线程
-Sync the drive notes, then finish the review of the latency audit.	同步 Drive 笔记，然后完成延迟审计的评审。
+Sync the drive notes, then finish the review of the latency audit.	同步 Drive 笔记，然后完成延迟审计的审查。
 The user sent feedback to the Capy team	用户向 Capy 团队发送了反馈
 The model provider rejected the request.	模型提供商拒绝了请求。
 Capy could not sign in to the model provider.	Capy 无法登录模型提供商。
@@ -390,7 +390,7 @@ Size the diff worker pool from available cores	根据可用核心数设置差异
 Optional machine tools fail soft on older retained VMs	可选机器工具在较旧的保留 VM 上软失败
 Reconnect machines through the backing registry	通过后备注册表重连机器
 Pin the listener registration ahead of the socket open	将监听器注册固定在套接字打开之前
-Checks passed and the review has no open findings. It blocks merge while CI is red	检查通过且评审没有未解决的发现。CI 为红色时阻止合并
+Checks passed and the review has no open findings. It blocks merge while CI is red	检查通过且审查没有未解决的发现。CI 为红色时阻止合并
 Leaves it open until the release branch is cut	保持开放直到发布分支切出
 Add the DNS record for api.capy.ai	为 api.capy.ai 添加 DNS 记录
 I check the record every minute and close this when it resolves	我每分钟检查记录，解析后关闭此项
@@ -403,7 +403,7 @@ The API is ready on the new host and the eval is queued. A few things only you c
 The dark theme reads three of the twelve unused tokens	深色主题读取了十二个未使用 token 中的三个
 Twelve tokens have no readers left, the ticket lists them in order	十二个 token 已无读取者，工单按顺序列出
 Two readers still point at it after the cutover	切换后仍有两个读取者指向它
-Checks passed and the review has no open findings	检查通过且评审没有未解决的发现
+Checks passed and the review has no open findings	检查通过且审查没有未解决的发现
 Twelve stacking tokens have no readers left. One question before I prune.	十二个堆叠 token 已无读取者。清理前有一个问题。
 Pruned the twelve tokens from both themes, and the types still check.	已从两种主题中清理十二个 token，类型检查仍通过。
 Before the cutover, four things only you can decide.	切换前有四件事只有你能决定。
@@ -411,7 +411,7 @@ The pricing table refresh, approved by design	定价表刷新，已由设计批�
 The fix for the failing type check is pushed	失败类型检查的修复已推送
 Second layer of the token prune stack	token 清理堆栈的第二层
 Checks are still running on the last push	最后一次推送的检查仍在运行
-Still a draft while the reviewer looks	评审者查看期间仍为草稿
+Still a draft while the reviewer looks	审查者查看期间仍为草稿
 Land the base of the native stack	落地原生栈的基础
 Eleven pull requests are waiting on your word to merge.	十一个拉取请求正在等待你的合并许可。
 Rotate the Stripe webhook signing secret	轮换 Stripe Webhook 签名密钥
@@ -505,7 +505,7 @@ Labels merge instead of replacing	标签合并而非替换
 The card shows the command it runs	卡片显示其运行的命令
 Reconnect re-reads every mounted key	重连会重新读取每个已挂载的密钥
 Measured at 1440x900 and 1440x800, light and dark.	在 1440x900 和 1440x800、浅色和深色下测量。
-Checks are green and the review has no open high or medium finding.	检查通过且评审没有未解决的高或中等级发现。
+Checks are green and the review has no open high or medium finding.	检查通过且审查没有未解决的高或中等级发现。
 Captures ran in 41 s wall clock across 12 parallel pages.	截图在 12 个并行页面上耗时 41 秒。
 The p95 for the first page stayed under 180 ms.	首页 p95 保持在 180 毫秒以下。
 Port thread board to new dashboard	将线程看板移植到新仪表板
@@ -554,7 +554,7 @@ Check where the launch film lives	检查发布影片在哪里
 Leave archived threads out of the weekly digest	将已归档线程排除在每周摘要之外
 Port the thread board to the new dashboard layout	将线程看板移植到新仪表板布局
 Check capy-demo onboarding on iPhone and Pixel	在 iPhone 和 Pixel 上检查 capy-demo 引导
-Sync the drive notes and finish the latency review	同步 Drive 笔记并完成延迟评审
+Sync the drive notes and finish the latency review	同步 Drive 笔记并完成延迟审查
 Draft the copy for the weekly automations digest email.	起草每周自动化摘要邮件的文案。
 Investigate the failed workflow run and open a fix PR when the cause is clear.	调查失败的工作流运行，原因明确后提交修复 PR。
 Keep watching until the release branch is cut.	继续监视直到发布分支切出。
@@ -599,7 +599,7 @@ Alan Kay	Alan Kay
 The large editor keeps its edit button on the corner	大型编辑器将编辑按钮保留在角落
 Install the app on capy-labs so threads can open pull requests	在 capy-labs 上安装应用以便线程可以打开拉取请求
 The workspace VM did not boot, retry or pick another region	工作区 VM 未启动，请重试或选择其他区域
-Repositories may be missing until Capy retries setup	在 Capy 重试设置之前仓库可能缺失
+Repositories may be missing until Capy retries setup	在 Capy 重试初始化之前仓库可能缺失
 Capy deploys tonight at 9pm PT, running threads are not affected	Capy 今晚太平洋时间 9 点部署，运行中的线程不受影响
 Connected through the capy GitHub App	通过 capy GitHub App 连接
 Open pull requests and sync attribution	打开拉取请求并同步归属

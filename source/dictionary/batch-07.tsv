@@ -56,7 +56,7 @@ Build	构建
 Build snapshot	构建快照
 By created	按创建时间
 By last activity	按最近活动
-By tokens	按令牌数
+By tokens	按 Token 数
 Cache write	缓存写入
 Cancelled	已取消
 Captain options	Captain 选项
@@ -223,7 +223,7 @@ Loading pull requests	正在加载拉取请求
 Loading review	正在加载审查
 Loading rules	正在加载规则
 Loading service users	正在加载服务用户
-Loading setup	正在加载设置
+Loading setup	正在加载初始化
 Loading shared files	正在加载共享文件
 Loading skills	正在加载技能
 Log out	退出登录
@@ -439,7 +439,7 @@ Marketing	营销
 Request headers	请求头
 Rotate	轮换
 Server	服务器
-Setup	设置
+Setup	初始化
 Start threads from Slack messages and reply in thread	从 Slack 消息启动线程并在线程中回复
 Target	目标
 Team	团队
@@ -686,5 +686,5 @@ Your drive	你的 Drive
 server, data, storage	服务器、数据、存储
 sparkle, star, ai	闪光、星星、AI
 timed out	已超时
-tokens	令牌
+tokens	Token
 charged by Capy	由 Capy 计费

@@ -106,7 +106,7 @@ Referrals	推荐
 Invite by email	通过邮箱邀请
 Credits added	额度已添加
 Shortcuts	快捷键
-Projects & setup	项目与设置
+Projects & setup	项目与初始化
 MCP & plugins	MCP 与插件
 Service users	服务用户
 API keys	API 密钥
@@ -151,7 +151,7 @@ Next item in list	列表中的下一项
 Previous item in list	列表中的上一项
 Select item in list	选择列表中的项
 Archive or unarchive	归档或取消归档
-Settle or un-settle	结算或取消结算
+Settle or un-settle	静置或取消静置
 Copy tab URL	复制标签页 URL
 Copy pull request link	复制拉取请求链接
 Show pull request overview	显示拉取请求概览
